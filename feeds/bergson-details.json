@@ -127,10 +127,10 @@
  },
  "https://bergson.com/event/alessandro-capasso-03-dezember-2026": {
   "description": "Alessandro Capasso alias „Der Münchner“ bringt seine beliebtesten Social-Media-Figuren erstmals live auf die Bühne. Freue Dich auf einen interaktiven Comedy-Abend voller bayerischem Humor, Improvisation und überraschender Gäste.",
-  "fetched": "2026-11-27",
+  "fetched": "2026-11-29",
   "price": 15.0,
   "sold_out": false,
-  "ticket": ""
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17029/47799/"
  },
  "https://bergson.com/event/alle-beethoven-symphonien-von-franz-liszt": {
   "description": "Die neun Beethoven-Symphonien in der Bearbeitung von Franz Liszt gehören zu den größten Herausforderungen der Klavierliteratur. Was sonst ein ganzes Orchester spielt, muss hier ein:e Pianist:in allein bewältigen. Den Auftakt des selten gespielten Gesamtzyklus gestaltet Steinway Prizewinner Jiaxin Min mit Beethovens 1. Symphonie und der monumentalen „Eroica“. Ein außergewöhnliches Konzerterlebnis, das Beethoven und Liszt zugleich hörbar macht.",
@@ -400,10 +400,10 @@
  },
  "https://bergson.com/event/bergson-open-stage-night-29-november-2026": {
   "description": "Tja, das entscheidest Du selbst! Egal ob Poetry-Slam, Gesangs- oder Instrumental-Einlage, Stand-up-Comedy, Sketch, oder Triangel-Solo – bei uns zählt nicht der perfekte Auftritt, sondern Deine Leidenschaft und die Lust, Dich und Deine Fähigkeiten zu zeigen. Jedes noch so nischige Talent ist herzlich willkommen. Sei kreativ und gestalte den Abend mit – das ist Deine Chance! Ganz gleich, ob Du schon Bühnenerfahrung hast oder Dich bisher nur in Tagträumen ins Rampenlicht gewünscht hast! Belohnt werden alle Engelsstimmen, Tänzer:innen und Rockstars vom tosenden Applaus der Barbastelle Gäste. Wir organisieren Mikrofone, Gitarren, Schlagzeug oder Keyboard – nimm ansonsten gerne mit, was Du für Deine Show benötigst.",
-  "fetched": "2026-11-12",
+  "fetched": "2026-11-29",
   "price": 5.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/13414/40825/"
+  "sold_out": true,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/13414/"
  },
  "https://bergson.com/event/bergson-s-rise-05-12-26": {
   "description": "Bergson’s Rise – die spektakuläre Produktion der Jazzrausch Bigband, mit der die Zeit im Bergson begann, führt Dich tanzend durch die imposante ehemalige Kesselhalle. Klang aus allen Richtungen, die Musiker:innen inmitten des Publikums: Ein räumlich inszenierter Rave, ein faszinierendes Konzerterlebnis.",
