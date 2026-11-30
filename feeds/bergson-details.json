@@ -666,10 +666,10 @@
  },
  "https://bergson.com/event/das-bergson-pubquiz-25-juli-2027": {
   "description": "Rätseln, Snacken, Spaß haben!",
-  "fetched": "2026-11-12",
+  "fetched": "2026-11-30",
   "price": 8.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/11864/43444/"
+  "sold_out": true,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/11864/"
  },
  "https://bergson.com/event/das-bergson-pubquiz-27-juni-2027": {
   "description": "Rätseln, Snacken, Spaß haben!",
