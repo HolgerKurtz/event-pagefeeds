@@ -904,10 +904,10 @@
  },
  "https://bergson.com/event/greatest-hits-party-19-dezember-2026": {
   "description": "Die Bergson Party Band spielt live für euch die größten Hits der 80er, 90er, 00er sowie ausgewählte aktuelle Hits – von Pop und Rock über Italo-Disco bis hin zur Neuen Deutschen Welle. Zwischen den Live-Sets der Band sorgt unser Bergson DJ mit den passenden Klassikern und Partyhits dafür, dass die Tanzfläche keine Pause kennt. Freu Dich auf eine ausgelassene Party in unserer Barbastelle im Untergeschoss – und lass uns tanzen!",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-01",
   "price": 15.0,
   "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17004/42531/"
+  "ticket": ""
  },
  "https://bergson.com/event/gregor-haegele-17-dezember-2026": {
   "description": "Gregor Hägele bringt mit „Wir singen Weihnachtslieder“ seine persönliche Weihnachtsshow ins Bergson Kunstkraftwerk. Freu Dich auf festliche Musik, gemeinsames Singen und Songs seiner neuen Weihnachts-EP.",
@@ -1930,6 +1930,13 @@
   "price": 28.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16968/42528/"
+ },
+ "https://bergson.com/event/valentinstagsdinner-im-restaurant-zeitlang-14-februar-2027": {
+  "description": "Gönne dir und Deinem Lieblingsmensch unser auserlesenes Valentinstags-Menü in vier Gängen inklusive einem Glas prickelndem Crémant zur Begrüßung - für einen besonderen Abend.",
+  "fetched": "2026-12-01",
+  "price": null,
+  "sold_out": false,
+  "ticket": ""
  },
  "https://bergson.com/event/weihnachtskonzert-der-bergson-voices-29-november-2026": {
   "description": "Benjamin Brittens „A Ceremony of Carols“ gehört zu den schönsten Weihnachtswerken des 20. Jahrhunderts. Mitten im Zweiten Weltkrieg entstanden, erzählt es die Weihnachtsgeschichte voller Wärme, Hoffnung und Zuversicht. Begleitet allein von einer Harfe entfalten die Frauenstimmen der Bergson Voices mittelalterliche Texte von großer poetischer Kraft. Ergänzt wird das Programm durch ausgewählte Weihnachtslieder mit der Sopranistin Judith Spießer, die unter anderem als Königin der Nacht internationale Erfolge feiert. Gemeinsam entsteht ein stimmungsvoller Adventsabend voller Besinnlichkeit, Freude und musikalischer Leuchtkraft.",
