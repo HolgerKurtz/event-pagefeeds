@@ -1,6 +1,5 @@
 Page URL,Custom label
 https://bergson.com/event/bergson-curators-dinner-03-dezember-2026,
-https://bergson.com/event/alessandro-capasso-03-dezember-2026,kabarett-comedy;wort
 https://bergson.com/event/die-bergson-story-04-dezember-2026,
 https://bergson.com/event/tingvall-trio-pax-04-dezember-2026,jazz
 https://bergson.com/event/adventsbrunch-im-bergson-05-dezember-2026,
@@ -39,6 +38,7 @@ https://bergson.com/event/adventsbrunch-im-bergson-19-dezember-2026,
 https://bergson.com/event/der-bunte-knall-19-dezember-2026,kind-familie;klassik
 https://bergson.com/event/bergson-gallery-19-dezember-2026,
 https://bergson.com/event/jazzrausch-bigband-muenchner-symphoniker-19-12-26-2,jazz
+https://bergson.com/event/greatest-hits-party-19-dezember-2026,partys-festivals
 https://bergson.com/event/jazzrausch-bigband-muenchner-symphoniker-19-12-26-3,jazz
 https://bergson.com/event/adventsbrunch-im-bergson-20-dezember-2026,
 https://bergson.com/event/der-bunte-knall-20-dezember-2026,kind-familie;klassik
@@ -82,14 +82,14 @@ https://bergson.com/event/supermarket-workshop-fuer-kinder-ab-4-jahren-10-januar
 https://bergson.com/event/bergson-gallery-10-januar-2027,
 https://bergson.com/event/neujahrskonzert-der-bergson-phil-im-kurhaus-bad-toelz-10-januar-2027,klassik
 https://bergson.com/event/br-clubkonzert-bangers-ballads-13-januar-2027,jazz;klassik
-https://bergson.com/event/health-n-harmony-14-januar-2027,tanz-bewegung;yoga
 https://bergson.com/event/melanie-raabe-daisy-und-all-deine-geheimnisse-werden-mir-gehoeren-14-januar-2027,akademie;wort
-https://bergson.com/event/jazz-dinner-in-der-barbastelle-15-januar-2027,jazz
+https://bergson.com/event/health-n-harmony-14-januar-2027,tanz-bewegung;yoga
 https://bergson.com/event/interplay-johanna-summer-franziska-hoelscher-15-januar-2027,jazz;klassik
 https://bergson.com/event/franziska-wanninger-wenn-du-wen-brauchst-ruf-mich-nicht-an,kabarett-comedy
 https://bergson.com/event/kammermusik-mit-vladimir-jurowski-16-januar-2027,klassik
 https://bergson.com/event/brunch-im-bergson-17-januar-2027,
 https://bergson.com/event/elli-die-dampflokomotive-17-januar-2027,kind-familie;klassik
+https://bergson.com/event/health-n-harmony-7,tanz-bewegung;yoga
 https://bergson.com/event/ola-onabule-x-bergson-jazz-orchestra-19-juli-2026,jazz
 https://bergson.com/event/katja-eichinger-geld-21-januar-2027,akademie;wort
 https://bergson.com/event/true-crime-in-music-22-januar-2027,klassik
@@ -108,6 +108,7 @@ https://bergson.com/event/gravity-die-anziehungskraft-der-musik-29-januar-2027,k
 https://bergson.com/event/the-bassmonsters-30-januar-2027,klassik
 https://bergson.com/event/bergsons-rise-30-januar-2027,jazz;partys-festivals;tanz-bewegung
 https://bergson.com/event/brunch-im-bergson-31-januar-2027,
+https://bergson.com/event/health-n-harmony-31-januar-2027,tanz-bewegung;yoga
 https://bergson.com/event/kinderkonzert-sarah-und-das-nix-31-januar-2027,jazz;kind-familie
 https://bergson.com/event/eva-umlauf-genau-so-faengt-es-an-04-februar-2027,akademie;wort
 https://bergson.com/event/champagne-and-dine-05-februar-2027,
@@ -145,7 +146,6 @@ https://bergson.com/event/jazzrausch-bigband-bergson-phil-eine-technosinfonie-06
 https://bergson.com/event/brunch-im-bergson-07-maerz-2027,
 https://bergson.com/event/balduin-und-die-klassik-07-maerz-2027,kind-familie;klassik
 https://bergson.com/event/orgelsound-360-glanz-und-gloria-07-maerz-2027,klassik
-https://bergson.com/event/raum-und-zeit-7-maerz-2027,wort
 https://bergson.com/event/meister-bumeder,kabarett-comedy
 https://bergson.com/event/die-verlorene-ehre-der-elly-ney-08-maerz-2027,akademie;wort
 https://bergson.com/event/die-natur-ist-kein-parteimitglied-10-maerz-2027,akademie
@@ -172,7 +172,6 @@ https://bergson.com/event/love-stories-03-april-2027,akademie
 https://bergson.com/event/tord-gustavsen-trio-03-april-2027,jazz
 https://bergson.com/event/true-crime-in-music-04-april-2027,klassik
 https://bergson.com/event/das-bergson-pubquiz-04-april-2027,wort
-https://bergson.com/event/mit-physik-auf-der-suche-nach-der-zukunft-der-menschheit-08-april-2027,akademie
 https://bergson.com/event/maxjoseph-lagom-09-april-2027,jazz;volksmusik
 https://bergson.com/event/bewie-bauer-forever-young-mit-50-in-der-30er-zone-10-april-2027,kabarett-comedy
 https://bergson.com/event/der-bunte-knall-11-april-2027,kind-familie;klassik
@@ -201,12 +200,11 @@ https://bergson.com/event/jazzrausch-bigband-bergson-phil-eine-technosinfonie-15
 https://bergson.com/event/triosence-22-mai-2027,jazz
 https://bergson.com/event/judith-hill-letters-from-a-black-widow-29-mai-2027,jazz
 https://bergson.com/event/musik-und-architektur-wie-erzielt-man-die-beste-wirkung-03-juni-2027,akademie
-https://bergson.com/event/orgelsound-360-romantische-weihnacht-04-juni-2027,klassik
 https://bergson.com/event/elli-die-dampflokomotive-06-juni-2027,kind-familie;klassik
 https://bergson.com/event/alle-beethoven-symphonien-von-franz-liszt-4,klassik
 https://bergson.com/event/bergson-open-stage-night-06-juni-2027,
-https://bergson.com/event/health-n-harmony-10-juni-2027,tanz-bewegung;yoga
 https://bergson.com/event/aber-patriarchale-kackscheisse-darf-man-schon-sagen-oder-10-juni-2027,akademie
+https://bergson.com/event/health-n-harmony-10-juni-2027,tanz-bewegung;yoga
 https://bergson.com/event/rymden-today-may-be-tomorrow-11-juni-2027,jazz
 https://bergson.com/event/humorkonzert-12-juni-2027,klassik
 https://bergson.com/event/true-crime-in-music-25-juni-2027,partys-festivals

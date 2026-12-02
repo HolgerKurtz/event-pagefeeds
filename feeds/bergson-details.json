@@ -127,10 +127,10 @@
  },
  "https://bergson.com/event/alessandro-capasso-03-dezember-2026": {
   "description": "Alessandro Capasso alias „Der Münchner“ bringt seine beliebtesten Social-Media-Figuren erstmals live auf die Bühne. Freue Dich auf einen interaktiven Comedy-Abend voller bayerischem Humor, Improvisation und überraschender Gäste.",
-  "fetched": "2026-11-29",
+  "fetched": "2026-12-02",
   "price": 15.0,
   "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17029/47799/"
+  "ticket": ""
  },
  "https://bergson.com/event/alle-beethoven-symphonien-von-franz-liszt": {
   "description": "Die neun Beethoven-Symphonien in der Bearbeitung von Franz Liszt gehören zu den größten Herausforderungen der Klavierliteratur. Was sonst ein ganzes Orchester spielt, muss hier ein:e Pianist:in allein bewältigen. Den Auftakt des selten gespielten Gesamtzyklus gestaltet Steinway Prizewinner Jiaxin Min mit Beethovens 1. Symphonie und der monumentalen „Eroica“. Ein außergewöhnliches Konzerterlebnis, das Beethoven und Liszt zugleich hörbar macht.",
@@ -904,10 +904,10 @@
  },
  "https://bergson.com/event/greatest-hits-party-19-dezember-2026": {
   "description": "Die Bergson Party Band spielt live für euch die größten Hits der 80er, 90er, 00er sowie ausgewählte aktuelle Hits – von Pop und Rock über Italo-Disco bis hin zur Neuen Deutschen Welle. Zwischen den Live-Sets der Band sorgt unser Bergson DJ mit den passenden Klassikern und Partyhits dafür, dass die Tanzfläche keine Pause kennt. Freu Dich auf eine ausgelassene Party in unserer Barbastelle im Untergeschoss – und lass uns tanzen!",
-  "fetched": "2026-12-01",
+  "fetched": "2026-12-02",
   "price": 15.0,
   "sold_out": false,
-  "ticket": ""
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17004/42531/"
  },
  "https://bergson.com/event/gregor-haegele-17-dezember-2026": {
   "description": "Gregor Hägele bringt mit „Wir singen Weihnachtslieder“ seine persönliche Weihnachtsshow ins Bergson Kunstkraftwerk. Freu Dich auf festliche Musik, gemeinsames Singen und Songs seiner neuen Weihnachts-EP.",
@@ -1020,6 +1020,20 @@
   "price": 24.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10132/41787/"
+ },
+ "https://bergson.com/event/health-n-harmony-31-januar-2027": {
+  "description": "In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.",
+  "fetched": "2026-12-02",
+  "price": 24.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10132/48382/"
+ },
+ "https://bergson.com/event/health-n-harmony-7": {
+  "description": "In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.",
+  "fetched": "2026-12-02",
+  "price": 24.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10132/48381/"
  },
  "https://bergson.com/event/health-n-harmony-festival-22-november-2026": {
   "description": "Lass Dich bei unserem Health’n’Harmony Yogafestival von der perfekten Kombi aus inspirierendem Yoga und magischer Live-Musik verzaubern: Hier treffen die beruhigende Kraft fließender Bewegungen auf die emotionale Tiefe live gespielter Instrumente – und das in unseren verschiedenen, spektakulären Räumlichkeiten.",
@@ -1142,10 +1156,10 @@
  },
  "https://bergson.com/event/jazz-dinner-in-der-barbastelle-15-januar-2027": {
   "description": "Jazz Dinner im Bergson: Ab Oktober 2026 erwarten Dich monatlich Jazz, wechselnde Ensembles und ein exklusives Dinner in der Barbastelle.",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-02",
   "price": 89.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16846/42984/"
+  "sold_out": true,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16846/"
  },
  "https://bergson.com/event/jazz-dinner-in-der-barbastelle-16-april-2027": {
   "description": "Jazz Dinner im Bergson: Ab Oktober 2026 erwarten Dich monatlich Jazz, wechselnde Ensembles und ein exklusives Dinner in der Barbastelle.",
