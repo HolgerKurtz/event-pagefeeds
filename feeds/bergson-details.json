@@ -64,10 +64,10 @@
  },
  "https://bergson.com/event/90er-party-27-februar-2027": {
   "description": "Wie sangen die Spice Girls so treffend? „I wanna really, really, really wanna \"zig-a-zig\", ah“ — und genau das wollen wir auch! Unser DJ bringt die größten Hits der 90er zurück – von Eurodance und 90er Trash über Britpop bis zu Hip‑Hop. Freu dich auf eine ausgelassene Party in unserer Barbastelle im Untergeschoss – und lass uns tanzen!",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-04",
   "price": 15.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16490/46059/"
+  "sold_out": true,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16490/"
  },
  "https://bergson.com/event/aber-patriarchale-kackscheisse-darf-man-schon-sagen-oder-10-juni-2027": {
   "description": "Alexandra Zykunov liest aus ihrem SPIEGEL-Bestseller „Aber patriarchale Kackscheiße darf man schon sagen, oder?“ und spricht über feministische Erziehung, Geschlechterklischees und den Familienalltag.",
@@ -638,10 +638,10 @@
  },
  "https://bergson.com/event/das-bergson-pubquiz-06-dezember-2026": {
   "description": "Unser Live Club, die Barbastelle lädt zum Bergson Pubquiz! Wir verbinden Rätselspaß, Kulinarik und Geselligkeit in unserer coolen Location für Dich. Ob Quiz-Neuling oder Rätselfuchs: Melde Dich mit Deinem Team aus 1-7 Spieler:innen an und teste Dein Wissen!",
-  "fetched": "2026-11-12",
-  "price": null,
-  "sold_out": true,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/11864/"
+  "fetched": "2026-12-04",
+  "price": 8.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/11864/41524/"
  },
  "https://bergson.com/event/das-bergson-pubquiz-07-februar-2027": {
   "description": "Rätseln, Snacken, Spaß haben!",
@@ -652,17 +652,17 @@
  },
  "https://bergson.com/event/das-bergson-pubquiz-09-mai-2027": {
   "description": "Rätseln, Snacken, Spaß haben!",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-04",
   "price": 8.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/11864/43442/"
+  "sold_out": true,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/11864/"
  },
  "https://bergson.com/event/das-bergson-pubquiz-10-januar-2027": {
   "description": "Rätseln, Snacken, Spaß haben!",
-  "fetched": "2026-11-12",
-  "price": null,
-  "sold_out": true,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/11864/"
+  "fetched": "2026-12-04",
+  "price": 8.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/11864/43439/"
  },
  "https://bergson.com/event/das-bergson-pubquiz-25-juli-2027": {
   "description": "Rätseln, Snacken, Spaß haben!",
@@ -883,10 +883,10 @@
  },
  "https://bergson.com/event/franziska-wanninger-wenn-du-wen-brauchst-ruf-mich-nicht-an": {
   "description": "Die Telefonleitungen glühen, denn Franziska Wanninger bringt nach ihrem Erfolgsabend „Für mich soll’s rote Rosen hageln“ ein neues Kabarettprogramm raus! „Wenn du wen brauchst, ruf mich nicht an“ ist eine kurzweilige Melange von erfrischender Ehrlichkeit. Denn wer gibt schon gern zu, dass die eigenen Ratschläge öfter mal nach hinten los gehen. Schließlich sind alle Paare, bei denen die preisgekrönte Kabarettistin Trauzeugin war, längst wieder geschieden.",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-04",
   "price": 24.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10497/35913/"
+  "sold_out": true,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10497/"
  },
  "https://bergson.com/event/freiheit-02-mai-2027": {
   "description": "In seiner vierteiligen Reihe widmet sich Navid Kermani dem Thema Freiheit. Ergänzt wird seine Lesung durch Beethovens monumentales 5. Klavierkonzert – ein Werk, das während der napoleonischen Besetzung Wiens entstand und bis heute als musikalisches Plädoyer für Menschlichkeit und Freiheit verstanden werden kann. Solist ist der vielfach ausgezeichnete Pianist Yihao Mao, begleitet von den Bergson Phil’ unter der Leitung von Jesús Ortega Martínez. Ein Abend, der Literatur und Musik zu einer eindrucksvollen Meditation über die Freiheit verbindet.",
@@ -1462,6 +1462,13 @@
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/13270/42503/"
  },
+ "https://bergson.com/event/matthias-jung-in-wuerde-eltern-29-oktober-2027": {
+  "description": "Wir lieben unsere Kinder – und manchmal treiben sie uns in den Wahnsinn. In unseren Wohnung herrscht oft das pure Chaos, in unseren Köpfen auch. Ganz egal, wie alt die Kinder sind. Keine Sorge: Matthias Jung bringt die Erleichterung, die Eltern manchmal brauchen: Seine Wohlfühl-Show ist Balsam für die Elternseele – humorvoll, nahbar und voller konkreter Impulse für den Familienalltag. Als SPIEGEL-Bestsellerautor, Diplom-Pädagoge und Comedian verbindet er Fachwissen mit pointiertem Humor. Sein Motto: „Chill mal. Lieber glücklich als perfekt!“„In Würde Eltern” ist eine erholsame Mischung aus pädagogischer Kompetenz, komödiantischer Selbstbetrachtung und vielen „Kenn ich“- und „Fühl ich“-Momenten. Und dazu gehört der wunderbare Satz zu unserem Partner oder unserer besten Freundin beim Rausgehen: „Das hat uns ja so gut getan!“",
+  "fetched": "2026-12-04",
+  "price": 24.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/18239/48797/"
+ },
  "https://bergson.com/event/maxjoseph-lagom-09-april-2027": {
   "description": "Maxjoseph verbindet Volksmusik, Klassik und Jazz zu einem einzigartigen Klangerlebnis. Mit ihrem neuen Programm Lagom begeistert das Quartett mit virtuosem Zusammenspiel, musikalischer Leichtigkeit und zeitgenössischer Volksmusik jenseits aller Genregrenzen.",
   "fetched": "2026-11-12",
@@ -1496,6 +1503,13 @@
   "price": 25.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17956/47782/"
+ },
+ "https://bergson.com/event/monaco-franze-100-20-dezember-2026": {
+  "description": "Entdecke MONACO FRANZE 100 bei einer persönlichen Künstlerführung mit Fotograf Michael von Hassel. Erfahre mehr über die legendären Drehorte der Kultserie und ihre Neuinterpretation in eindrucksvollen Fotografien.",
+  "fetched": "2026-12-04",
+  "price": 0.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16005/48793/"
  },
  "https://bergson.com/event/musik-und-architektur-wie-erzielt-man-die-beste-wirkung-03-juni-2027": {
   "description": "Wie beeinflussen Musik und Architektur unsere Wahrnehmung? Bergson-Architekt Markus Stenger und Sounddesigner Mathis Nitschke sprechen in der Bergson Akademie über Räume, Klang und ihre Wechselwirkung.",
@@ -1727,6 +1741,13 @@
   "price": 28.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17085/42823/"
+ },
+ "https://bergson.com/event/salsa-palladium-night-08-januar-2027": {
+  "description": "Salsa-Party-Night im Bergson: Tanze zu Mambo und Salsa und erlebe Live-Musik im Stil der legendären Palladium-Ära.",
+  "fetched": "2026-12-04",
+  "price": 15.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15599/48801/"
  },
  "https://bergson.com/event/samuel-der-bunte-knall-31-dezember-26": {
   "description": "Wir verabschieden das Jahr gemeinsam – mit einem Konzert für kleine Ohren und Augen! In dieser Eigenproduktion nimmt Dich unser Bergson Artist Samuel Wootton mit auf eine spannende Reise durch die Welt des Schlagwerks. Vom leisen „Kling“ bis zum großen „Wumms“ wirst Du Teil der Darbietung. Zusammen trommeln, klatschen und lachen wir und sagen dem alten Jahr ade – mit einem lauten, bunten, musikalischen Knall!",

@@ -5,51 +5,6 @@
     <link>https://bergson.com/programm</link>
     <description>Upcoming events – Bergson</description>
     <item>
-      <g:id>bergson-curators-dinner-03-dezember-2026</g:id>
-      <g:title>Bergson Curators’ Dinner</g:title>
-      <g:description>Beim Curators’ Dinner im Bergson verschmelzen Kunst und Kulinarik miteinander! Die Kurator:innen der Bergson Gallery geben Dir im Rahmen einer Führung tiefgreifende Einblicke in die konzeptionellen Grundlagen der aktuellen Ausstellungen und heben dabei besondere Aspekte der künstlerischen Positionen hervor. Dabei erfährst Du auch spannende Hintergrundinformationen zu den Kunstwerken und ihrem Entstehungsprozess. Im Anschluss an die einstündige Führung servieren wir Dir im Restaurant Zeitlang ein herbstliches Drei-Gänge-Menü von Küchenchef Alexander Högner und freuen uns auf angeregte Gespräche</g:description>
-      <g:link>https://bergson.com/event/bergson-curators-dinner-03-dezember-2026</g:link>
-      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2571%2F757fba%2FMonaco-Franze-100-3.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
-      <g:price>85.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Bergson</g:brand>
-      <g:custom_label_0>03.12.2026</g:custom_label_0>
-      <g:custom_label_1 />
-      <g:custom_label_2>Bergson Gallery</g:custom_label_2>
-      <g:custom_label_3>18:45</g:custom_label_3>
-    </item>
-    <item>
-      <g:id>alessandro-capasso-03-dezember-2026</g:id>
-      <g:title>Alessandro Capasso</g:title>
-      <g:description>Alessandro Capasso alias „Der Münchner“ bringt seine beliebtesten Social-Media-Figuren erstmals live auf die Bühne. Freue Dich auf einen interaktiven Comedy-Abend voller bayerischem Humor, Improvisation und überraschender Gäste.</g:description>
-      <g:link>https://bergson.com/event/alessandro-capasso-03-dezember-2026</g:link>
-      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2281%2F11dfb1%2FAkademie_Website_Artwork_261025_AlessandroCapasso_DerMu%25CC%2588nchner_260720_02.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
-      <g:price>15.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Bergson</g:brand>
-      <g:custom_label_0>03.12.2026</g:custom_label_0>
-      <g:custom_label_1>kabarett-comedy;wort</g:custom_label_1>
-      <g:custom_label_2>Barbastelle</g:custom_label_2>
-      <g:custom_label_3>19:00</g:custom_label_3>
-    </item>
-    <item>
-      <g:id>joachim-gauck-ueber-demokratie-und-freiheit-03-dezember-2026</g:id>
-      <g:title>Joachim Gauck: Über Demokratie und Freiheit</g:title>
-      <g:description>Gemeinsam mit Bundespräsident a.D. Joachim Gauck diskutieren wir die Herausforderungen für Demokratie und Freiheit in Europa. Ein spannender Abend über gesellschaftlichen Wandel, politische Verantwortung und die Zukunft unserer liberalen Demokratie.</g:description>
-      <g:link>https://bergson.com/event/joachim-gauck-ueber-demokratie-und-freiheit-03-dezember-2026</g:link>
-      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2150%2F1d201a%2FAkademie_Website_Artwork_261203_JoachimGauck_260612.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
-      <g:price>15.00 EUR</g:price>
-      <g:availability>out of stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Bergson</g:brand>
-      <g:custom_label_0>03.12.2026</g:custom_label_0>
-      <g:custom_label_1>akademie;wort</g:custom_label_1>
-      <g:custom_label_2>Elektra Tonquartier</g:custom_label_2>
-      <g:custom_label_3>19:00</g:custom_label_3>
-    </item>
-    <item>
       <g:id>die-bergson-story-04-dezember-2026</g:id>
       <g:title>Die Bergson Story</g:title>
       <g:description>Erlebe eine digitale Führung durch das Bergson Kunstkraftwerk, bei der du tiefgehende Einblicke in unseren einzigartigen Konzertsaal und die vielseitigen Möglichkeiten bekommst. Wir machen das komplexe System greifbar und zeigen dir, wie es ganz genau funktioniert.</g:description>
@@ -183,6 +138,21 @@
       <g:custom_label_1 />
       <g:custom_label_2>Bergson Gallery</g:custom_label_2>
       <g:custom_label_3>14:00</g:custom_label_3>
+    </item>
+    <item>
+      <g:id>das-bergson-pubquiz-06-dezember-2026</g:id>
+      <g:title>Das Bergson Pubquiz</g:title>
+      <g:description>Unser Live Club, die Barbastelle lädt zum Bergson Pubquiz! Wir verbinden Rätselspaß, Kulinarik und Geselligkeit in unserer coolen Location für Dich. Ob Quiz-Neuling oder Rätselfuchs: Melde Dich mit Deinem Team aus 1-7 Spieler:innen an und teste Dein Wissen!</g:description>
+      <g:link>https://bergson.com/event/das-bergson-pubquiz-06-dezember-2026</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1325%2Fb9b29e%2F250627_Pubquiz_byGeorgStirnweiss-15.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>8.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>06.12.2026</g:custom_label_0>
+      <g:custom_label_1>wort</g:custom_label_1>
+      <g:custom_label_2>Barbastelle</g:custom_label_2>
+      <g:custom_label_3>19:00</g:custom_label_3>
     </item>
     <item>
       <g:id>light-in-music-music-in-light-06-dezember-2026</g:id>
@@ -635,6 +605,21 @@
       <g:custom_label_3>14:00</g:custom_label_3>
     </item>
     <item>
+      <g:id>monaco-franze-100-20-dezember-2026</g:id>
+      <g:title>MONACO FRANZE 100</g:title>
+      <g:description>Entdecke MONACO FRANZE 100 bei einer persönlichen Künstlerführung mit Fotograf Michael von Hassel. Erfahre mehr über die legendären Drehorte der Kultserie und ihre Neuinterpretation in eindrucksvollen Fotografien.</g:description>
+      <g:link>https://bergson.com/event/monaco-franze-100-20-dezember-2026</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2571%2F757fba%2FMonaco-Franze-100-3.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>0.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>20.12.2026</g:custom_label_0>
+      <g:custom_label_1 />
+      <g:custom_label_2>Bergson Gallery</g:custom_label_2>
+      <g:custom_label_3>15:00</g:custom_label_3>
+    </item>
+    <item>
       <g:id>jazzrausch-bigband-muenchner-symphoniker-20-12-26-2</g:id>
       <g:title>Jazzrausch Bigband × Münchner Symphoniker</g:title>
       <g:description>Nach dem grandiosen Erfolg der letzten Jahre mit restlos ausverkauften Konzerten präsentieren die Jazzrausch Bigband und die Münchner Symphoniker ihr neu zusammengestelltes Weihnachtsprogramm. Hinzugekommen sind Stücke aus dem beliebten Programm „Am Weihnachtsabend“ – Vertonungen weihnachtlicher Gedichte, die den festlichen Abend noch stimmungsvoller machen.</g:description>
@@ -980,6 +965,21 @@
       <g:custom_label_3>17:30</g:custom_label_3>
     </item>
     <item>
+      <g:id>salsa-palladium-night-08-januar-2027</g:id>
+      <g:title>Salsa Palladium Night</g:title>
+      <g:description>Salsa-Party-Night im Bergson: Tanze zu Mambo und Salsa und erlebe Live-Musik im Stil der legendären Palladium-Ära.</g:description>
+      <g:link>https://bergson.com/event/salsa-palladium-night-08-januar-2027</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2435%2F03108c%2F0048_SalsaNightVol2_27032026_NikkiLindnerFotografie.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>15.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>08.01.2027</g:custom_label_0>
+      <g:custom_label_1>partys-festivals;tanz-bewegung</g:custom_label_1>
+      <g:custom_label_2>Atrium</g:custom_label_2>
+      <g:custom_label_3>19:00</g:custom_label_3>
+    </item>
+    <item>
       <g:id>jazzrausch-bigband-euphoria-08-januar-2027</g:id>
       <g:title>Jazzrausch Bigband: Euphoria</g:title>
       <g:description>Die Jazzrausch Bigband stellt ihr neues Album Euphoria vor!</g:description>
@@ -1115,6 +1115,21 @@
       <g:custom_label_3>15:30</g:custom_label_3>
     </item>
     <item>
+      <g:id>das-bergson-pubquiz-10-januar-2027</g:id>
+      <g:title>Das Bergson Pubquiz</g:title>
+      <g:description>Rätseln, Snacken, Spaß haben!</g:description>
+      <g:link>https://bergson.com/event/das-bergson-pubquiz-10-januar-2027</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1325%2Fb9b29e%2F250627_Pubquiz_byGeorgStirnweiss-15.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>8.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>10.01.2027</g:custom_label_0>
+      <g:custom_label_1>wort</g:custom_label_1>
+      <g:custom_label_2>Barbastelle</g:custom_label_2>
+      <g:custom_label_3>19:00</g:custom_label_3>
+    </item>
+    <item>
       <g:id>br-clubkonzert-bangers-ballads-13-januar-2027</g:id>
       <g:title>BR Clubkonzert: „Bangers &amp; Ballads“</g:title>
       <g:description>Gitarrist Philipp Schiepek und Trompeter Lorenz Widauer verbinden in „Bangers &amp; Ballads“ energiegeladenen Jazz mit poetischen Balladen, feinen Klangnuancen und melodischer Vielfalt – live im Bergson.</g:description>
@@ -1196,7 +1211,7 @@
       <g:link>https://bergson.com/event/franziska-wanninger-wenn-du-wen-brauchst-ruf-mich-nicht-an</g:link>
       <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1473%2Fe42b37%2FAkademie_Website_Artwork_270116_KabarettImBergson_251028.png&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
       <g:price>24.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Bergson</g:brand>
       <g:custom_label_0>16.01.2027</g:custom_label_0>
@@ -1796,7 +1811,7 @@
       <g:link>https://bergson.com/event/90er-party-27-februar-2027</g:link>
       <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1829%2F6f66cd%2FBarbastelle-Party.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
       <g:price>15.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Bergson</g:brand>
       <g:custom_label_0>27.02.2027</g:custom_label_0>
@@ -2621,7 +2636,7 @@
       <g:link>https://bergson.com/event/das-bergson-pubquiz-09-mai-2027</g:link>
       <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1325%2Fb9b29e%2F250627_Pubquiz_byGeorgStirnweiss-15.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
       <g:price>8.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Bergson</g:brand>
       <g:custom_label_0>09.05.2027</g:custom_label_0>
@@ -3062,6 +3077,21 @@
       <g:custom_label_0>08.10.2027</g:custom_label_0>
       <g:custom_label_1>jazz</g:custom_label_1>
       <g:custom_label_2>Elektra Tonquartier</g:custom_label_2>
+      <g:custom_label_3>19:00</g:custom_label_3>
+    </item>
+    <item>
+      <g:id>matthias-jung-in-wuerde-eltern-29-oktober-2027</g:id>
+      <g:title>Matthias Jung: „In Würde Eltern“</g:title>
+      <g:description>Wir lieben unsere Kinder – und manchmal treiben sie uns in den Wahnsinn. In unseren Wohnung herrscht oft das pure Chaos, in unseren Köpfen auch. Ganz egal, wie alt die Kinder sind. Keine Sorge: Matthias Jung bringt die Erleichterung, die Eltern manchmal brauchen: Seine Wohlfühl-Show ist Balsam für die Elternseele – humorvoll, nahbar und voller konkreter Impulse für den Familienalltag. Als SPIEGEL-Bestsellerautor, Diplom-Pädagoge und Comedian verbindet er Fachwissen mit pointiertem Humor. Sein Motto: „Chill mal. Lieber glücklich als perfekt!“„In Würde Eltern” ist eine erholsame Mischung aus pädagogischer Kompetenz, komödiantischer Selbstbetrachtung und vielen „Kenn ich“- und „Fühl ich“-Momenten. Und dazu gehört der wunderbare Satz zu unserem Partner oder unserer besten Freundin beim Rausgehen: „Das hat uns ja so gut getan!“</g:description>
+      <g:link>https://bergson.com/event/matthias-jung-in-wuerde-eltern-29-oktober-2027</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2667%2F080921%2FAkademie_Website_Artwork_271029_MatthiasJung_261230.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>24.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>29.10.2027</g:custom_label_0>
+      <g:custom_label_1>kabarett-comedy;wort</g:custom_label_1>
+      <g:custom_label_2>Freiraum</g:custom_label_2>
       <g:custom_label_3>19:00</g:custom_label_3>
     </item>
     <item>
