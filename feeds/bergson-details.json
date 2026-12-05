@@ -904,10 +904,10 @@
  },
  "https://bergson.com/event/greatest-hits-party-19-dezember-2026": {
   "description": "Die Bergson Party Band spielt live für euch die größten Hits der 80er, 90er, 00er sowie ausgewählte aktuelle Hits – von Pop und Rock über Italo-Disco bis hin zur Neuen Deutschen Welle. Zwischen den Live-Sets der Band sorgt unser Bergson DJ mit den passenden Klassikern und Partyhits dafür, dass die Tanzfläche keine Pause kennt. Freu Dich auf eine ausgelassene Party in unserer Barbastelle im Untergeschoss – und lass uns tanzen!",
-  "fetched": "2026-12-02",
+  "fetched": "2026-12-05",
   "price": 15.0,
   "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17004/42531/"
+  "ticket": ""
  },
  "https://bergson.com/event/gregor-haegele-17-dezember-2026": {
   "description": "Gregor Hägele bringt mit „Wir singen Weihnachtslieder“ seine persönliche Weihnachtsshow ins Bergson Kunstkraftwerk. Freu Dich auf festliche Musik, gemeinsames Singen und Songs seiner neuen Weihnachts-EP.",
@@ -1156,10 +1156,10 @@
  },
  "https://bergson.com/event/jazz-dinner-in-der-barbastelle-15-januar-2027": {
   "description": "Jazz Dinner im Bergson: Ab Oktober 2026 erwarten Dich monatlich Jazz, wechselnde Ensembles und ein exklusives Dinner in der Barbastelle.",
-  "fetched": "2026-12-02",
+  "fetched": "2026-12-05",
   "price": 89.0,
-  "sold_out": true,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16846/"
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16846/42984/"
  },
  "https://bergson.com/event/jazz-dinner-in-der-barbastelle-16-april-2027": {
   "description": "Jazz Dinner im Bergson: Ab Oktober 2026 erwarten Dich monatlich Jazz, wechselnde Ensembles und ein exklusives Dinner in der Barbastelle.",
@@ -1503,6 +1503,13 @@
   "price": 25.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17956/47782/"
+ },
+ "https://bergson.com/event/monaco-franze-100-13-dezember-2026": {
+  "description": "Begleite Fotograf Michael von Hassel durch MONACO FRANZE 100 und entdecke spannende Geschichten zu über 200 Drehorten der Kultserie. Im Anschluss erwartet Dich ein exklusives Drei-Gänge-Menü im Restaurant Zeitlang.",
+  "fetched": "2026-12-05",
+  "price": 85.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16005/48845/"
  },
  "https://bergson.com/event/monaco-franze-100-20-dezember-2026": {
   "description": "Entdecke MONACO FRANZE 100 bei einer persönlichen Künstlerführung mit Fotograf Michael von Hassel. Erfahre mehr über die legendären Drehorte der Kultserie und ihre Neuinterpretation in eindrucksvollen Fotografien.",
