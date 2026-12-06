@@ -428,10 +428,10 @@
  },
  "https://bergson.com/event/bergson-silvesterparty": {
   "description": "Auf geht’s, wir feiern gemeinsam ins neue Jahr! Unser großes Atrium und die Beletage bieten Dir und Deinen Freund:innen in der letzten Nacht des Jahres 2026 jede Menge Platz zum Tanzen und Feiern. Im denkmalgeschützten ehemaligen Heizwerk erwartet Dich ein Silvesterabend in spektakulärer Atmosphäre.",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-06",
   "price": 49.0,
   "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16077/38271/"
+  "ticket": ""
  },
  "https://bergson.com/event/bergson-voices-musik-der-hoffnung-08-mai-2027": {
   "description": "Die Bergson Voices widmen sich in diesem Konzert der Hoffnung – mit Werken, die in Zeiten größter Bedrängnis entstanden und dennoch Zuversicht ausstrahlen. Dietrich Bonhoeffers „Von guten Mächten“ und Rudi Springs einfühlsame Vertonung stehen ebenso auf dem Programm wie Musik der in Theresienstadt inhaftierten und später ermordeten Komponisten Viktor Ullmann und Gideon Klein, deren Werke eindrucksvoll von der Kraft der Kunst selbst unter unmenschlichsten Bedingungen zeugen. Mit Arvo Pärts innigem Friedensgebet „Da pacem Domine“ und Bachs berühmter „Chaconne“ – in einer Fassung für Streichtrio – spannt sich der Bogen von Trost und Erinnerung bis hin zu Hoffnung und Versöhnung. Ein bewegender Konzertabend über die Kraft der Musik, selbst in dunkelsten Zeiten Licht zu schenken.",
@@ -659,10 +659,10 @@
  },
  "https://bergson.com/event/das-bergson-pubquiz-10-januar-2027": {
   "description": "Rätseln, Snacken, Spaß haben!",
-  "fetched": "2026-12-04",
+  "fetched": "2026-12-06",
   "price": 8.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/11864/43439/"
+  "sold_out": true,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/11864/"
  },
  "https://bergson.com/event/das-bergson-pubquiz-25-juli-2027": {
   "description": "Rätseln, Snacken, Spaß haben!",
@@ -1156,10 +1156,10 @@
  },
  "https://bergson.com/event/jazz-dinner-in-der-barbastelle-15-januar-2027": {
   "description": "Jazz Dinner im Bergson: Ab Oktober 2026 erwarten Dich monatlich Jazz, wechselnde Ensembles und ein exklusives Dinner in der Barbastelle.",
-  "fetched": "2026-12-05",
+  "fetched": "2026-12-06",
   "price": 89.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16846/42984/"
+  "sold_out": true,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16846/"
  },
  "https://bergson.com/event/jazz-dinner-in-der-barbastelle-16-april-2027": {
   "description": "Jazz Dinner im Bergson: Ab Oktober 2026 erwarten Dich monatlich Jazz, wechselnde Ensembles und ein exklusives Dinner in der Barbastelle.",
@@ -1324,10 +1324,10 @@
  },
  "https://bergson.com/event/katrin-eigendorf-erzaehlen-was-ist-04-maerz-2027": {
   "description": "Katrin Eigendorf ist dort unterwegs, wo die Welt ins Wanken gerät. In der Bergson Akademie liest sie aus ihrem Buch: „Erzählen, was ist“:",
-  "fetched": "2026-11-12",
+  "fetched": "2026-12-06",
   "price": 15.0,
   "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17002/41949/"
+  "ticket": ""
  },
  "https://bergson.com/event/kinderkonzert-gute-musik-ist-kein-zufall-02-mai-2027": {
   "description": "Was macht Musik besonders? Entdecke verschiedene Epochen und Stile, lerne einen zeitgenössischen Komponisten kennen und werde ab 12 Jahren selbst Teil des musikalischen Schaffensprozesses.",

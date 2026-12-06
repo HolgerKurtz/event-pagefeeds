@@ -5,21 +5,6 @@
     <link>https://www.die-hamburgische-staatsoper.de/de/kalender</link>
     <description>Upcoming events – Hamburgische Staatsoper</description>
     <item>
-      <g:id>1905-neue-welten</g:id>
-      <g:title>NEUE WELTEN</g:title>
-      <g:description>Revazov/Peck</g:description>
-      <g:link>https://www.die-hamburgische-staatsoper.de/de/programm/ballett/1905-neue-welten</g:link>
-      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fhamburgballett.die-hamburgische-staatsoper.de%2Fexternal-images%2F9475d57bf8ad1c803a6d7e63ba56c0ec-website-45c89be6.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
-      <g:price>7.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Hamburgische Staatsoper</g:brand>
-      <g:custom_label_0>05.12.2026</g:custom_label_0>
-      <g:custom_label_1>ballett</g:custom_label_1>
-      <g:custom_label_2>Staatsoper, Großes Haus</g:custom_label_2>
-      <g:custom_label_3>18:00</g:custom_label_3>
-    </item>
-    <item>
       <g:id>1904-ruslan-und-ljudmila</g:id>
       <g:title>Ruslan und Ljudmila</g:title>
       <g:description>Erleben Sie Glinkas Ruslan und Ljudmila als Oper über Freiheit, Selbstbestimmung und individuelle Lebens- und Liebeswege....</g:description>
@@ -68,6 +53,21 @@
       <g:additional_image_link>https://wsrv.nl/?url=https%3A%2F%2Fwww.die-hamburgische-staatsoper.de%2Fexternal-images%2F85ebe9797286c188191e674459ea3cf3-r1-48672a7b.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85,https://wsrv.nl/?url=https%3A%2F%2Fwww.die-hamburgische-staatsoper.de%2Fexternal-images%2Fa593374f83bec457fa98556cae3dfc89-r1-398edc63.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85,https://wsrv.nl/?url=https%3A%2F%2Fwww.die-hamburgische-staatsoper.de%2Fexternal-images%2F89794564345fe9e7f47580307a979eeb-r1-fffee0fb.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85,https://wsrv.nl/?url=https%3A%2F%2Fwww.die-hamburgische-staatsoper.de%2Fexternal-images%2F3cb0287bcfd0a3a90f92a10b7d603cfa-r1-3e4e18e2.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85</g:additional_image_link>
     </item>
     <item>
+      <g:id>1905-neue-welten</g:id>
+      <g:title>NEUE WELTEN</g:title>
+      <g:description>Revazov/Peck</g:description>
+      <g:link>https://www.die-hamburgische-staatsoper.de/de/programm/ballett/1905-neue-welten</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fhamburgballett.die-hamburgische-staatsoper.de%2Fexternal-images%2F9475d57bf8ad1c803a6d7e63ba56c0ec-website-45c89be6.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>7.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Hamburgische Staatsoper</g:brand>
+      <g:custom_label_0>09.12.2026</g:custom_label_0>
+      <g:custom_label_1>ballett</g:custom_label_1>
+      <g:custom_label_2>Staatsoper, Großes Haus</g:custom_label_2>
+      <g:custom_label_3>19:30</g:custom_label_3>
+    </item>
+    <item>
       <g:id>2147483908-fuehrung-durch-die-staatsoper</g:id>
       <g:title>Führung durch die Staatsoper</g:title>
       <g:description>Führung durch die Staatsoper</g:description>
@@ -77,7 +77,7 @@
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Hamburgische Staatsoper</g:brand>
-      <g:custom_label_0>10.12.2026</g:custom_label_0>
+      <g:custom_label_0>14.12.2026</g:custom_label_0>
       <g:custom_label_1>sonstiges</g:custom_label_1>
       <g:custom_label_2>Staatsoper, Treffpunkt: Bühneneingang</g:custom_label_2>
       <g:custom_label_3>13:30</g:custom_label_3>
@@ -105,14 +105,14 @@
       <g:description>John Neumeier</g:description>
       <g:link>https://www.die-hamburgische-staatsoper.de/de/programm/ballett/201-der-nussknacker</g:link>
       <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fhamburgballett.die-hamburgische-staatsoper.de%2Fexternal-images%2F1f7ac90e63147b590c945f46ece1d506-website-143bc418.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
-      <g:price>119.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
+      <g:price>9.00 EUR</g:price>
+      <g:availability>out of stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Hamburgische Staatsoper</g:brand>
-      <g:custom_label_0>27.12.2026</g:custom_label_0>
+      <g:custom_label_0>16.12.2026</g:custom_label_0>
       <g:custom_label_1>ballett</g:custom_label_1>
       <g:custom_label_2>Staatsoper, Großes Haus</g:custom_label_2>
-      <g:custom_label_3>14:00</g:custom_label_3>
+      <g:custom_label_3>19:30</g:custom_label_3>
       <g:additional_image_link>https://wsrv.nl/?url=https%3A%2F%2Fwww.die-hamburgische-staatsoper.de%2Fexternal-images%2F135dbb0e0ec7ddfd5a5f7ad2b740d57c-website-a0956b55.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85,https://wsrv.nl/?url=https%3A%2F%2Fwww.die-hamburgische-staatsoper.de%2Fexternal-images%2Fb0a963b04807ef81a2b600d646d51df7-website-a6998d41.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85,https://wsrv.nl/?url=https%3A%2F%2Fwww.die-hamburgische-staatsoper.de%2Fexternal-images%2Fa885e01159524e88cbc1dcdae0695685-website-e3438803.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85,https://wsrv.nl/?url=https%3A%2F%2Fwww.die-hamburgische-staatsoper.de%2Fexternal-images%2F8588bf8ecae6f45a1bbd250da32d8489-website-22880438.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85,https://wsrv.nl/?url=https%3A%2F%2Fwww.die-hamburgische-staatsoper.de%2Fexternal-images%2F587a250889667a565d63454e5c448884-website-a65d40a9.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85,https://wsrv.nl/?url=https%3A%2F%2Fwww.die-hamburgische-staatsoper.de%2Fexternal-images%2F5a4e72320c52e8c004910d422744aba4-website-952b69c3.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85,https://wsrv.nl/?url=https%3A%2F%2Fwww.die-hamburgische-staatsoper.de%2Fexternal-images%2Fae164e916150771e68c6f7c178d3fa0d-website-d9b06caa.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85,https://wsrv.nl/?url=https%3A%2F%2Fwww.die-hamburgische-staatsoper.de%2Fexternal-images%2Ff37849c004f12f5aa6a2932c539ba41f-website-7bc1df68.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85,https://wsrv.nl/?url=https%3A%2F%2Fwww.die-hamburgische-staatsoper.de%2Fexternal-images%2Fa2b80e99359f933acdc3f1fb07920944-website-5168e006.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85,https://wsrv.nl/?url=https%3A%2F%2Fwww.die-hamburgische-staatsoper.de%2Fexternal-images%2F4bbcda7dcc49d140097911b989d24c7b-website-871e9573.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85,https://wsrv.nl/?url=https%3A%2F%2Fwww.die-hamburgische-staatsoper.de%2Fexternal-images%2Fb96b1fca65ae2657fec0e3091c7b5594-website-b4cce2b3.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85,https://wsrv.nl/?url=https%3A%2F%2Fwww.die-hamburgische-staatsoper.de%2Fexternal-images%2F19aecb588fc90a0bd20dd6aa96f04cb4-website-f9a74af6.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85,https://wsrv.nl/?url=https%3A%2F%2Fwww.die-hamburgische-staatsoper.de%2Fexternal-images%2Fade58eac7bfed1ac0391bdcbec4952f9-website-e024dbb0.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85,https://wsrv.nl/?url=https%3A%2F%2Fwww.die-hamburgische-staatsoper.de%2Fexternal-images%2Fe87069af563cd29fd8f79e6d05d72e0a-website-dde2b9ef.webp%3Fw%3D2000&amp;w=1200&amp;output=jpg&amp;q=85</g:additional_image_link>
     </item>
     <item>
