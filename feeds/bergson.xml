@@ -5,21 +5,6 @@
     <link>https://bergson.com/programm</link>
     <description>Upcoming events – Bergson</description>
     <item>
-      <g:id>koennen-wir-die-welt-retten-8-dezember-2026</g:id>
-      <g:title>Können wir die Welt retten?</g:title>
-      <g:description>Trotz Klimawandel und Artensterben gibt es Grund zur Hoffnung: wenn wir verstehen, was passiert, und selbst aktiv werden. Wissenschaftsjournalist und TV-Moderator Dirk Steffens und Bestsellerautor Marc Elsberg erklären in der Bergson Akademie verständlich, warum die Natur und das Klima unter Druck stehen, welche Folgen das für unser Leben hat und vor allem, welche Lösungen es bereits gibt. Statt nur Probleme zu beschreiben, zeigen sie, dass jeder Einzelne etwas bewirken kann und dass es viele positive Entwicklungen gibt, die Hoffnung machen. Wer wissen will, wie Zusammenhänge zwischen Naturphänomenen unser Leben beeinflussen und wer Inspiration sucht, um selbst etwas zum Positiven zu verändern, dem bietet dieser Abend jede Menge Stoff zum Nachdenken und Mitreden.</g:description>
-      <g:link>https://bergson.com/event/koennen-wir-die-welt-retten-8-dezember-2026</g:link>
-      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2328%2Ffa49ad%2FAkademie_Website_Artwork_261208_Welten%2520Retten_260724.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
-      <g:price>25.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Bergson</g:brand>
-      <g:custom_label_0>08.12.2026</g:custom_label_0>
-      <g:custom_label_1>wort</g:custom_label_1>
-      <g:custom_label_2>Elektra Tonquartier</g:custom_label_2>
-      <g:custom_label_3>19:00</g:custom_label_3>
-    </item>
-    <item>
       <g:id>health-n-harmony-10-dezember-2026</g:id>
       <g:title>HEALTH’N’HARMONY</g:title>
       <g:description>Entspannt in den Feierabend: Bei der Afterwork-Edition von „Health ’n’ Harmony“ verbinden sich Yoga und Live-Musik zu einem besonderen Wohlfühlerlebnis. Gemeinsam mit unseren Yoga-Instructors und Bergson Artists bringst Du Körper und Geist in Einklang – ideal für alle Level, ganz ohne Vorkenntnisse.</g:description>
@@ -641,7 +626,7 @@
       <g:link>https://bergson.com/event/bergson-silvesterparty</g:link>
       <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1715%2F7b91a8%2F_DSC2544_bySimonHaseneder.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
       <g:price>49.00 EUR</g:price>
-      <g:availability>out of stock</g:availability>
+      <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Bergson</g:brand>
       <g:custom_label_0>31.12.2026</g:custom_label_0>
@@ -1520,6 +1505,21 @@
       <g:custom_label_3>20:00</g:custom_label_3>
     </item>
     <item>
+      <g:id>health-n-harmony-14-februar-2027</g:id>
+      <g:title>HEALTH’N’HARMONY</g:title>
+      <g:description>In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.</g:description>
+      <g:link>https://bergson.com/event/health-n-harmony-14-februar-2027</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1664%2F7a678a%2FYoga.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>24.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>14.02.2027</g:custom_label_0>
+      <g:custom_label_1>tanz-bewegung;yoga</g:custom_label_1>
+      <g:custom_label_2>Loft</g:custom_label_2>
+      <g:custom_label_3>11:00</g:custom_label_3>
+    </item>
+    <item>
       <g:id>liebe-14-februar-2027</g:id>
       <g:title>Liebe</g:title>
       <g:description>Am Valentinstag widmet sich Navid Kermani in Lesung und Gespräch dem Thema Liebe. Im Zentrum steht Robert Schumanns berühmte „Dichterliebe“, gesungen von der international gefeierten Sopranistin Hanna-Elisabeth Müller und begleitet von Christoph Traxler am Klavier. Ergänzt durch weitere Lieder von Schumann, Mahler, Poulenc, Brahms und Richard Strauss entsteht ein bewegender Abend über Liebe, Sehnsucht und Verlust – mit großer Literatur und Musik auf höchstem Niveau.</g:description>
@@ -1697,6 +1697,21 @@
       <g:custom_label_0>28.02.2027</g:custom_label_0>
       <g:custom_label_1>kind-familie;klassik</g:custom_label_1>
       <g:custom_label_2>Freiraum</g:custom_label_2>
+      <g:custom_label_3>11:00</g:custom_label_3>
+    </item>
+    <item>
+      <g:id>health-n-harmony-28-februar-2027</g:id>
+      <g:title>HEALTH’N’HARMONY</g:title>
+      <g:description>In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.</g:description>
+      <g:link>https://bergson.com/event/health-n-harmony-28-februar-2027</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1664%2F7a678a%2FYoga.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>24.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>28.02.2027</g:custom_label_0>
+      <g:custom_label_1>tanz-bewegung;yoga</g:custom_label_1>
+      <g:custom_label_2>Loft</g:custom_label_2>
       <g:custom_label_3>11:00</g:custom_label_3>
     </item>
     <item>
@@ -2105,6 +2120,21 @@
       <g:custom_label_3>16:00</g:custom_label_3>
     </item>
     <item>
+      <g:id>health-n-harmony-28-maerz-2027</g:id>
+      <g:title>HEALTH’N’HARMONY</g:title>
+      <g:description>In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.</g:description>
+      <g:link>https://bergson.com/event/health-n-harmony-28-maerz-2027</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1664%2F7a678a%2FYoga.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>24.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>28.03.2027</g:custom_label_0>
+      <g:custom_label_1>tanz-bewegung;yoga</g:custom_label_1>
+      <g:custom_label_2>Loft</g:custom_label_2>
+      <g:custom_label_3>11:00</g:custom_label_3>
+    </item>
+    <item>
       <g:id>love-stories-03-april-2027</g:id>
       <g:title>LOVE/STORIES</g:title>
       <g:description>LOVE / STORIES bringt im Bergson die beliebtesten Romance-Autor live auf die Bühne – mit neuesten Büchern, persönlichen Einblicken, Meet &amp; Greets, Signierstunden und ganz viel Enemies to Lovers, Slow Burn &amp; Romantasy. Entdecke außerdem neuen Lesestoff im Bookstore, entspanne im Silent-Reading-Bereich, werde kreativ an den DIY-Stationen und genieße Snacks &amp; Drinks – das Line-up folgt asap!</g:description>
@@ -2210,6 +2240,21 @@
       <g:custom_label_3>11:00</g:custom_label_3>
     </item>
     <item>
+      <g:id>health-n-harmony-11-april-2027</g:id>
+      <g:title>HEALTH’N’HARMONY</g:title>
+      <g:description>In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.</g:description>
+      <g:link>https://bergson.com/event/health-n-harmony-11-april-2027</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1664%2F7a678a%2FYoga.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>24.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>11.04.2027</g:custom_label_0>
+      <g:custom_label_1>tanz-bewegung;yoga</g:custom_label_1>
+      <g:custom_label_2>Loft</g:custom_label_2>
+      <g:custom_label_3>11:00</g:custom_label_3>
+    </item>
+    <item>
       <g:id>bergson-jazz-orchestra-the-music-of-frank-sinatra-and-count-basie-11-april-2027</g:id>
       <g:title>Bergson Jazz Orchestra: The Music of Frank Sinatra and Count Basie</g:title>
       <g:description>Die Zusammenarbeit von Frank Sinatra und Count Basie zählt zu den berühmtesten Partnerschaften der Swing- und Big-Band-Geschichte. Neben gemeinsam produzierten Studioalben standen sie auch häufig gemeinsam auf der Bühne, unter anderem im schillernden Las Vegas und auf internationalen Tourneen. Das kraftvolle, swingende Spiel des Count Basie Orchestra passte hervorragend zu Sinatras lässigem, warmen und erzählerischen Gesang. Unser großes Bergson Jazz Orchestra bringt diese Atmosphäre nun zurück und lässt für Dich die größten Klassiker in kraftvollen Arrangements neu aufleben. Elegante, romantische Balladen und temperamentvolle Swing-Hymnen erwarten Dich.</g:description>
@@ -2298,6 +2343,21 @@
       <g:custom_label_1>jazz</g:custom_label_1>
       <g:custom_label_2>Elektra Tonquartier</g:custom_label_2>
       <g:custom_label_3>19:00</g:custom_label_3>
+    </item>
+    <item>
+      <g:id>health-n-harmony-18-april-2027</g:id>
+      <g:title>HEALTH’N’HARMONY</g:title>
+      <g:description>In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.</g:description>
+      <g:link>https://bergson.com/event/health-n-harmony-18-april-2027</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1664%2F7a678a%2FYoga.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>24.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>18.04.2027</g:custom_label_0>
+      <g:custom_label_1>tanz-bewegung;yoga</g:custom_label_1>
+      <g:custom_label_2>Loft</g:custom_label_2>
+      <g:custom_label_3>11:00</g:custom_label_3>
     </item>
     <item>
       <g:id>mental-gesund-bleiben-22-april-2027</g:id>
@@ -2465,6 +2525,21 @@
       <g:custom_label_3>11:00</g:custom_label_3>
     </item>
     <item>
+      <g:id>health-n-harmony-09-mai-2027</g:id>
+      <g:title>HEALTH’N’HARMONY</g:title>
+      <g:description>In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.</g:description>
+      <g:link>https://bergson.com/event/health-n-harmony-09-mai-2027</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1664%2F7a678a%2FYoga.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>24.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>09.05.2027</g:custom_label_0>
+      <g:custom_label_1>tanz-bewegung;yoga</g:custom_label_1>
+      <g:custom_label_2>Loft</g:custom_label_2>
+      <g:custom_label_3>11:00</g:custom_label_3>
+    </item>
+    <item>
       <g:id>humorkonzert-09-mai-2027</g:id>
       <g:title>Humorkonzert</g:title>
       <g:description>Humor in all seinen Facetten: Die Bergson Phil’ und Maximilian Maier präsentieren Musik und Texte voller Witz, Ironie und Esprit. Auf dem Programm stehen Klassiker wie Richard Strauss' Till Eulenspiegel, die Ouvertüre zu Donna Diana sowie eigens komponierte Werke der Bergson Artists. Literarische Texte von Martial bis Gerhard Polt sorgen für einen ebenso geistreichen wie vergnüglichen Abend – ein Plädoyer für Heiterkeit und die Kraft des Lachens.</g:description>
@@ -2540,6 +2615,21 @@
       <g:custom_label_3>19:00</g:custom_label_3>
     </item>
     <item>
+      <g:id>health-n-harmony-23-mai-2027</g:id>
+      <g:title>HEALTH’N’HARMONY</g:title>
+      <g:description>In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.</g:description>
+      <g:link>https://bergson.com/event/health-n-harmony-23-mai-2027</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1664%2F7a678a%2FYoga.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>24.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>23.05.2027</g:custom_label_0>
+      <g:custom_label_1>tanz-bewegung;yoga</g:custom_label_1>
+      <g:custom_label_2>Loft</g:custom_label_2>
+      <g:custom_label_3>11:00</g:custom_label_3>
+    </item>
+    <item>
       <g:id>judith-hill-letters-from-a-black-widow-29-mai-2027</g:id>
       <g:title>Judith Hill: „Letters From A Black Widow“</g:title>
       <g:description>Die Grammy-prämierte Gitarristin Judith Hill verlieh als Backgroundsängerin bereits Konzerten von Michael Jackson und Josh Groban eine besondere Tiefe. Auch mit Musik-Ikone Prince arbeitete Hill zusammen, er produzierte ihr funkiges Debutalbum „Back In Time“, darüber hinaus waren die beiden auch ein Liebespaar. Nachdem Prince 2016 verstorben war, wurde Hill allerdings von den Boulevardmedien als „Schwarze Witwe“ abgestempelt, was sie schwer belastete und sie fast ihre Karriere gekostet hätte. Bis sie den Entschluss fasste, ihre Gefühle in Musik zu übersetzen. Das Ergebnis heißt „Letters From A Black Widow“ ein Album das roh und verletzlich, aber auch kraftvoll, orchestral und mitreißend ist.</g:description>
@@ -2582,6 +2672,21 @@
       <g:custom_label_0>06.06.2027</g:custom_label_0>
       <g:custom_label_1>kind-familie;klassik</g:custom_label_1>
       <g:custom_label_2>Freiraum</g:custom_label_2>
+      <g:custom_label_3>11:00</g:custom_label_3>
+    </item>
+    <item>
+      <g:id>health-n-harmony-06-juni-2027</g:id>
+      <g:title>HEALTH’N’HARMONY</g:title>
+      <g:description>In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.</g:description>
+      <g:link>https://bergson.com/event/health-n-harmony-06-juni-2027</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1664%2F7a678a%2FYoga.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>24.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>06.06.2027</g:custom_label_0>
+      <g:custom_label_1>tanz-bewegung;yoga</g:custom_label_1>
+      <g:custom_label_2>Loft</g:custom_label_2>
       <g:custom_label_3>11:00</g:custom_label_3>
     </item>
     <item>
@@ -2673,6 +2778,21 @@
       <g:custom_label_1>klassik</g:custom_label_1>
       <g:custom_label_2>Elektra Tonquartier</g:custom_label_2>
       <g:custom_label_3>19:00</g:custom_label_3>
+    </item>
+    <item>
+      <g:id>health-n-harmony-20-juni-2027</g:id>
+      <g:title>HEALTH’N’HARMONY</g:title>
+      <g:description>In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.</g:description>
+      <g:link>https://bergson.com/event/health-n-harmony-20-juni-2027</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1664%2F7a678a%2FYoga.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>24.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>20.06.2027</g:custom_label_0>
+      <g:custom_label_1>tanz-bewegung;yoga</g:custom_label_1>
+      <g:custom_label_2>Loft</g:custom_label_2>
+      <g:custom_label_3>11:00</g:custom_label_3>
     </item>
     <item>
       <g:id>true-crime-in-music-25-juni-2027</g:id>
@@ -2868,6 +2988,21 @@
       <g:custom_label_1>jazz;partys-festivals</g:custom_label_1>
       <g:custom_label_2>Elektra Tonquartier</g:custom_label_2>
       <g:custom_label_3>20:30</g:custom_label_3>
+    </item>
+    <item>
+      <g:id>health-n-harmony-18-juli-2027</g:id>
+      <g:title>HEALTH’N’HARMONY</g:title>
+      <g:description>In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.</g:description>
+      <g:link>https://bergson.com/event/health-n-harmony-18-juli-2027</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1664%2F7a678a%2FYoga.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>24.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>18.07.2027</g:custom_label_0>
+      <g:custom_label_1>tanz-bewegung;yoga</g:custom_label_1>
+      <g:custom_label_2>Loft</g:custom_label_2>
+      <g:custom_label_3>11:00</g:custom_label_3>
     </item>
     <item>
       <g:id>alle-beethoven-symphonien-von-franz-liszt-5</g:id>

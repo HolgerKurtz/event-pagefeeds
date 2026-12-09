@@ -428,10 +428,10 @@
  },
  "https://bergson.com/event/bergson-silvesterparty": {
   "description": "Auf geht’s, wir feiern gemeinsam ins neue Jahr! Unser großes Atrium und die Beletage bieten Dir und Deinen Freund:innen in der letzten Nacht des Jahres 2026 jede Menge Platz zum Tanzen und Feiern. Im denkmalgeschützten ehemaligen Heizwerk erwartet Dich ein Silvesterabend in spektakulärer Atmosphäre.",
-  "fetched": "2026-12-06",
+  "fetched": "2026-12-09",
   "price": 49.0,
   "sold_out": false,
-  "ticket": ""
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16077/38271/"
  },
  "https://bergson.com/event/bergson-voices-musik-der-hoffnung-08-mai-2027": {
   "description": "Die Bergson Voices widmen sich in diesem Konzert der Hoffnung – mit Werken, die in Zeiten größter Bedrängnis entstanden und dennoch Zuversicht ausstrahlen. Dietrich Bonhoeffers „Von guten Mächten“ und Rudi Springs einfühlsame Vertonung stehen ebenso auf dem Programm wie Musik der in Theresienstadt inhaftierten und später ermordeten Komponisten Viktor Ullmann und Gideon Klein, deren Werke eindrucksvoll von der Kraft der Kunst selbst unter unmenschlichsten Bedingungen zeugen. Mit Arvo Pärts innigem Friedensgebet „Da pacem Domine“ und Bachs berühmter „Chaconne“ – in einer Fassung für Streichtrio – spannt sich der Bogen von Trost und Erinnerung bis hin zu Hoffnung und Versöhnung. Ein bewegender Konzertabend über die Kraft der Musik, selbst in dunkelsten Zeiten Licht zu schenken.",
@@ -965,12 +965,26 @@
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10132/41786/"
  },
+ "https://bergson.com/event/health-n-harmony-06-juni-2027": {
+  "description": "In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.",
+  "fetched": "2026-12-09",
+  "price": 24.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10132/48390/"
+ },
  "https://bergson.com/event/health-n-harmony-06-mai-2027": {
   "description": "Entspannt in den Feierabend: Bei der Afterwork-Edition von „Health ’n’ Harmony“ verbinden sich Yoga und Live-Musik zu einem besonderen Wohlfühlerlebnis. Gemeinsam mit unseren Yoga-Instructors und Bergson Artists bringst Du Körper und Geist in Einklang – ideal für alle Level, ganz ohne Vorkenntnisse.",
   "fetched": "2026-11-12",
   "price": 24.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16407/47698/"
+ },
+ "https://bergson.com/event/health-n-harmony-09-mai-2027": {
+  "description": "In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.",
+  "fetched": "2026-12-09",
+  "price": 24.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10132/48388/"
  },
  "https://bergson.com/event/health-n-harmony-10-dezember-2026": {
   "description": "Entspannt in den Feierabend: Bei der Afterwork-Edition von „Health ’n’ Harmony“ verbinden sich Yoga und Live-Musik zu einem besonderen Wohlfühlerlebnis. Gemeinsam mit unseren Yoga-Instructors und Bergson Artists bringst Du Körper und Geist in Einklang – ideal für alle Level, ganz ohne Vorkenntnisse.",
@@ -986,12 +1000,26 @@
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16407/47699/"
  },
+ "https://bergson.com/event/health-n-harmony-11-april-2027": {
+  "description": "In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.",
+  "fetched": "2026-12-09",
+  "price": 24.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10132/48386/"
+ },
  "https://bergson.com/event/health-n-harmony-11-maerz-2027": {
   "description": "Entspannt in den Feierabend: Bei der Afterwork-Edition von „Health ’n’ Harmony“ verbinden sich Yoga und Live-Musik zu einem besonderen Wohlfühlerlebnis. Gemeinsam mit unseren Yoga-Instructors und Bergson Artists bringst Du Körper und Geist in Einklang – ideal für alle Level, ganz ohne Vorkenntnisse.",
   "fetched": "2026-11-12",
   "price": 24.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16407/47701/"
+ },
+ "https://bergson.com/event/health-n-harmony-14-februar-2027": {
+  "description": "In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.",
+  "fetched": "2026-12-09",
+  "price": 24.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10132/48383/"
  },
  "https://bergson.com/event/health-n-harmony-14-januar-2027": {
   "description": "Entspannt in den Feierabend: Bei der Afterwork-Edition von „Health ’n’ Harmony“ verbinden sich Yoga und Live-Musik zu einem besonderen Wohlfühlerlebnis. Gemeinsam mit unseren Yoga-Instructors und Bergson Artists bringst Du Körper und Geist in Einklang – ideal für alle Level, ganz ohne Vorkenntnisse.",
@@ -1007,6 +1035,13 @@
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16407/47700/"
  },
+ "https://bergson.com/event/health-n-harmony-18-april-2027": {
+  "description": "In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.",
+  "fetched": "2026-12-09",
+  "price": 24.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10132/48387/"
+ },
  "https://bergson.com/event/health-n-harmony-18-februar-2027": {
   "description": "Entspannt in den Feierabend: Bei der Afterwork-Edition von „Health ’n’ Harmony“ verbinden sich Yoga und Live-Musik zu einem besonderen Wohlfühlerlebnis. Gemeinsam mit unseren Yoga-Instructors und Bergson Artists bringst Du Körper und Geist in Einklang – ideal für alle Level, ganz ohne Vorkenntnisse.",
   "fetched": "2026-11-12",
@@ -1014,12 +1049,47 @@
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16407/47702/"
  },
+ "https://bergson.com/event/health-n-harmony-18-juli-2027": {
+  "description": "In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.",
+  "fetched": "2026-12-09",
+  "price": 24.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10132/48392/"
+ },
  "https://bergson.com/event/health-n-harmony-20-dezember-2026": {
   "description": "Wie wär’s mit ein bisschen Me-Time am Sonntagvormittag? Unser beliebtes Fusion-Event, bei dem wir für Dich Yoga und Live-Musik miteinander kombinieren, bietet Dir die perfekte Gelegenheit dafür! Pack Deine Yogamatte ein und schon bist Du ready für unser Bergson Yogakonzert. Unter Anleitung unserer Yoga-Instructors machen wir gemeinsam Yoga-Übungen zur Musik unserer Bergson Artists und bringen Körper und Geist miteinander in Einklang. Ob Du bereits geübt bist, oder Lust hast, mal was Neues zu probieren: Die Veranstaltung ist für alle Level geeignet – es sind keine Vorkenntnisse nötig. Ganz unter dem Motto „Health ’n’ Harmony” kannst Du Dir was Gutes tun – hier bei uns, im Bergson Kunstkraftwerk!",
   "fetched": "2026-11-12",
   "price": 24.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10132/41787/"
+ },
+ "https://bergson.com/event/health-n-harmony-20-juni-2027": {
+  "description": "In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.",
+  "fetched": "2026-12-09",
+  "price": 24.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10132/48391/"
+ },
+ "https://bergson.com/event/health-n-harmony-23-mai-2027": {
+  "description": "In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.",
+  "fetched": "2026-12-09",
+  "price": 24.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10132/48389/"
+ },
+ "https://bergson.com/event/health-n-harmony-28-februar-2027": {
+  "description": "In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.",
+  "fetched": "2026-12-09",
+  "price": 24.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10132/48384/"
+ },
+ "https://bergson.com/event/health-n-harmony-28-maerz-2027": {
+  "description": "In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.",
+  "fetched": "2026-12-09",
+  "price": 24.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10132/48385/"
  },
  "https://bergson.com/event/health-n-harmony-31-januar-2027": {
   "description": "In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.",
