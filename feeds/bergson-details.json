@@ -132,6 +132,13 @@
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17029/47799/"
  },
+ "https://bergson.com/event/alina-friederichs-fett-lesetour-20-mai-2027": {
+  "description": "Erlebe Alina Friederichs live mit ihrem Debütbuch „FETT“: Schonungslos ehrlich und mit viel Humor spricht sie über Körperbilder, Body Shaming, Selbstliebe und das Gefühl, immer zu viel zu sein.",
+  "fetched": "2026-12-10",
+  "price": 29.9,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/18265/48910/"
+ },
  "https://bergson.com/event/alle-beethoven-symphonien-von-franz-liszt": {
   "description": "Die neun Beethoven-Symphonien in der Bearbeitung von Franz Liszt gehören zu den größten Herausforderungen der Klavierliteratur. Was sonst ein ganzes Orchester spielt, muss hier ein:e Pianist:in allein bewältigen. Den Auftakt des selten gespielten Gesamtzyklus gestaltet Steinway Prizewinner Jiaxin Min mit Beethovens 1. Symphonie und der monumentalen „Eroica“. Ein außergewöhnliches Konzerterlebnis, das Beethoven und Liszt zugleich hörbar macht.",
   "fetched": "2026-11-12",
@@ -418,6 +425,13 @@
   "price": 28.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10049/38729/"
+ },
+ "https://bergson.com/event/bergson-schaulager-x-jan-kuck-17-dezember-2026": {
+  "description": "Entdecke die Werkschau des Konzeptkünstlers Jan Kuck im Bergson Schaulager bei einer exklusiven Führung mit dem Künstler und Kuratorin Jana Vedra. Erfahre mehr über seine Lichtinstallationen und gesellschaftlich relevanten Arbeiten.",
+  "fetched": "2026-12-10",
+  "price": 0.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17727/48909/"
  },
  "https://bergson.com/event/bergson-silvesterdinner": {
   "description": "Feier Deinen Jahreswechsel stilvoll bei uns im Bergson! Mit einem erlesenen Vier-Gänge-Silvestermenü sowie einer ausgelassenen Party mit Live-Musik im Anschluss starten wir ins neue Jahr!",
