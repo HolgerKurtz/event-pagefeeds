@@ -1,13 +1,13 @@
 {
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/168-ballett-werkstatt": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://hamburgballett.die-hamburgische-staatsoper.de/external-images/642165fdad7a4952fb149c83ee2724b1-website-6a91a557.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/174-matthaeus-passion": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/f9c50a2d316d61d9b4278c768a3e6837-website-d776f7df.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/01cd233d06ef29ac8cc4211b5050b4f9-website-bdcb545c.webp?w=2000",
@@ -20,13 +20,25 @@
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/1905-neue-welten": {
   "description": "",
-  "fetched": "2026-11-11",
-  "gallery": [],
+  "fetched": "2026-12-11",
+  "gallery": [
+   "https://www.die-hamburgische-staatsoper.de/external-images/a01c8b66265b84703ad6fe7dbfd38078-website-7b47a80b.webp?w=2000",
+   "https://www.die-hamburgische-staatsoper.de/external-images/18cb01d68923f9eb5f6eb98a4afa513c-website-71db1fa4.webp?w=2000",
+   "https://www.die-hamburgische-staatsoper.de/external-images/3dec30691f3e6dfdfdb77256722cb421-website-63eafc93.webp?w=2000",
+   "https://www.die-hamburgische-staatsoper.de/external-images/0d6a53079ce76481309deaf5c11ec99c-website-7f4ae2a4.webp?w=2000",
+   "https://www.die-hamburgische-staatsoper.de/external-images/edbfe55be2902e9e836b50d38545e15f-website-8e5edc96.webp?w=2000",
+   "https://www.die-hamburgische-staatsoper.de/external-images/e3e9d6ceeffc13e0d434b4d0c1b43d5d-website-59b2e72d.webp?w=2000",
+   "https://www.die-hamburgische-staatsoper.de/external-images/c4f46b009a115c450262f643ef10ddf1-website-b2775095.webp?w=2000",
+   "https://www.die-hamburgische-staatsoper.de/external-images/54a28ca33d7d21216ac4af40c5c37934-website-1796c933.webp?w=2000",
+   "https://www.die-hamburgische-staatsoper.de/external-images/5819b870b1f37b15b70d30ada7cafc8c-website-ddfd7d96.webp?w=2000",
+   "https://www.die-hamburgische-staatsoper.de/external-images/41218c8350dd202191bf0dc3be4f82dd-website-ad373127.webp?w=2000",
+   "https://www.die-hamburgische-staatsoper.de/external-images/7ebcd5dc17e5755793697c90ea74e62f-website-dcd20e97.webp?w=2000"
+  ],
   "image": "https://hamburgballett.die-hamburgische-staatsoper.de/external-images/9475d57bf8ad1c803a6d7e63ba56c0ec-website-45c89be6.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/1911-wunderland": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/194bc1cb306efeac010ebaaf38dd1616-website-28c6142f.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/d1253c9229f575841d3496c3acecd1bf-website-c0a23b1f.webp?w=2000",
@@ -37,11 +49,11 @@
    "https://www.die-hamburgische-staatsoper.de/external-images/2b52a712d5ec2f26e36c06a80e3a668b-website-aaa5e612.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/2d72e74a2893400a4fac0c0b2e2aa2f3-website-04f02995.webp?w=2000"
   ],
-  "image": "https://hamburgballett.die-hamburgische-staatsoper.de/external-images/f5ab8a9bf56ffff074429979f86ed8a9-website-ab7187c0.webp?w=2000"
+  "image": "https://hamburgballett.die-hamburgische-staatsoper.de/external-images/041eea46af2a84af04ba074c62b05cdf-website-6415c1bb.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/1970-scirocco": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/f0fa6b6124b74a5b2a4b70d38916a8cf-website-0ec4ab89.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/5a8e178a9a4d1beb7573482e9099ff5f-website-d3095e6d.webp?w=2000",
@@ -57,13 +69,13 @@
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/1974-mittsu-virginia-woolf": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://hamburgballett.die-hamburgische-staatsoper.de/external-images/3725c20e52c68934f6d911f17e197dcd-website-ac8effbf.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/201-der-nussknacker": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/135dbb0e0ec7ddfd5a5f7ad2b740d57c-website-a0956b55.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/b0a963b04807ef81a2b600d646d51df7-website-a6998d41.webp?w=2000",
@@ -84,7 +96,7 @@
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/203-ein-sommernachtstraum": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/fe2868a58758fc515244748cd0c2b562-website-1fa6736a.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/8d5ae705c49de7d98551795855de855a-website-d8918941.webp?w=2000",
@@ -102,7 +114,7 @@
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/205-erste-schritte": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/9d8960bd508ce88e8bf4ed5c16cd5b68-website-6b72126b.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/131f23d6e7fe6cf2a08f27ffb254f8d4-website-cdb6085e.webp?w=2000",
@@ -114,13 +126,13 @@
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/206-nijinsky-gala": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://hamburgballett.die-hamburgische-staatsoper.de/external-images/6b6e1a062421c5336e19279854f5412f-website-a70ddde6.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/2147484877-romantic-evolution-s": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/035cd2fa3fe74e4a964623ac66bf843e-website-17b31215.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/8ecca7e09172e36becac71420badc094-website-a7a4e641.webp?w=2000",
@@ -133,15 +145,9 @@
   ],
   "image": "https://hamburgballett.die-hamburgische-staatsoper.de/external-images/de5ade879ee6cf5f8b036269d4f1c371-website-49490b27.webp?w=2000"
  },
- "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/2147484910-sneak-klub": {
-  "description": "",
-  "fetched": "2026-11-11",
-  "gallery": [],
-  "image": ""
- },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/2147484995-werkstatt-der-kreativitaet-xvii": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://hamburgballett.die-hamburgische-staatsoper.de/external-images/fe28bd2e5ff6804ab3608ce2d6bab3c6-website-d262e437.webp?w=2000"
  },
@@ -153,61 +159,61 @@
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/3047-tanz-fuer-mich": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/3048-tanz-fuer-mich": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/3050-patenklassen-ballett": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/3051-kantinentalk": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/3053-balletttester-innen": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/3054-ballettinsider-innen": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/3124-fast-forward": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://hamburgballett.die-hamburgische-staatsoper.de/external-images/2f7c84415bdee1e16fdafa7ba116c130-website-0ecb8f20.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/3141-inside-out": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/3146-eintauchen-ins-ballettzentrum": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
-  "image": ""
+  "image": "https://hamburgballett.die-hamburgische-staatsoper.de/external-images/9c21173cc934715adad8d605e26db749-website-09d5af1f.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/319-a-cinderella-story": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/f1629f39441ad4cccfa715ea284e0dac-website-1e479db9.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/f4d2f3affcfdb4dbab0ee4c1d9a287b6-website-e3069b50.webp?w=2000",
@@ -225,7 +231,7 @@
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/485-die-moewe": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/4296c579be36135fc43bbf79b879d379-website-076e9f68.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/7160512a76494d40a1be405855ac358d-website-97bd3f15.webp?w=2000",
@@ -239,7 +245,7 @@
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/566-die-kleine-meerjungfrau": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/3366b04591c1552e5dfcf050d0c89a72-website-4e0bdbd3.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/2f6b25fea0956764f0c864708dc958d1-website-e6dff790.webp?w=2000",
@@ -254,13 +260,13 @@
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/587-junge-choreograf-innen": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://hamburgballett.die-hamburgische-staatsoper.de/external-images/59c39fcfc607e45d4cb0bb806cd6eb36-website-ef69a63f.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/ballett/742-bundesjugendballett": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/a3a56c3ad71814d7dfb1f30f473cb8a6-website-e212f95b.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/1fd70110dfcec77a05760d8fc13ac416-r1-6653c764.webp?w=2000",
@@ -274,35 +280,37 @@
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/details/2147483908-fuehrung-durch-die-staatsoper": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
+   "https://www.die-hamburgische-staatsoper.de/external-images/9fe91af9c7f45383716ec3fec032e431-r1-3015b8da.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/e7c73ce5fc905c7e56395009794e4dad-r1-4207ce8b.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/c0d065c764d87a226549bd91eb19589c-r1-82ff2b79.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/025090c3bc1364e0534c68103859c95e-r1-3fabf77f.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/a00dd755643d833ea39aa94e35b5e264-r1-3d980188.webp?w=2000"
   ],
-  "image": "https://www.die-hamburgische-staatsoper.de/external-images/9fe91af9c7f45383716ec3fec032e431-r1-3015b8da.webp?w=2000"
+  "image": "https://www.die-hamburgische-staatsoper.de/external-images/c39fd942bbbffe2a94b9ea8a05c47683-website-be793d4d.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/details/2147484421-guided-tour-in-english": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
+   "https://www.die-hamburgische-staatsoper.de/external-images/c07792306b1c13184c4d3800b33079cf-r1-16f8114d.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/85ebe9797286c188191e674459ea3cf3-r1-48672a7b.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/a593374f83bec457fa98556cae3dfc89-r1-398edc63.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/89794564345fe9e7f47580307a979eeb-r1-fffee0fb.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/3cb0287bcfd0a3a90f92a10b7d603cfa-r1-3e4e18e2.webp?w=2000"
   ],
-  "image": "https://www.die-hamburgische-staatsoper.de/external-images/c07792306b1c13184c4d3800b33079cf-r1-16f8114d.webp?w=2000"
+  "image": "https://www.die-hamburgische-staatsoper.de/external-images/d7460b696b5c987c5eccb9cf3a5439a2-website-b56ca3e5.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/details/2147484767-fuehrung-durch-die-werkstaetten": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/e07a7daa23f741d6863913392507acd8-website-93c6715e.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/details/253-opern-werkstatt": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/5f701fe3098e3c3a683c0408c6818006-r1-14fd4f62.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/c7355ba9b208bfece0c3c5d5b94596d5-r1-b72acb10.webp?w=2000",
@@ -319,163 +327,139 @@
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484938-10-philharmonisches-konzert": {
   "description": "Erleben Sie Fagerlunds Orgelkonzert „Ad Spiram“ und Beethoven neu kombiniert in ZEITENLOS mit Iveta Apkalna und Omer Meir Wellber....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/5e430846223a35fc08dbff125b8986ec-website-a06c6002.webp?w=2000"
  },
- "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484939-2-kammerkonzert": {
-  "description": "Erleben Sie Caroline Shaw, Schostakowitsch und Beethoven in einem Kammerkonzert über Reflexion, Tiefe und innere Stimmen....",
-  "fetched": "2026-11-11",
-  "gallery": [],
-  "image": "https://www.die-hamburgische-staatsoper.de/external-images/504dbd04f4dbc012a818fe5c0254d4aa-website-ed2fb3a5.webp?w=2000"
- },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484941-3-kammerkonzert": {
   "description": "Erleben Sie Musik von Mustonen, Stefan Schäfer und Sibelius in einem Kammerkonzert über Einsamkeit und innere Weite....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/39dbadf17d49d6d0756762936cec91d8-website-6ab68584.webp?w=2000"
  },
- "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484942-3-philharmonisches-konzert": {
-  "description": "Erleben Sie Prokofjews Siebte und Beethovens Streichquartett op. 131 in der Fassung für Streichorchester unter Omer Meir Wellber....",
-  "fetched": "2026-11-11",
-  "gallery": [],
-  "image": "https://www.die-hamburgische-staatsoper.de/external-images/33cca907cca30fd5a04b5f1193312b94-website-3c4ea72f.webp?w=2000"
- },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484943-4-kammerkonzert": {
   "description": "Erleben Sie Beethoven, Schubert und Dejan Lazić in einem Kammerkonzert über Verwandlung, Variation und musikalisches Weiterdenken....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/d42133d06011bda2556d2ba939600e8f-website-f5e832a1.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484944-4-philharmonisches-konzert": {
   "description": "Erleben Sie Bergs Violinkonzert und Schostakowitschs Fünfte mit Christian Tetzlaff und dem Philharmonischen Staatsorchester Hamburg....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/3e21569690d337e3c55fe9a045c7e1fe-website-f1ca966d.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484945-5-kammerkonzert": {
   "description": "Erleben Sie Xenakis, Kagel und Schostakowitsch in einem Kammerkonzert über Revolution, Aufbruch und musikalische Veränderung....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/7508102de045c8ff7a2f46100f4cf164-website-5d205dbb.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484946-5-philharmonisches-konzert": {
   "description": "Erleben Sie Beethoven und Unsuk Chin sowie neue Klangräume aus vier Sinfonien Beethovens mit Sheng-Solist Wei Wu....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/39c888643432d15893a7cce775733e19-website-4be01711.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484947-6-kammerkonzert": {
   "description": "Erleben Sie Ligeti, Beethoven, Gershwin und Leon Gurvitch in einem Kammerkonzert über Freiheit und musikalische Grenzen....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/fe0a21aa4d1f4725e3f4be8b51627736-website-d58904a7.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484948-6-philharmonisches-konzert": {
   "description": "Erleben Sie Mahlers monumentale „Auferstehungssinfonie“ mit großem Orchester, Chor und Solistinnen unter Anja Bihlmaier....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/1fd41b54a96aaf8a90135e02e32c14f0-website-5e451843.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484949-7-philharmonisches-konzert": {
   "description": "Erleben Sie Strauss, Philip Glass und Dvořák mit dem Saxophonquartett Kebyart und dem Philharmonischen Staatsorchester Hamburg....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/12979e2d5a1682d614197668eeefcd67-website-7d0acbb2.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484950-8-philharmonisches-konzert": {
   "description": "Erleben Sie Schönbergs „Erwartung“ und Mahlers Fünfte unter Kent Nagano – ein Konzert zwischen Einsamkeit und großer Klangvision....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/960ba2fd0aa0e42277daad77e4017812-website-e6edc2ec.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484951-9-philharmonisches-konzert": {
   "description": "Erleben Sie Beethovens Violinkonzert mit Midori sowie Prokofjew und Schubert unter der Leitung von Omer Meir Wellber....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/2b1e7d0b70b1a359090b78e8585e78e8-website-737123e9.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484955-kammerkonzert-der-orchesterakademie": {
   "description": "Erleben Sie die jungen Musiker:innen der Orchesterakademie mit Werken von Françaix, Ravel und Dvořák in der Elbphilharmonie....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/61f093365596051e09f6221e36a39751-website-409141dc.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484956-silvesterkonzert": {
   "description": "Feiern Sie den Jahreswechsel mit Johann Strauß, einer Uraufführung und Wiener Klassikern unter der Leitung von Omer Meir Wellber....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/3c2ad848298dfba9d0a41465fa1c2375-website-6f05985d.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484958-ueber-liebe-und-hass": {
   "description": "Erleben Sie Sofia Gubaidulinas Oratorium über die Urkräfte Liebe und Hass mit Solist:innen, Chören und großem Orchester....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/dec1cdf624c27345731535cf39822d3f-website-3c5cebd7.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484960-vier-gewinnt": {
   "description": "Erleben Sie „Vier gewinnt“, das Konzert der Preisträger:innen in der Laeiszhalle mit herausragenden jungen musikalischen Talenten....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/a479c4f39e37a61e6f8b315024e0b94d-website-8b36489a.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484961-sinneswandeln": {
   "description": "Erleben Sie „Sinneswandeln“, ein Konzert für Menschen mit und ohne Sehbeeinträchtigung, das Musik auf besondere Weise erfahrbar macht....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/5fbc374a811e8ba8ed1868504a9c7c1f-website-bc10e95d.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484964-konfetti-im-weltall": {
   "description": "Reisen Sie durch die Galaxie und entdecken Sie, wie Bilder des Weltraums zu Klängen werden – ein Familienkonzert ab Klasse 1....",
-  "fetched": "2026-11-11",
-  "gallery": [],
-  "image": ""
- },
- "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484967-kids-only-2-durch-das-wurmloch-hindurch": {
-  "description": "Ein Konzert nur für Kinder ab 8 Jahren, das mit Musik und Fantasie die Grenzen zwischen Zeit und Raum verschwimmen lässt....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484968-kids-only-3-pssst-streng-geheim": {
   "description": "Für 8- bis 11-Jährige: Geht auf Spurensuche durch die Musik und entdeckt versteckte Botschaften in einem geheimnisvollen Konzert....",
-  "fetched": "2026-11-11",
-  "gallery": [],
-  "image": ""
- },
- "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484971-club-zone-schall-und-rau-s-ch": {
-  "description": "Tauchen Sie ein in eine Welt voller Klänge und Beats: Die Club Zone für 12- bis 15-Jährige verbindet Musik, DJ-Sounds und Experimente....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484978-club-zone-zurueck-in-die-zukunft": {
   "description": "Reisen Sie musikalisch durch Vergangenheit, Gegenwart und Zukunft – mit Konzerten, DJ-Beats und Clubatmosphäre für 12- bis 15-Jährige....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484979-schade-schade-zu-spaet": {
   "description": "200 Jahre nach Beethovens Leichenbegängnis treffen letzte Worte berühmter Menschen auf Beethoven und Haydns Musik....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/d212bab7e4fe5d8dc8c3a6de5ecb2d04-website-b1a2da85.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/2147484980-ta-ta-ta-taaa": {
   "description": "Erleben Sie Beethoven mit dem ganzen Körper: ein Konzertstück für Kinder ab 6 Jahren über Klang, Fantasie und die Kraft der Musik....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/c6908fbbaa7dc4b0ea02e54b375e9c46-website-a30a1882.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/konzert/3149-croissant-mit-omer": {
   "description": "Schüler:innen ab Klasse 9 treffen Omer Meir Wellber backstage und erhalten bei Croissants exklusive Einblicke in Musik und Orchester....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/130-cavalleria-rusticana-amp-pagliacci": {
   "description": "Erleben Sie zwei Opern über Liebe, Eifersucht und Gewalt in einem Dorf, das von starren Strukturen und einem Ehrenkodex geprägt ist....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/03197a261f7833b0db0e4d790b3ecf35-website-d4d91eab.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/922bfed390cbc8da4fbd3202d4cf52aa-website-3cd5d81d.webp?w=2000",
@@ -492,7 +476,7 @@
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/138-madama-butterfly": {
   "description": "Erleben Sie Puccinis Madama Butterfly als bewegende Tragödie über Macht, Illusion und den Zusammenprall zweier ungleicher Welten....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/5df87ca71ae94e65e1f220663004ef88-website-5b3d0b86.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/a9ecaa9501b50368130f887b69d33f12-website-7cf3a355.webp?w=2000",
@@ -506,7 +490,7 @@
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/144-la-traviata": {
   "description": "Erleben Sie Verdis La traviata – die bewegende Geschichte von Violetta, Liebe und gesellschaftlichen Zwängen an der Hamburgischen Staatsoper....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/721192d4a558934895855166b4dd3ec5-website-e8c584d5.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/2172d0b31003df119c33713752452cfd-website-88273c7a.webp?w=2000",
@@ -522,34 +506,13 @@
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/1892-fuehrung-fuer-familien": {
   "description": "Entdecken Sie mit Ihrer Familie Bühne, Werkstätten, Probenräume und Requisitenfundus der Hamburgischen Staatsoper – für Kinder ab 6 Jahren....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
- "https://www.die-hamburgische-staatsoper.de/de/programm/oper/1904-ruslan-und-ljudmila": {
-  "description": "Erleben Sie Glinkas Ruslan und Ljudmila als Oper über Freiheit, Selbstbestimmung und individuelle Lebens- und Liebeswege....",
-  "fetched": "2026-11-11",
-  "gallery": [
-   "https://www.die-hamburgische-staatsoper.de/external-images/2d32bd0873e5289d16c7f308b7a67c27-website-aac87c09.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/3af63c0ed34616ba0b661aa7bb846930-website-d7a16a04.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/ed4ea0a74deda5963dae1b49297903d4-website-f4ebc61e.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/6687510bf8c2b9bb1d679d56bc5cf3ee-website-420d902a.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/6ab90add200d53ad53551ccd819b6d74-website-84898cce.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/d17a00fabe3ad5fd1408fa60fbdd71ff-website-2769f780.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/9dae46562548ecb6047cce665e41c7f9-website-63b4a8ef.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/7d52a8411b6df8d4ee7b2cdf04f7ad29-website-59e24192.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/dd864cad52a4625b245c717ca8d5be5f-website-066679cf.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/c0762bae436ed3d63d1dc77220893db5-website-ab8a34a5.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/b0e73f679208f94a7408854ccfda993d-website-0b0ed3a6.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/542c82f799edc5eb358fe5cf641ec6d7-website-2123a702.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/b8e0cb48383e29917d9835c9fedc65c8-website-59e24192.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/f9d0c818a6ce474daebfea7c70dc95ec-website-e612d678.webp?w=2000"
-  ],
-  "image": "https://www.die-hamburgische-staatsoper.de/external-images/baa56b38bc52353f8622f42eda418c82-website-e08b9e6e.webp?w=2000"
- },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/1907-die-grosse-stille": {
   "description": "Erleben Sie Mozarts Musik neu: Die große Stille verbindet große Fragen, tiefe Gefühle und eine Reise in ferne musikalische Welten....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/815b54dae3260b6c97f505d4f68613b4-website-c24617ab.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/a0a831aaae7aba3de704811337a371ad-website-0635bc18.webp?w=2000",
@@ -568,7 +531,7 @@
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/1909-il-barbiere-di-siviglia": {
   "description": "Erleben Sie Rossinis Il barbiere di Siviglia mit Komik, Krisen und virtuosen Koloraturen – ein Meisterwerk über menschliche Beziehungen....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/30823273a4e0347787485627feaa3c15-website-0e8d3b9e.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/9611bc46257f0e6b93d2cee47cb034f3-website-0e8d3b9e.webp?w=2000",
@@ -586,29 +549,9 @@
   ],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/53352d85255e6dffe294c8c4b6f763ec-website-c5b0b39f.webp?w=2000"
  },
- "https://www.die-hamburgische-staatsoper.de/de/programm/oper/1935-dido-and-aeneas": {
-  "description": "Erleben Sie Dido and Aeneas als einzigartiges Musiktheater, in dem Live-Animation und Purcells Barockmusik Liebe und Verrat erzählen....",
-  "fetched": "2026-11-11",
-  "gallery": [
-   "https://www.die-hamburgische-staatsoper.de/external-images/73d6ac612021f86e2f5102f1cacf5bbe-website-4ac2fb22.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/6b8510b8530c5682777edb730d1ba779-website-dc432913.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/6c0057bcb8183ebbb690cb0a2d98ca0b-website-9201608e.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/01906460bc6f26a9e00b7c7572194622-website-e978f2b9.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/029ac62ad747addef09d714c9f6b55a1-website-e0c0cd87.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/1c1d8bf4c3267fcb9413b8f506b113af-website-e0c0cd87.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/5783bdce901b285199979378622bc001-website-77177a29.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/6407e514f36451929a3635125791a211-website-c40376a0.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/e27a3c60ff4494d7d1c4a215b2139ee4-website-0548a721.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/45ad7da51892065e2d806d04660c3174-website-446a8524.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/9ce38759955b8b0c0dc555d06151dc65-website-90c7cadb.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/b721c9ae676777d83f8f961b9bbb2eda-website-16f65145.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/5147bd7b642750248bd1d0bbe4da9771-website-56a99cd2.webp?w=2000"
-  ],
-  "image": "https://www.die-hamburgische-staatsoper.de/external-images/1c8531b86ccc617b78d36bf5a6bc7bdf-website-07843afd.webp?w=2000"
- },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/1937-dornroeschen": {
   "description": "Entdecken Sie Humperdincks Dornröschen als farbenfrohes Familienspektakel aus romantischer Oper, Animation, Video und Musikgeschichte....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/4e1d0015091046f36b3c27d747974837-website-ff32ce5e.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/f7551de003fff641f38700f96d8b8fa8-website-d781e754.webp?w=2000",
@@ -627,66 +570,39 @@
   ],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/bc4561628152337aa7b87e901cbd51c6-website-e0e1c7cc.webp?w=2000"
  },
- "https://www.die-hamburgische-staatsoper.de/de/programm/oper/1938-petruschka-amp-l-enfant-et-les-sortileges": {
-  "description": "Erleben Sie einen fantasievollen Doppelabend aus Strawinskys Petruschka und Ravels L’Enfant et les Sortilèges zwischen Kunst und Animation....",
-  "fetched": "2026-11-11",
-  "gallery": [
-   "https://www.die-hamburgische-staatsoper.de/external-images/1242e2112e3bb9b7ef1222c32acf0548-website-0635bc18.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/112a3dcc8637ebcf6626ec32c4ad7d94-website-0e8d3b9e.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/862a227c89fd28e71afa88121cd2071f-website-0e8d3b9e.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/dad6e86c9b4d0e61410d52e8531f409c-website-0e7f50ed.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/1c528ff3494bdc176f08accd58678ae0-website-0b593aef.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/9692d6f6116fe688c5806e8a9f5bff21-website-5f003fdd.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/a04ac5457427869f907d0c0ed623654d-website-6ef2b2bf.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/678cda7973e6f6f7fdf7bc8b9307b56c-website-d8209757.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/5c3ad686527c5f468bf52e81395c7fa1-website-953d54a7.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/ece3b36f7b5f48856ab6ab0e1d813e46-website-2f16453d.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/fccd2db9e220cebfc87dddb001c9914c-website-64448f73.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/eb9b115708db0f376ce1a8d94fc4bc3c-website-8f0849cb.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/e5fef8d2c7f3a2cc55a56dd568bf4529-website-b2185586.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/7798a140bfff9de54a2cfb9501c6cb58-website-1fa7951f.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/448eba0bfdabe4d8e3b1f101b96332b7-website-0635bc18.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/338f8bc6afd4c0723cc3b116ea3b3155-website-2080a05e.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/2183d56c14ef01ddddad7fd4e7fc7896-website-0e8d3b9e.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/3b0bb1eec700fdebb6c6ddfdbcbaa188-website-0e8d3b9e.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/27bb59755b53818d4c1b2c72a986fa5b-website-0e8d3b9e.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/f8c5e42b901deca87f9d0279cdbcc67a-website-0e8d3b9e.webp?w=2000"
-  ],
-  "image": "https://www.die-hamburgische-staatsoper.de/external-images/5874e49224b169c7d3115e324dd8a805-website-f92fe187.webp?w=2000"
- },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/1940-guillaume-tell": {
   "description": "Erleben Sie Rossinis Guillaume Tell als politische Parabel über Freiheit, Unterdrückung, Widerstand und die Zerbrechlichkeit liberaler Ideale....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/a37f4026c8dc9f3b54ebb323c4af0560-website-5a7926da.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/1941-studio-liebermann": {
   "description": "Entdecken Sie Studio Liebermann – eine musikalische Zeitreise durch Leben und Werk des legendären Hamburger Opernintendanten Rolf Liebermann....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/e40fa7dc96316ac396af2967b389ec2d-website-f105f203.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/1944-eugen-onegin": {
   "description": "Erleben Sie Tschaikowskys Eugen Onegin als poetisches Abenteuer über Sehnsucht, Begehren und das Spannungsfeld von Utopie und Wirklichkeit....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/f49a5548a6189776f57205a1dc5eec7b-website-0ed6b6a7.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/1945-stoertebeker": {
   "description": "Erleben Sie „Störtebeker“: ein rasantes Opernabenteuer für die ganze Familie über Teenager, Piratenmythen und die Suche nach dem Guten....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/09f5e7282e7949880abac9b60c1be805-website-818d57cb.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/2008-el-cimarron": {
   "description": "Erleben Sie Henzes El Cimarrón – ein politisches Musiktheater über Selbstbefreiung, Erinnerung und die Kraft der Kunst zur Veränderung....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/f62e559cf29fa0fdeef6c23b1da32304-website-7ccf7012.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/2011-sneak-klub": {
   "description": "Erleben Sie kostenlos die neuesten Pre-Premieren von Oper und Ballett – mit Einführung, Generalprobe und Afterhour für junge Menschen....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/e19278e326f87648fc91d2f6c398c3fc-website-f4c3962b.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/794040f0b87981148dfd7e3303d35cf9-website-75a9c535.webp?w=2000",
@@ -710,120 +626,103 @@
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/2147484854-fuehrungen-fuer-kitagruppen-und-grundschulen": {
   "description": "Entdecken Sie die Hamburgische Staatsoper mit Kita- und Grundschulgruppen bei einer altersgerechten Führung hinter die Kulissen des Opernhauses....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/2147484891-schulklassenbesuche-zu-den-generalproben": {
   "description": "Schulklassen erleben kostenlos Generalproben neuer Operninszenierungen – mit Einführung, Unterrichtsmaterial sowie Workshops und Nachgesprächen....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/2147484975-meet-the-artists-hellen-kwon": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/a1882a237861056a9505dccf06c6af07-website-5e451843.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/2147484983-probenbesuche-am-vormittag": {
   "description": "Erleben Sie mit Ihrer Schulklasse Bühnenproben mit Orchester und entdecken Sie bei einer Führung die vielfältige Arbeit eines Opernhauses....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/2147484987-ferdinand-der-stier": {
   "description": "Erleben Sie „Ferdinand der Stier“, ein pazifistisches Musiktheater ab 4 Jahren über einen friedlichen Stier, der lieber Blumen duftet....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/2147484988-fuehrungen-fuer-weiterfuehrende-schulen": {
   "description": "Jugendliche entdecken bei einer Führung hinter die Kulissen der Staatsoper Theaterberufe, Arbeitsabläufe und die Welt eines Opernhauses....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/2147484989-alles-lyrisch": {
   "description": "Entdecken Sie „Alles lyrisch“ und erleben Sie einen besonderen Zugang zu Stimme, Sprache und Musik im Rahmen von CLICK in Oper....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/2147484991-podiumsdiskussion-wie-politisch-kann-muss-sollte-musiktheater-sein": {
   "description": "Wie politisch kann, muss oder sollte Musiktheater sein? Diskutieren Sie mit Expert:innen über Oper, Kunst und gesellschaftliche Verantwortung....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/2147485006-dalle-due-alle-tre": {
   "description": "",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/0bdea40dc41e7a495be6dd3805a35a69-website-d91673c7.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/2147485007-volle-fahrt-gegen-den-sturm": {
   "description": "Erleben Sie „Volle Fahrt gegen den Sturm“ – ein besonderes Vermittlungsangebot rund um Musiktheater, Austausch und neue Perspektiven....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
- "https://www.die-hamburgische-staatsoper.de/de/programm/oper/3019-alleine": {
-  "description": "Erleben Sie „?Alleine!“, poetisches Musiktheater für Kinder ab 3 Jahren über Fantasie, Freundschaft und den Mut, Dinge selbst zu schaffen....",
-  "fetched": "2026-11-11",
-  "gallery": [
-   "https://www.die-hamburgische-staatsoper.de/external-images/720c6e16f518a2dc340ff9fd6629e830-website-145d3a25.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/58131fa61d4749b5df25e84a4ce44e24-website-e7933e6c.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/599876c6cf845af8e4d934e0c320be70-website-92549355.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/75a695a1267cda7fb42508a84aeba21f-website-b4e4aef2.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/47ee4b552a6078988ccf0c6be364f5ad-website-5c296ed3.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/a87f6aca16a80a828041b7222a4bca12-website-5641e932.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/eb83a4383abb0d51c36bfcd8b8d84f67-website-c61d6848.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/6a2c6b0d0feb732c1414f58976e74d96-website-3e925606.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/ce1ef5ab99d2990f28e86112b35d7379-website-1f0e76cd.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/98288413bf787a7f3e1bba86436c3397-website-47f5df1b.webp?w=2000"
-  ],
-  "image": "https://www.die-hamburgische-staatsoper.de/external-images/9de62c8aeb39ca1763c0bdf845651516-website-c1be3363.webp?w=2000"
- },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/3021-fortbildung-fuer-lehrer-innen": {
   "description": "Fortbildungen für Lehrkräfte zu ausgewählten Opernproduktionen: Entdecken Sie neue Impulse und Materialien für Unterricht und Opernbesuch....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/3022-workshop-fuer-familien": {
   "description": "Bereiten Sie sich spielerisch auf den Opernbesuch vor: Familien entdecken Figuren, Handlung und Musik in interaktiven Workshops....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/3034-politische-perspektiven": {
   "description": "Entdecken Sie politische Perspektiven auf Musiktheater und diskutieren Sie aktuelle gesellschaftliche Fragen im Kontext der Oper....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/3133-ebbe-und-flut": {
   "description": "Erleben Sie „Ebbe und Flut“, ein musikalisches Angebot für Kinder, das spielerisch Klänge, Musik und gemeinsames Entdecken verbindet....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/97650b27f30fb9767499ab491a81a081-website-37cd6dfe.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/3142-lab-alle-an-deck": {
   "description": "Entdecken Sie „LAB – Alle an Deck!“, einen kreativen Raum für junge Menschen, Austausch und eigene Ideen rund um Musiktheater und Oper....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/3147-let-s-have-a-kiki": {
   "description": "Erleben Sie queere Performance und Party mit Musik, Gesprächen und Tanz – kuratiert von queeren Künstler:innen in der opera stabile....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [],
   "image": ""
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/368-la-boheme": {
   "description": "Erleben Sie Puccinis La bohème als zeitlose Geschichte über Liebe, Zusammenhalt und die Kraft des Füreinander-da-Seins....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/46cc7b6c8bd2d784fd621c819af391c4-website-bd743ed8.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/3626b3da23ac483aefd38b2fd5950822-website-470b8e4c.webp?w=2000",
@@ -840,7 +739,7 @@
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/452-un-ballo-in-maschera": {
   "description": "Erleben Sie Verdis Un ballo in maschera – ein dramatisches Spiel über Liebe, Verrat, Verschwörung und die Macht hinter den Masken....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/873c107410fc3daea10918f814639a10-website-5abce4ba.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/1aefbbba405b2ec0ff6cc35b8683ee76-website-1dfe713e.webp?w=2000",
@@ -857,34 +756,9 @@
   ],
   "image": "https://www.die-hamburgische-staatsoper.de/external-images/0a02b47da1c7228c0a5c4109434df415-website-b4d754ae.webp?w=2000"
  },
- "https://www.die-hamburgische-staatsoper.de/de/programm/oper/529-il-turco-in-italia": {
-  "description": "Erleben Sie Rossinis Il turco in Italia in Christof Loys ironischer Inszenierung über Klischees, Liebe und poetische Verwicklungen....",
-  "fetched": "2026-11-11",
-  "gallery": [
-   "https://www.die-hamburgische-staatsoper.de/external-images/d90d610c55bbcb2df3807227dbcd3df4-website-9d95d02c.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/d2f32c264a40cece37f28dd3f543f7da-website-0b97d530.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/0ceceaca1c68f69de1d3fa98379eb1a8-website-d6f1eb13.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/a4392a3aa5c9d2f59002d76370b6e554-website-4cf9516a.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/7984bb623f78e0b9178fe16b00365410-website-58a3807f.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/af406b16bbe75ea8f8a1dd0b55631c83-website-7f7a83cf.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/ba02125b8364a4a5867072555e3bb9a2-website-ee283482.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/d26de0f86b54d5c11707ff580d82c1cf-website-a2d8281a.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/e05d59e5b458c1c49987c488e8c3d6a8-website-fde08ab8.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/c61a53de69a5053958771c4ddae5159d-website-ecca78a7.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/540db5d50cf9e62fa1d73b6a35a043dc-website-c3068219.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/6dfbfcaa4b7ce0795211fcc2983b8c42-website-c3d26eff.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/5d1cdc0b7aaa41b887db603c4bd61f04-website-3b722c08.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/1987391e1a6ad2d5d96dea63b1821150-website-164eb395.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/d25eef5649299b35052d2af4a41a3a9b-website-becabf98.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/68c78c4c08c60bd8c165430df34c31a3-website-278118a1.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/26b5043153d7220a323c1089a4c26a64-website-86722f42.webp?w=2000",
-   "https://www.die-hamburgische-staatsoper.de/external-images/552f588461da540c0e6a23227bc753f4-website-945ce128.webp?w=2000"
-  ],
-  "image": "https://www.die-hamburgische-staatsoper.de/external-images/fe439e39845dc3e893c281b27ecec3e1-website-7c3f448e.webp?w=2000"
- },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/684-le-nozze-di-figaro": {
   "description": "Erleben Sie Mozarts Le nozze di Figaro als musikalisches Spiel über Liebe, Egoismus, Missverständnisse und die Kraft der Musik....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/53d778475af6431b1677ba0a8cb23bc4-website-f6f91d09.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/441fd7029d8924717e730a8df16f789b-website-f2d80c9c.webp?w=2000",
@@ -897,7 +771,7 @@
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/783-die-entfuehrung-aus-dem-serail": {
   "description": "Erleben Sie Mozarts Die Entführung aus dem Serail als musikalisches Spiel über Liebe, Begehren, Sehnsucht und die Frage nach Monogamie....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/cda1ebba59c14c1b801b4c956adc6950-website-177a8f3a.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/a6af50e20f0794167e6ed1fc997bee06-website-88246372.webp?w=2000",
@@ -908,11 +782,11 @@
    "https://www.die-hamburgische-staatsoper.de/external-images/2c5366c92bcc66c814126b852e856b7d-website-f665c103.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/280f3d121170e8d203544c49fd40a2b9-website-5ce47fd6.webp?w=2000"
   ],
-  "image": "https://www.die-hamburgische-staatsoper.de/external-images/6567ade30bf62d05b8111f292308cf98-website-3befa0b7.webp?w=2000"
+  "image": "https://www.die-hamburgische-staatsoper.de/external-images/7d8dd2785a9d6c9f7bae2a41725cdfdf-website-b6c7feb2.webp?w=2000"
  },
  "https://www.die-hamburgische-staatsoper.de/de/programm/oper/796-carmen": {
   "description": "Erleben Sie Bizets Carmen als farbenstarkes Opernfeuerwerk über Leidenschaft, Freiheit, Verrat und eine ikonische Frauenfigur....",
-  "fetched": "2026-11-11",
+  "fetched": "2026-12-11",
   "gallery": [
    "https://www.die-hamburgische-staatsoper.de/external-images/fc5ca8c8c14be389af632fc0c43cb140-website-c0ae1add.webp?w=2000",
    "https://www.die-hamburgische-staatsoper.de/external-images/367f609d9e68633fdf202b019555833d-website-8c6f2f27.webp?w=2000",
