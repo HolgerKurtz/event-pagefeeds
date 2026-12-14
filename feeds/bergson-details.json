@@ -41,19 +41,12 @@
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17562/44089/"
  },
- "https://bergson.com/event/80er-party-05-dezember-2026": {
-  "description": "Wie sangen die Spice Girls so treffend? „I wanna really, really, really wanna \"zig-a-zig\", ah“ — und genau das wollen wir auch! Unser DJ bringt die größten Hits der 80er zurück – von Eurodance und 80er Trash über Britpop bis zu Hip‑Hop. Freu dich auf eine ausgelassene Party in unserer Barbastelle im Untergeschoss – und lass uns tanzen!",
-  "fetched": "2026-11-14",
-  "price": 15.0,
-  "sold_out": true,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16490/"
- },
  "https://bergson.com/event/80er-party-20-maerz-2027": {
   "description": "Wie sang Whitney einst so schön? „I Wanna Dance With Somebody“… Und genau das wollen wir auch! Unser DJ bringt die größten Hits der 80er zurück – von Pop und Rock über Italo-Disco bis zur Neuen Deutschen Welle. Freu Dich auf eine ausgelassene Party in unserer Barbastelle im Untergeschoss – und lass uns tanzen!",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-14",
   "price": 15.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16251/46060/"
+  "sold_out": true,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16251/"
  },
  "https://bergson.com/event/90er-party-24-april-2027": {
   "description": "Wie sangen die Spice Girls so treffend? „I wanna really, really, really wanna \"zig-a-zig\", ah“ — und genau das wollen wir auch! Unser DJ bringt die größten Hits der 90er zurück – von Eurodance und 90er Trash über Britpop bis zu Hip‑Hop. Freu dich auf eine ausgelassene Party in unserer Barbastelle im Untergeschoss – und lass uns tanzen!",
@@ -258,6 +251,20 @@
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48431/"
  },
+ "https://bergson.com/event/bergson-gallery-16-januar-2027": {
+  "description": "Entdecke bei einer Führung mit unseren Kunst-Expert:innen die aktuellen Ausstellungen im Bergson: SUPERMARK€T, MONACO FRANZE 100 und I’LL SEE IT THROUGH THE CHERRY PIE. Erfahre spannende Hintergründe zu den Kunstwerken und Künstler:innen.",
+  "fetched": "2026-12-14",
+  "price": 15.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48985/"
+ },
+ "https://bergson.com/event/bergson-gallery-17-januar-2027": {
+  "description": "Entdecke bei einer Führung mit unseren Kunst-Expert:innen die aktuellen Ausstellungen im Bergson: SUPERMARK€T, MONACO FRANZE 100 und I’LL SEE IT THROUGH THE CHERRY PIE. Erfahre spannende Hintergründe zu den Kunstwerken und Künstler:innen.",
+  "fetched": "2026-12-14",
+  "price": 15.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48992/"
+ },
  "https://bergson.com/event/bergson-gallery-19-dezember-2026": {
   "description": "Entdecke bei einer Führung mit unseren Kunst-Expert:innen die aktuellen Ausstellungen im Bergson: SUPERMARK€T, MONACO FRANZE 100 und I’LL SEE IT THROUGH THE CHERRY PIE. Erfahre spannende Hintergründe zu den Kunstwerken und Künstler:innen.",
   "fetched": "2026-11-24",
@@ -271,6 +278,13 @@
   "price": 15.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48433/"
+ },
+ "https://bergson.com/event/bergson-gallery-23-januar-2027": {
+  "description": "Entdecke bei einer Führung mit unseren Kunst-Expert:innen die aktuellen Ausstellungen im Bergson: SUPERMARK€T, MONACO FRANZE 100 und I’LL SEE IT THROUGH THE CHERRY PIE. Erfahre spannende Hintergründe zu den Kunstwerken und Künstler:innen.",
+  "fetched": "2026-12-14",
+  "price": 15.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48986/"
  },
  "https://bergson.com/event/bergson-gallery-fuehrung-13-dezember-2026": {
   "description": "Entdecke bei einer Führung mit unseren Kunst-Expert:innen die aktuellen Ausstellungen im Bergson: SUPERMARK€T, MONACO FRANZE 100 und I’LL SEE IT THROUGH THE CHERRY PIE. Erfahre spannende Hintergründe zu den Kunstwerken und Künstler:innen.",
@@ -736,10 +750,10 @@
  },
  "https://bergson.com/event/franziska-wanninger-wenn-du-wen-brauchst-ruf-mich-nicht-an": {
   "description": "Die Telefonleitungen glühen, denn Franziska Wanninger bringt nach ihrem Erfolgsabend „Für mich soll’s rote Rosen hageln“ ein neues Kabarettprogramm raus! „Wenn du wen brauchst, ruf mich nicht an“ ist eine kurzweilige Melange von erfrischender Ehrlichkeit. Denn wer gibt schon gern zu, dass die eigenen Ratschläge öfter mal nach hinten los gehen. Schließlich sind alle Paare, bei denen die preisgekrönte Kabarettistin Trauzeugin war, längst wieder geschieden.",
-  "fetched": "2026-12-04",
+  "fetched": "2026-12-14",
   "price": 24.0,
-  "sold_out": true,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10497/"
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10497/35913/"
  },
  "https://bergson.com/event/freiheit-02-mai-2027": {
   "description": "In seiner vierteiligen Reihe widmet sich Navid Kermani dem Thema Freiheit. Ergänzt wird seine Lesung durch Beethovens monumentales 5. Klavierkonzert – ein Werk, das während der napoleonischen Besetzung Wiens entstand und bis heute als musikalisches Plädoyer für Menschlichkeit und Freiheit verstanden werden kann. Solist ist der vielfach ausgezeichnete Pianist Yihao Mao, begleitet von den Bergson Phil’ unter der Leitung von Jesús Ortega Martínez. Ein Abend, der Literatur und Musik zu einer eindrucksvollen Meditation über die Freiheit verbindet.",
@@ -1226,10 +1240,10 @@
  },
  "https://bergson.com/event/katrin-eigendorf-erzaehlen-was-ist-04-maerz-2027": {
   "description": "Katrin Eigendorf ist dort unterwegs, wo die Welt ins Wanken gerät. In der Bergson Akademie liest sie aus ihrem Buch: „Erzählen, was ist“:",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-14",
   "price": 15.0,
   "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17002/41949/"
+  "ticket": ""
  },
  "https://bergson.com/event/kinderkonzert-gute-musik-ist-kein-zufall-02-mai-2027": {
   "description": "Was macht Musik besonders? Entdecke verschiedene Epochen und Stile, lerne einen zeitgenössischen Komponisten kennen und werde ab 12 Jahren selbst Teil des musikalischen Schaffensprozesses.",
