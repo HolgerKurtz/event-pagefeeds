@@ -293,13 +293,6 @@
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48219/"
  },
- "https://bergson.com/event/bergson-gallery-fuehrung-15-november-2026": {
-  "description": "Entdecke SUPERMARK€T und I’LL SEE IT THROUGH THE CHERRY PIE bei einer inspirierenden Führung mit unseren Kunst-Expert:innen. Erfahre mehr über Kunst, Konsum und den Kunstmarkt sowie über Wahrnehmung, Wirklichkeit und digitale Bildwelten.",
-  "fetched": "2026-11-15",
-  "price": 15.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/42883/"
- },
  "https://bergson.com/event/bergson-jazz-orchestra-the-music-of-frank-sinatra-and-count-basie-11-april-2027": {
   "description": "Die Zusammenarbeit von Frank Sinatra und Count Basie zählt zu den berühmtesten Partnerschaften der Swing- und Big-Band-Geschichte. Neben gemeinsam produzierten Studioalben standen sie auch häufig gemeinsam auf der Bühne, unter anderem im schillernden Las Vegas und auf internationalen Tourneen. Das kraftvolle, swingende Spiel des Count Basie Orchestra passte hervorragend zu Sinatras lässigem, warmen und erzählerischen Gesang. Unser großes Bergson Jazz Orchestra bringt diese Atmosphäre nun zurück und lässt für Dich die größten Klassiker in kraftvollen Arrangements neu aufleben. Elegante, romantische Balladen und temperamentvolle Swing-Hymnen erwarten Dich.",
   "fetched": "2026-12-12",
@@ -1245,6 +1238,13 @@
   "sold_out": false,
   "ticket": ""
  },
+ "https://bergson.com/event/kinderkonzert-der-karneval-der-tiere-von-camille-saint-saens-21-februar-2027": {
+  "description": "Löwen, Kängurus und Fossilien im Konzert: Camille Saint-Saëns’ tierisches Musikvergnügen begeistert Groß und Klein. Mit einer neuen Textfassung von Maximilian Maier und Musik für Klavier zu vier Händen – witzig, lebendig, nah dran. Ein Familienkonzert für alle, die gerne lauschen, lachen und staunen.",
+  "fetched": "2026-12-15",
+  "price": 28.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15186/49051/"
+ },
  "https://bergson.com/event/kinderkonzert-gute-musik-ist-kein-zufall-02-mai-2027": {
   "description": "Was macht Musik besonders? Entdecke verschiedene Epochen und Stile, lerne einen zeitgenössischen Komponisten kennen und werde ab 12 Jahren selbst Teil des musikalischen Schaffensprozesses.",
   "fetched": "2026-12-12",
@@ -1429,10 +1429,10 @@
  },
  "https://bergson.com/event/monaco-franze-100-20-dezember-2026": {
   "description": "Entdecke MONACO FRANZE 100 bei einer persönlichen Künstlerführung mit Fotograf Michael von Hassel. Erfahre mehr über die legendären Drehorte der Kultserie und ihre Neuinterpretation in eindrucksvollen Fotografien.",
-  "fetched": "2026-12-04",
+  "fetched": "2026-12-15",
   "price": 0.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16005/48793/"
+  "sold_out": true,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16005/"
  },
  "https://bergson.com/event/musik-und-architektur-wie-erzielt-man-die-beste-wirkung-03-juni-2027": {
   "description": "Wie beeinflussen Musik und Architektur unsere Wahrnehmung? Bergson-Architekt Markus Stenger und Sounddesigner Mathis Nitschke sprechen in der Bergson Akademie über Räume, Klang und ihre Wechselwirkung.",
@@ -1692,6 +1692,13 @@
   "price": 15.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/18284/48928/"
+ },
+ "https://bergson.com/event/schlager-party-30-januar-2027": {
+  "description": "Unsterbliche Evergreens und Nostalgie pur: Wir schmeißen unsere erste Schlagerparty mit den besten Hits! An diesem Abend reisen wir musikalisch einmal quer durch alle Jahrzehnte. Von Udo Jürgens über Wolle Petry bis hin zu Mickie Krause und Helene Fischer. Also los, spring auf! Unser DJ haut in der Barbastelle einen Klassiker nach dem nächsten raus, Du löst Dein Ticket und schon kannst Du mitsingen und mittanzen.",
+  "fetched": "2026-12-15",
+  "price": 15.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/18284/48929/"
  },
  "https://bergson.com/event/silvesterbrunch-31-dezember-2026": {
   "description": "An Silvester versorgen wir Dich mit unserem entspannt-köstlichen Bergson Brunch: Duftender Kaffee, frisch zubereitete Eierspeisen, ofenfrisches Brot und Gebäck, Käse-, Wurst- und Schinkenspezialitäten, bayerische Weißwürscht' und alles weitere, was Dein Brunch-Herz begehren mag, tischen wir für Dich auf. Auch an Schleckermäulchen ist in Form feiner Desserts zum Abschluss gedacht. Es ist ganz einfach: vorbeikommen, Seele baumeln und verwöhnen lassen! Gut gestärkt kannst Du nach dem Brunch bei kostenfreiem Eintritt durch unsere Galerieflächen im Neubau und den Silos streifen.",

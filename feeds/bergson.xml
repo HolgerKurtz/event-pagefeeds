@@ -236,7 +236,7 @@
       <g:link>https://bergson.com/event/monaco-franze-100-20-dezember-2026</g:link>
       <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2571%2F757fba%2FMonaco-Franze-100-3.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
       <g:price>0.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Bergson</g:brand>
       <g:custom_label_0>20.12.2026</g:custom_label_0>
@@ -1190,6 +1190,21 @@
       <g:custom_label_3>20:00</g:custom_label_3>
     </item>
     <item>
+      <g:id>schlager-party-30-januar-2027</g:id>
+      <g:title>Schlager Party</g:title>
+      <g:description>Unsterbliche Evergreens und Nostalgie pur: Wir schmeißen unsere erste Schlagerparty mit den besten Hits! An diesem Abend reisen wir musikalisch einmal quer durch alle Jahrzehnte. Von Udo Jürgens über Wolle Petry bis hin zu Mickie Krause und Helene Fischer. Also los, spring auf! Unser DJ haut in der Barbastelle einen Klassiker nach dem nächsten raus, Du löst Dein Ticket und schon kannst Du mitsingen und mittanzen.</g:description>
+      <g:link>https://bergson.com/event/schlager-party-30-januar-2027</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1861%2Fe5beed%2F80s_Party_6.gif&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>15.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>30.01.2027</g:custom_label_0>
+      <g:custom_label_1>partys-festivals;pop</g:custom_label_1>
+      <g:custom_label_2>Barbastelle</g:custom_label_2>
+      <g:custom_label_3>18:30</g:custom_label_3>
+    </item>
+    <item>
       <g:id>the-bassmonsters-30-januar-2027</g:id>
       <g:title>The Bassmonsters</g:title>
       <g:description>Vier Kontrabässe, grenzenlose Virtuosität und jede Menge Spielfreude: The Bassmonsters zeigen, wie vielseitig ihr Instrument sein kann. Mit Arrangements von Deep Purple, AC/DC, Michael Jackson oder Guns N' Roses, Filmmusik und eigens komponierten Werken verbinden sie klassische Musizierkunst mit der Energie eines Rockkonzerts. Gespielt von vier Spitzenmusikern Münchens entsteht ein ebenso überraschendes wie mitreißendes Klangerlebnis – ein Kontrabass-Quartett zum Staunen und Mitrocken.</g:description>
@@ -1473,6 +1488,21 @@
       <g:custom_label_1>kabarett-comedy</g:custom_label_1>
       <g:custom_label_2>Barbastelle</g:custom_label_2>
       <g:custom_label_3>19:00</g:custom_label_3>
+    </item>
+    <item>
+      <g:id>kinderkonzert-der-karneval-der-tiere-von-camille-saint-saens-21-februar-2027</g:id>
+      <g:title>Kinderkonzert „Der Karneval der Tiere“ von Camille Saint-Saëns</g:title>
+      <g:description>Löwen, Kängurus und Fossilien im Konzert: Camille Saint-Saëns’ tierisches Musikvergnügen begeistert Groß und Klein. Mit einer neuen Textfassung von Maximilian Maier und Musik für Klavier zu vier Händen – witzig, lebendig, nah dran. Ein Familienkonzert für alle, die gerne lauschen, lachen und staunen.</g:description>
+      <g:link>https://bergson.com/event/kinderkonzert-der-karneval-der-tiere-von-camille-saint-saens-21-februar-2027</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1397%2Fb46e4f%2FKarnevalDerTiere_02.PNG&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>28.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>21.02.2027</g:custom_label_0>
+      <g:custom_label_1>kind-familie</g:custom_label_1>
+      <g:custom_label_2>Freiraum</g:custom_label_2>
+      <g:custom_label_3>11:00</g:custom_label_3>
     </item>
     <item>
       <g:id>alle-beethoven-symphonien-von-franz-liszt</g:id>
