@@ -125,7 +125,7 @@ a { color: var(--cal); }
         <h3>Read each performance</h3>
         <span class="src cal">one block per performance</span>
         <ul>
-          <li>Performances that have already started (Berlin time) are skipped.</li>
+          <li>Performances that have already started (Berlin time) or are canceled (<code>Entfällt</code> / <code>data-ticket-status="canceled"</code>) are skipped.</li>
           <li>The ticket button decides availability: <code>Ausverkauft</code> or <code>Aktuell keine Karten</code> means sold out. <code>Tickets</code>, <code>VVK: …</code> and everything else count as available.</li>
           <li>Prices come from the tag line, e.g. <code>7€ 13€ 21€ … 122€</code>. A price in grey (<code>tag--disabled</code>) is a sold-out category and is ignored for the lowest price.</li>
         </ul>

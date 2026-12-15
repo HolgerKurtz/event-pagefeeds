@@ -4,10 +4,13 @@ production/event page that has at least one upcoming performance.
 Source: https://www.die-hamburgische-staatsoper.de/de/kalender — server-rendered,
 contains every upcoming performance of the season on a single page.
 
-A performance is "available" if it
-- has not started yet (Berlin time), and
-- is not sold out, i.e. the ticket button does not say "Ausverkauft" or
-  "Aktuell keine Karten". ("VVK: <date>" = presale not started yet counts as available.)
+A performance is skipped if it
+- has already started (Berlin time), or
+- is canceled (data-ticket-status="canceled" / block--event--canceled / "Entfällt").
+
+A remaining performance is "available" if it is not sold out, i.e. the ticket
+button does not say "Ausverkauft" or "Aktuell keine Karten". ("VVK: <date>" =
+presale not started yet counts as available.)
 
 Google feed (CSV): pages with at least one available performance.
 Meta feed (XML): all pages with a future performance; pages without an
@@ -107,7 +110,12 @@ def scrape():
             n_buttons += 1
         status = re.sub(r"\s+", " ", b.group(1)).strip().lower() if b else ""
 
-        if start < now:
+        header = block[:block.find(">")]
+        canceled = ('data-ticket-status="canceled"' in header
+                    or "block--event--canceled" in header
+                    or 'class="event__canceled"' in block)
+
+        if start < now or canceled:
             continue
         c = re.search(r'class="event__category"><span>([^<]+)</span>', block)
         title = re.search(r'class="event__title">(.*?)</div>', block, re.S)
