@@ -337,10 +337,10 @@
  },
  "https://bergson.com/event/bergson-schaulager-x-jan-kuck-17-dezember-2026": {
   "description": "Entdecke die Werkschau des Konzeptkünstlers Jan Kuck im Bergson Schaulager bei einer exklusiven Führung mit dem Künstler und Kuratorin Jana Vedra. Erfahre mehr über seine Lichtinstallationen und gesellschaftlich relevanten Arbeiten.",
-  "fetched": "2026-12-10",
+  "fetched": "2026-12-16",
   "price": 0.0,
   "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17727/48909/"
+  "ticket": ""
  },
  "https://bergson.com/event/bergson-silvesterdinner": {
   "description": "Feier Deinen Jahreswechsel stilvoll bei uns im Bergson! Mit einem erlesenen Vier-Gänge-Silvestermenü sowie einer ausgelassenen Party mit Live-Musik im Anschluss starten wir ins neue Jahr!",
@@ -526,10 +526,10 @@
  },
  "https://bergson.com/event/das-bergson-pubquiz-04-april-2027": {
   "description": "Rätseln, Snacken, Spaß haben!",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-16",
   "price": 8.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/11864/43440/"
+  "sold_out": true,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/11864/"
  },
  "https://bergson.com/event/das-bergson-pubquiz-06-dezember-2026": {
   "description": "Unser Live Club, die Barbastelle lädt zum Bergson Pubquiz! Wir verbinden Rätselspaß, Kulinarik und Geselligkeit in unserer coolen Location für Dich. Ob Quiz-Neuling oder Rätselfuchs: Melde Dich mit Deinem Team aus 1-7 Spieler:innen an und teste Dein Wissen!",
@@ -1517,6 +1517,13 @@
   "price": 28.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10219/38570/"
+ },
+ "https://bergson.com/event/next-generation-jazz-31-januar-2027": {
+  "description": "Entdecke die Jazz-Stars von morgen bei einem Konzert der HMTM Young Academy im Bergson! Junge Ausnahmetalente präsentieren in wechselnden Formationen die ganze Vielfalt des Jazz – voller Spielfreude und musikalischer Energie.",
+  "fetched": "2026-12-16",
+  "price": 25.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/18313/49092/"
  },
  "https://bergson.com/event/nils-petter-molvar-08-oktober-2027": {
   "description": "Durch seine Unerschrockenheit im Erkunden neuer Klänge und Emotionen zeigt Nils Petter Molvær, dass der Jazz nicht nur eine Zukunft hat, sondern dazu noch eine, die sowohl strahlend als auch aufregend ist. Melancholische Trompetenklänge, dynamische, elektronische Geräuschkulissen und ein Musiker, der zu den prägendsten Persönlichkeiten des norwegischen Jazz zählt, ergießen sich im Elektra Tonquartier zu einem Live-Erlebnis, bei dem das Sounddesign eine ebenso entscheidende Rolle spielt, wie die Improvisation.",

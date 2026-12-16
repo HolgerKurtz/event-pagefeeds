@@ -26,7 +26,7 @@
       <g:link>https://bergson.com/event/bergson-schaulager-x-jan-kuck-17-dezember-2026</g:link>
       <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2581%2F7b78df%2FBergson-Schaulager-Jan-Kuck.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
       <g:price>0.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Bergson</g:brand>
       <g:custom_label_0>17.12.2026</g:custom_label_0>
@@ -1265,6 +1265,21 @@
       <g:custom_label_3>11:00</g:custom_label_3>
     </item>
     <item>
+      <g:id>next-generation-jazz-31-januar-2027</g:id>
+      <g:title>Next Generation Jazz</g:title>
+      <g:description>Entdecke die Jazz-Stars von morgen bei einem Konzert der HMTM Young Academy im Bergson! Junge Ausnahmetalente präsentieren in wechselnden Formationen die ganze Vielfalt des Jazz – voller Spielfreude und musikalischer Energie.</g:description>
+      <g:link>https://bergson.com/event/next-generation-jazz-31-januar-2027</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2685%2F710fda%2F261028-HMTM-byGeorgStirnweiss-185.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>25.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>31.01.2027</g:custom_label_0>
+      <g:custom_label_1>jazz</g:custom_label_1>
+      <g:custom_label_2>Elektra Tonquartier</g:custom_label_2>
+      <g:custom_label_3>16:00</g:custom_label_3>
+    </item>
+    <item>
       <g:id>eva-umlauf-genau-so-faengt-es-an-04-februar-2027</g:id>
       <g:title>Buchpräsentation Eva Umlauf: „Genau so fängt es an“</g:title>
       <g:description>Eva Umlauf, Auschwitz-Überlebende und Zeitzeugin, spricht über das Erinnern an den Holocaust, wachsenden Antisemitismus und ihren Appell für ein „Nie wieder!“ ohne Angst.</g:description>
@@ -2186,7 +2201,7 @@
       <g:link>https://bergson.com/event/das-bergson-pubquiz-04-april-2027</g:link>
       <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1325%2Fb9b29e%2F250627_Pubquiz_byGeorgStirnweiss-15.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
       <g:price>8.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Bergson</g:brand>
       <g:custom_label_0>04.04.2027</g:custom_label_0>
