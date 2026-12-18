@@ -5,51 +5,6 @@
     <link>https://bergson.com/programm</link>
     <description>Upcoming events – Bergson</description>
     <item>
-      <g:id>trompetenglanz-festliche-musik-in-europas-kluegstem-konzertsaal-17-dezember-2026</g:id>
-      <g:title>„Trompetenglanz“: Festliche Musik in Europas klügstem Konzertsaal</g:title>
-      <g:description>Studierende der Trompetenklasse von Prof. Jürgen Ellensohn an der HMTM präsentieren festliche Trompetenklänge zur Vorweihnachtszeit – im Elektra Tonquartier des Bergson.</g:description>
-      <g:link>https://bergson.com/event/trompetenglanz-festliche-musik-in-europas-kluegstem-konzertsaal-17-dezember-2026</g:link>
-      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2485%2Fe0bc4a%2FBrass-Jan-Koetsier-%25C2%25A9-Cordula-Treml-19.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
-      <g:price>15.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Bergson</g:brand>
-      <g:custom_label_0>17.12.2026</g:custom_label_0>
-      <g:custom_label_1>klassik</g:custom_label_1>
-      <g:custom_label_2>Elektra Tonquartier</g:custom_label_2>
-      <g:custom_label_3>19:00</g:custom_label_3>
-    </item>
-    <item>
-      <g:id>bergson-schaulager-x-jan-kuck-17-dezember-2026</g:id>
-      <g:title>Bergson Schaulager x Jan Kuck</g:title>
-      <g:description>Entdecke die Werkschau des Konzeptkünstlers Jan Kuck im Bergson Schaulager bei einer exklusiven Führung mit dem Künstler und Kuratorin Jana Vedra. Erfahre mehr über seine Lichtinstallationen und gesellschaftlich relevanten Arbeiten.</g:description>
-      <g:link>https://bergson.com/event/bergson-schaulager-x-jan-kuck-17-dezember-2026</g:link>
-      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2581%2F7b78df%2FBergson-Schaulager-Jan-Kuck.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
-      <g:price>0.00 EUR</g:price>
-      <g:availability>out of stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Bergson</g:brand>
-      <g:custom_label_0>17.12.2026</g:custom_label_0>
-      <g:custom_label_1 />
-      <g:custom_label_2>Galerie Ebene 4</g:custom_label_2>
-      <g:custom_label_3>19:00</g:custom_label_3>
-    </item>
-    <item>
-      <g:id>sasa-hanten-talent-zum-glueck-17-dezember-2026</g:id>
-      <g:title>Sasa Hanten: „Talent zum Glück“</g:title>
-      <g:description>Im Bergson Buchclub liest Autorin Sasa Hanten aus ihrem Roman Talent zum Glück – einer berührenden Geschichte über Freundschaft, Liebe und die Suche nach dem eigenen Lebensweg. Freue Dich auf eine Lesung mit persönlichem Austausch in besonderer Atmosphäre der Bergson Gallery.</g:description>
-      <g:link>https://bergson.com/event/sasa-hanten-talent-zum-glueck-17-dezember-2026</g:link>
-      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2151%2F924194%2FAkademie_Website_Artwork_261217_BUCHCLUB_SasaHanten_260624.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
-      <g:price>15.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Bergson</g:brand>
-      <g:custom_label_0>17.12.2026</g:custom_label_0>
-      <g:custom_label_1>akademie;wort</g:custom_label_1>
-      <g:custom_label_2>Bergson Gallery</g:custom_label_2>
-      <g:custom_label_3>19:00</g:custom_label_3>
-    </item>
-    <item>
       <g:id>die-bergson-story-18-dezember-2026</g:id>
       <g:title>Die Bergson Story</g:title>
       <g:description>Erlebe eine digitale Führung durch das Bergson Kunstkraftwerk, bei der du tiefgehende Einblicke in unseren einzigartigen Konzertsaal und die vielseitigen Möglichkeiten bekommst. Wir machen das komplexe System greifbar und zeigen dir, wie es ganz genau funktioniert.</g:description>
@@ -992,7 +947,7 @@
       <g:custom_label_0>21.01.2027</g:custom_label_0>
       <g:custom_label_1>akademie;wort</g:custom_label_1>
       <g:custom_label_2>Elektra Tonquartier</g:custom_label_2>
-      <g:custom_label_3>19:00</g:custom_label_3>
+      <g:custom_label_3>19:30</g:custom_label_3>
     </item>
     <item>
       <g:id>true-crime-in-music-22-januar-2027</g:id>
