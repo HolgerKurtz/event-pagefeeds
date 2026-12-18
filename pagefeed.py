@@ -18,7 +18,7 @@ Optional:
 
 An item is a dict with id, url, title, description, date (datetime), venue,
 labels, available (bool), price ("12.00 EUR"), image_url and optionally
-additional_images (list of URLs).
+link (Meta g:link; defaults to url) and additional_images (list of URLs).
 
 Output: feeds/<client>.csv with columns "Page URL", "Custom label"
 (labels ";"-separated; available items only), and for item clients also
@@ -192,7 +192,7 @@ def to_xml(client, items):
             ("id", it["id"]),
             ("title", it["title"]),
             ("description", it.get("description") or it["title"]),
-            ("link", it["url"]),
+            ("link", it.get("link") or it["url"]),
             ("image_link", it["image_url"]),
             ("price", it["price"]),
             ("availability", "in stock" if it["available"] else "out of stock"),

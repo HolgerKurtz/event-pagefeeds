@@ -18,7 +18,12 @@ Image: the homepage entry's image, largest size in its srcset; some are WebP, so
 CONVERT_IMAGES routes them through wsrv.nl. The concert page's slider uses the same
 picture (set via CSS), so there's no additional_image_link.
 Description: the text below the concert page's subtitle.
-The ticket shop (Reservix) blocks scripted requests (HTTP 403) and isn't needed.
+Link (Meta g:link): the Reservix ticketshop event URL
+(https://jazzfest-rottweil.reservix.de/p/reservix/event/<id>), extracted from the
+concert page's "Tickets bestellen" link (www.reservix.de/.../e<id> links are
+normalized to the jazzfest-rottweil.reservix.de shop URL). The Google feed (CSV)
+still uses the jazzfest-rottweil.de concert page URL.
+The ticket shop (Reservix) blocks scripted requests (HTTP 403) and isn't fetched.
 Concert page details are cached in feeds/jazzfest-details.json (30 days, see DetailsCache).
 
 The festival runs once a year (spring); between festivals the programme can be empty,
@@ -33,6 +38,7 @@ from pagefeed import DetailsCache, FeedError, fetch
 
 ACTIVE = True            # False = skipped when running all clients
 BASE = "https://www.jazzfest-rottweil.de"
+TICKET_SHOP = "https://jazzfest-rottweil.reservix.de/p/reservix/event/"
 LINK = BASE + "/"
 BRAND = "Jazzfest Rottweil"
 CONVERT_IMAGES = True
@@ -41,6 +47,8 @@ MAX_INCOMPLETE = 0.5     # few items, so one without price mustn't fail the run
 TZ = ZoneInfo("Europe/Berlin")
 HIDDEN = ("elementor-hidden-desktop", "elementor-hidden-tablet", "elementor-hidden-mobile")
 SOLD_OUT = ("ausverkauft", "keine tickets")
+RESERVIX_ID = re.compile(r'href="https?://(?:jazzfest-rottweil\.reservix\.de/p/reservix/event/|'
+                         r'(?:www\.)?reservix\.de/[^"]+/e)(\d+)')
 
 
 def text(s):
@@ -78,9 +86,11 @@ def load_details(url):
     # Description: text editor right after the subtitle (h2) that follows the slider.
     desc = re.search(r'elementor-widget-slides.*?<h2[^>]*>.*?</h2>.*?'
                      r'data-widget_type="text-editor\.default">(.*?)</div>\s*</div>', page, re.S)
+    ticket = RESERVIX_ID.search(page)
     return {"price": float(price.group(1).replace(",", ".")) if price else None,
             "description": text(desc.group(1))[:5000] if desc else "",
-            "sold_out": any(s in text(page).lower() for s in SOLD_OUT)}
+            "sold_out": any(s in text(page).lower() for s in SOLD_OUT),
+            "ticket_url": TICKET_SHOP + ticket.group(1) if ticket else ""}
 
 
 def scrape():
@@ -106,12 +116,13 @@ def scrape():
         if not title or not venue:
             raise FeedError(f"{url}: title or venue not found – markup may have changed.")
         venue = text(venue.group(1))
-        details = cache.get(url, load_details, fields=("price", "description", "sold_out"))
+        details = cache.get(url, load_details, fields=("price", "description", "sold_out", "ticket_url"))
         price = details.get("price")
         sold_out = details.get("sold_out") or any(s in text(sec).lower() for s in SOLD_OUT)
         items.append({
             "id": url.rstrip("/").rsplit("/", 1)[1],
             "url": url,
+            "link": details.get("ticket_url") or url,
             "title": text(title.group(1)),
             "description": details.get("description") or text(title.group(1)),
             "date": start,

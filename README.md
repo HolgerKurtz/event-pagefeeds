@@ -58,8 +58,12 @@ other photos from the production's "Impression" gallery (Meta's format for this 
   "Aktuell keine Tickets verfügbar") hidden in the HTML; the scraper ignores widgets hidden on all
   devices. Price = regular advance price ("VVK: 40,00 EUR") on the concert page, not the member or
   14–25 prices. Image = the homepage entry's picture (largest srcset size, WebP → JPEG via wsrv.nl);
-  no gallery. The Reservix shop blocks scripted requests and isn't used. The festival runs once a
-  year, so between festivals the programme can be empty and the run fails: set `ACTIVE = False` then.
+  no gallery. `g:link` in the Meta feed points directly to the Reservix ticketshop event page
+  (`https://jazzfest-rottweil.reservix.de/p/reservix/event/<id>`, extracted from each concert page's
+  ticket link; `www.reservix.de/.../e<id>` links are normalized to the white-label shop URL). The
+  Google feed (CSV) keeps the `jazzfest-rottweil.de` concert page URLs. The Reservix shop itself
+  blocks scripted requests and isn't fetched. The festival runs once a year, so between festivals
+  the programme can be empty and the run fails: set `ACTIVE = False` then.
 - Pages without an image (side events such as tours, school programmes and talks) or without a
   listed price (presale not open yet) are left out of the Meta feed. They stay in the Google feed.
 
