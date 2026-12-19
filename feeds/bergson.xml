@@ -5,36 +5,6 @@
     <link>https://bergson.com/programm</link>
     <description>Upcoming events – Bergson</description>
     <item>
-      <g:id>die-bergson-story-18-dezember-2026</g:id>
-      <g:title>Die Bergson Story</g:title>
-      <g:description>Erlebe eine digitale Führung durch das Bergson Kunstkraftwerk, bei der du tiefgehende Einblicke in unseren einzigartigen Konzertsaal und die vielseitigen Möglichkeiten bekommst. Wir machen das komplexe System greifbar und zeigen dir, wie es ganz genau funktioniert.</g:description>
-      <g:link>https://bergson.com/event/die-bergson-story-18-dezember-2026</g:link>
-      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1417%2Fb7c6c8%2F250919_Konzertsaal-Interior0065_bySimonHaseneder.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
-      <g:price>21.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Bergson</g:brand>
-      <g:custom_label_0>18.12.2026</g:custom_label_0>
-      <g:custom_label_1 />
-      <g:custom_label_2>Elektra Tonquartier</g:custom_label_2>
-      <g:custom_label_3>14:30</g:custom_label_3>
-    </item>
-    <item>
-      <g:id>jazzrausch-bigband-muenchner-symphoniker-18-12-26-1</g:id>
-      <g:title>Jazzrausch Bigband × Münchner Symphoniker</g:title>
-      <g:description>Nach dem grandiosen Erfolg der letzten Jahre mit restlos ausverkauften Konzerten präsentieren die Jazzrausch Bigband und die Münchner Symphoniker ihr neu zusammengestelltes Weihnachtsprogramm. Hinzugekommen sind Stücke aus dem beliebten Programm „Am Weihnachtsabend“ – Vertonungen weihnachtlicher Gedichte, die den festlichen Abend noch stimmungsvoller machen.</g:description>
-      <g:link>https://bergson.com/event/jazzrausch-bigband-muenchner-symphoniker-18-12-26-1</g:link>
-      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1717%2F5cf34e%2FJRBB_Bergson21.12.25_ShowPart2_SebastianReiter-17.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
-      <g:price>28.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Bergson</g:brand>
-      <g:custom_label_0>18.12.2026</g:custom_label_0>
-      <g:custom_label_1>jazz</g:custom_label_1>
-      <g:custom_label_2>Elektra Tonquartier</g:custom_label_2>
-      <g:custom_label_3>20:00</g:custom_label_3>
-    </item>
-    <item>
       <g:id>der-bunte-knall-19-dezember-2026</g:id>
       <g:title>Der bunte Knall</g:title>
       <g:description>Ein buntes Konzert für kleine Ohren und Augen! In dieser Eigenproduktion nimmt Dich unser Bergson Artist Samuel Wootton mit auf eine spannende Reise durch die Welt des Schlagwerks. Vom leisen „Kling“ bis zum großen „Wumms“ wirst Du Teil der Darbietung. Zusammen trommeln, klatschen und lachen wir – und lassen es kurz vor Weihnachten mit einem lauten, bunten, musikalischen Knall so richtig krachen!</g:description>
@@ -1581,7 +1551,7 @@
     </item>
     <item>
       <g:id>san2-his-soul-patrol-27-februar-2027</g:id>
-      <g:title>San2 &amp; His Soul Patrol</g:title>
+      <g:title>San2 &amp; His Soul Patrol feat. Bergson Artists</g:title>
       <g:description>Erlebe San2 &amp; Soul Patrol live im Bergson: Mit Songs aus dem neuen Album „Stoned on Love“, internationalen Soul-Stimmen und der Bergson Artists Brass Section erwartet Dich ein energiegeladener Abend voller Soul und Blues.</g:description>
       <g:link>https://bergson.com/event/san2-his-soul-patrol-27-februar-2027</g:link>
       <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2634%2Fbaba09%2F01b-SAN2_2024_c_gregor_daniels.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
@@ -1652,6 +1622,21 @@
       <g:custom_label_0>28.02.2027</g:custom_label_0>
       <g:custom_label_1>partys-festivals</g:custom_label_1>
       <g:custom_label_2>Barbastelle</g:custom_label_2>
+      <g:custom_label_3>19:00</g:custom_label_3>
+    </item>
+    <item>
+      <g:id>annalena-baerbock-02-maerz-2027</g:id>
+      <g:title>Annalena Baerbock: Wie verändert sich der Blick auf Macht und Weltpolitik?</g:title>
+      <g:description>Erlebe Annalena Baerbock im Gespräch über politische Verantwortung, internationale Macht und die Zukunft der Weltordnung. Einblicke aus drei Perspektiven: Opposition, Bundesregierung und Vereinte Nationen.</g:description>
+      <g:link>https://bergson.com/event/annalena-baerbock-02-maerz-2027</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2686%2F693ac4%2FAkademie_Website_Artwork_270302_AnnalenaBaerbock_261218.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>28.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>02.03.2027</g:custom_label_0>
+      <g:custom_label_1>akademie;wort</g:custom_label_1>
+      <g:custom_label_2>Elektra Tonquartier</g:custom_label_2>
       <g:custom_label_3>19:00</g:custom_label_3>
     </item>
     <item>
@@ -1794,7 +1779,7 @@
       <g:title>Die verlorene Ehre der Elly Ney</g:title>
       <g:description>Wie soll München mit der Ehrung der NS-belasteten Pianistin Elly Ney umgehen? Eine Podiumsdiskussion über historische Verantwortung, Erinnerungskultur und die mögliche Umbenennung des Elly-Ney-Wegs.</g:description>
       <g:link>https://bergson.com/event/die-verlorene-ehre-der-elly-ney-08-maerz-2027</g:link>
-      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2610%2Fdb24d4%2FKulturKipptUhlfelder-16zu9.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2687%2F91ebee%2FAkademie_Website_Artwork_270308_EllyNey_261218_01.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
       <g:price>0.00 EUR</g:price>
       <g:availability>in stock</g:availability>
       <g:condition>new</g:condition>

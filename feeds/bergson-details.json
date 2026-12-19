@@ -167,6 +167,13 @@
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15955/37788/"
  },
+ "https://bergson.com/event/annalena-baerbock-02-maerz-2027": {
+  "description": "Erlebe Annalena Baerbock im Gespräch über politische Verantwortung, internationale Macht und die Zukunft der Weltordnung. Einblicke aus drei Perspektiven: Opposition, Bundesregierung und Vereinte Nationen.",
+  "fetched": "2026-12-19",
+  "price": 28.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/18333/49143/"
+ },
  "https://bergson.com/event/bad-meditators-club-live-22-januar-2027": {
   "description": "Du würdest ja gerne meditieren, aber kannst nicht stillsitzen? Dein Kopf hört einfach nicht auf zu denken? Du wirst unruhig, nervös oder fragst Dich, ob Du das mit der Meditation vielleicht einfach nicht draufhast? Dann willkommen im Bad Meditators Club! Mit seinem neuen Buch lädt Bestsellerautor, Rapper, Coach und Buddhist Michael „Curse“ Kurth Dich dazu ein, Meditation von einer anderen Seite kennenzulernen: undogmatisch, alltagstauglich und ohne Esoterik-Kitsch. Denn die gute Nachricht ist: Wir alle sind Bad Meditators. Und genau darin liegt der Schlüssel. Auf seiner Buchtour bringt Curse die Gedanken und Impulse seines Buches live auf die Bühne. Es geht um innere Unruhe, kreisende Gedanken und den Anspruch, immer alles richtig machen zu müssen – aber auch um die Frage, wie wir im Alltag mehr Klarheit, Gelassenheit und einen anderen Umgang mit uns selbst finden können. Mit Humor, persönlichen Einblicken und praktischen Perspektiven zeigt Curse, warum Meditation weder Perfektion noch besondere Fähigkeiten voraussetzt und wie sie auch dann funktionieren kann, wenn der Kopf mal wieder macht, was er will. Musikalisch begleitet wird der Abend von DJ Kool GQ. Dazu kommen ausgewählte Gäste, die in den jeweiligen Städten eigene Perspektiven und Impulse einbringen und jede Station der Tour zu einem besonderen Erlebnis machen. So wird der Bad Meditators Club mehr als eine klassische Lesung: ein Abend zwischen Buch, Musik, persönlichen Geschichten und neuen Denkanstößen! Keine Vorkenntnisse nötig. Perfektionismus bitte zu Hause lassen.",
   "fetched": "2026-12-12",
@@ -344,7 +351,7 @@
  },
  "https://bergson.com/event/bergson-silvesterdinner": {
   "description": "Feier Deinen Jahreswechsel stilvoll bei uns im Bergson! Mit einem erlesenen Vier-Gänge-Silvestermenü sowie einer ausgelassenen Party mit Live-Musik im Anschluss starten wir ins neue Jahr!",
-  "fetched": "2026-11-19",
+  "fetched": "2026-12-19",
   "price": 220.0,
   "sold_out": false,
   "ticket": ""
@@ -435,7 +442,7 @@
  },
  "https://bergson.com/event/brunch-im-bergson-10-januar-2027": {
   "description": "Im Bergson Kunstkraftwerk versorgen wir Dich am gemütlichsten Tag der Woche mit unserem entspannt-köstlichen Bergson Brunch: Duftender Kaffee, frisch zubereitete Eierspeisen, ofenfrisches Brot und Gebäck, Käse-, Wurst- und Schinkenspezialitäten, bayerische Weißwürscht' und alles weitere, was Dein Brunch-Herz begehren mag, tischen wir für Dich auf. Auch an Schleckermäulchen ist in Form feiner Desserts zum Abschluss gedacht. Es ist ganz einfach: vorbeikommen, Seele baumeln und verwöhnen lassen!",
-  "fetched": "2026-11-19",
+  "fetched": "2026-12-19",
   "price": null,
   "sold_out": false,
   "ticket": ""
@@ -645,7 +652,7 @@
  },
  "https://bergson.com/event/die-verlorene-ehre-der-elly-ney-08-maerz-2027": {
   "description": "Wie soll München mit der Ehrung der NS-belasteten Pianistin Elly Ney umgehen? Eine Podiumsdiskussion über historische Verantwortung, Erinnerungskultur und die mögliche Umbenennung des Elly-Ney-Wegs.",
-  "fetched": "2026-11-19",
+  "fetched": "2026-12-19",
   "price": 0.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/18098/48266/"
@@ -1112,13 +1119,6 @@
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15993/42651/"
  },
- "https://bergson.com/event/jazzrausch-bigband-euphoria-13-20-november-2026": {
-  "description": "Die Jazzrausch Bigband stellt ihr neues Album Euphoria vor! Musik mit Ursprung im Club – und wie geschaffen für diesen Ort. In der Barbastelle – benannt nach der Fledermaus Barbastella barbastellus – kommen die Freund:innen der nächtlichen Unterhaltung zusammen: jene, die das Dämmerlicht lieben und Konzerte aus nächster Nähe erleben wollen. Mit dem intensiven Gefühl einer engen, schwitzigen Clubshow, bei der sich die 15 Musiker:innen und das Publikum die Getränke reichen können. Kein Bühnengraben, keine Barrieren. Eine Hommage an all Nächte im Technoclub – prägend für die Jazzrausch Bigband und ihr Publikum.",
-  "fetched": "2026-11-19",
-  "price": 28.0,
-  "sold_out": true,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15993/"
- },
  "https://bergson.com/event/jazzrausch-bigband-muenchner-symphoniker-18-12-26-1": {
   "description": "Nach dem grandiosen Erfolg der letzten Jahre mit restlos ausverkauften Konzerten präsentieren die Jazzrausch Bigband und die Münchner Symphoniker ihr neu zusammengestelltes Weihnachtsprogramm. Hinzugekommen sind Stücke aus dem beliebten Programm „Am Weihnachtsabend“ – Vertonungen weihnachtlicher Gedichte, die den festlichen Abend noch stimmungsvoller machen.",
   "fetched": "2026-12-12",
@@ -1541,7 +1541,7 @@
  },
  "https://bergson.com/event/osterbrunch-im-bergson-28-maerz-2027": {
   "description": "Am Ostersonntag versorgen wir Dich mit unserem entspannt-köstlichen Bergson Brunch: Duftender Kaffee, frisch zubereitete Eierspeisen, ofenfrisches Brot und Gebäck, Käse-, Wurst- und Schinkenspezialitäten, bayerische Weißwürscht' und alles weitere, was Dein Brunch-Herz begehren mag, tischen wir für Dich auf. Auch an Schleckermäulchen ist in Form feiner Desserts zum Abschluss gedacht. Es ist ganz einfach: vorbeikommen, Seele baumeln und verwöhnen lassen! Gut gestärkt kannst Du nach dem Brunch bei kostenfreiem Eintritt durch unsere Galerieflächen im Neubau und den Silos streifen.",
-  "fetched": "2026-11-19",
+  "fetched": "2026-12-19",
   "price": null,
   "sold_out": false,
   "ticket": ""
