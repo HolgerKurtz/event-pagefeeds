@@ -967,7 +967,7 @@
  },
  "https://bergson.com/event/healthn-harmony-festival-14-maerz-2027": {
   "description": "Lass Dich bei unserem Health’n’Harmony Yogafestival von der perfekten Kombi aus inspirierendem Yoga und magischer Live-Musik verzaubern: Hier treffen die beruhigende Kraft fließender Bewegungen auf die emotionale Tiefe live gespielter Instrumente – und das in unseren verschiedenen, spektakulären Räumlichkeiten.",
-  "fetched": "2026-11-21",
+  "fetched": "2026-12-21",
   "price": 44.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10132/48265/"
@@ -1037,10 +1037,10 @@
  },
  "https://bergson.com/event/jazz-dinner-in-der-barbastelle-12-maerz-2027": {
   "description": "Jazz Dinner im Bergson: Ab Oktober 2026 erwarten Dich monatlich Jazz, wechselnde Ensembles und ein exklusives Dinner in der Barbastelle.",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-21",
   "price": 89.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16846/42986/"
+  "sold_out": true,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16846/"
  },
  "https://bergson.com/event/jazz-dinner-in-der-barbastelle-13-februar-2027": {
   "description": "Jazz Dinner im Bergson: Ab Oktober 2026 erwarten Dich monatlich Jazz, wechselnde Ensembles und ein exklusives Dinner in der Barbastelle.",
