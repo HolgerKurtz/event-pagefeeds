@@ -1107,10 +1107,10 @@
  },
  "https://bergson.com/event/jazzrausch-bigband-das-1000-konzert-13-maerz-2027": {
   "description": "Die Jazzrausch Bigband feiert ihr 1000. Konzert mit einer einmaligen Jubiläumsshow voller Energie, treibender Beats und mitreißender Bühnenpräsenz. Im Atrium verschmelzen Techno und Bigband-Sound zu einem euphorischen Ausnahmezustand – sichere Dir jetzt eines der limitierten 1.000 Tickets!",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-22",
   "price": 39.0,
   "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16586/40730/"
+  "ticket": ""
  },
  "https://bergson.com/event/jazzrausch-bigband-euphoria-08-januar-2027": {
   "description": "Die Jazzrausch Bigband stellt ihr neues Album Euphoria vor!",
@@ -1350,13 +1350,6 @@
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10325/48923/"
  },
- "https://bergson.com/event/lucky-punch-22-november-2026-1": {
-  "description": "Obacht, dieses Programm mobilisiert Deine Lachmuskeln! In Münchens coolstem neuen Live Club, unserer Barbastelle, erwartet Dich ein Sonntag voll scharfsinniger Jokes, kurioser Alltagsgeschichten und frecher Pointen, denn der „Lucky Punch Comedy Club” ist im Bergson zu Gast! Lehn Dich zurück und lass aden Alltag hinter Dir – in lockerer Atmosphäre, mit aufstrebenden Stand-Up-Comedians, leckeren Snacks und erstklassigen Drinks.",
-  "fetched": "2026-11-22",
-  "price": 24.0,
-  "sold_out": true,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10325/"
- },
  "https://bergson.com/event/lucky-punch-27-dezember-2026-1": {
   "description": "Obacht, dieses Programm mobilisiert Deine Lachmuskeln! In Münchens coolstem neuen Live Club, unserer Barbastelle, erwartet Dich ein Sonntag voll scharfsinniger Jokes, kurioser Alltagsgeschichten und frecher Pointen, denn der „Lucky Punch Comedy Club” ist im Bergson zu Gast! Lehn Dich zurück und lass aden Alltag hinter Dir – in lockerer Atmosphäre, mit aufstrebenden Stand-Up-Comedians, leckeren Snacks und erstklassigen Drinks.",
   "fetched": "2026-12-11",
@@ -1426,6 +1419,13 @@
   "price": 0.0,
   "sold_out": true,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16005/"
+ },
+ "https://bergson.com/event/monaco-franze-102": {
+  "description": "",
+  "fetched": "2026-12-22",
+  "price": 85.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16005/48847/"
  },
  "https://bergson.com/event/musik-und-architektur-wie-erzielt-man-die-beste-wirkung-03-juni-2027": {
   "description": "Wie beeinflussen Musik und Architektur unsere Wahrnehmung? Bergson-Architekt Markus Stenger und Sounddesigner Mathis Nitschke sprechen in der Bergson Akademie über Räume, Klang und ihre Wechselwirkung.",
@@ -1723,10 +1723,10 @@
  },
  "https://bergson.com/event/simon-pierro-magie-mit-ki-27-dezember-2026-1": {
   "description": "Im Elektra Tonquartier wird’s magisch: Simon Pierro ist zu Gast und begeistert Dich mit Entertainment, das den Zeitgeist der digitalen Welt trifft. In seiner innovativen Show trifft Zauberkunst auf künstliche Intelligenz. Eine Show für die ganze Familie.",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-22",
   "price": 28.0,
   "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16657/41018/"
+  "ticket": ""
  },
  "https://bergson.com/event/star-gastspiel-curtis-stigers-7-mai-2027": {
   "description": "Der gefeierte Sänger, Songwriter und Saxofonist Curtis Stigers begeistert seit über drei Jahrzehnten mit seiner samtigen Stimme und seinem außergewöhnlichen musikalischen Talent ein internationales Publikum. Im Laufe seiner Karriere hat er damit nicht nur Millionen von Alben verkauft, sondern auch Hits hervorgebracht, die man noch heute im Ohr hat. „I Wonder Why“, „You're All that Matters to Me“ oder „This Life“ sind nur ein paar davon.",

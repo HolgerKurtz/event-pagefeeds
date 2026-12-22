@@ -26,7 +26,7 @@
       <g:link>https://bergson.com/event/simon-pierro-magie-mit-ki-27-dezember-2026-1</g:link>
       <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1977%2Fa1e13d%2FDie_Simon_Pierro_Show_1375.gif&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
       <g:price>28.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Bergson</g:brand>
       <g:custom_label_0>27.12.2026</g:custom_label_0>
@@ -497,6 +497,21 @@
       <g:custom_label_0>13.01.2027</g:custom_label_0>
       <g:custom_label_1>jazz;klassik</g:custom_label_1>
       <g:custom_label_2>Barbastelle</g:custom_label_2>
+      <g:custom_label_3>19:00</g:custom_label_3>
+    </item>
+    <item>
+      <g:id>monaco-franze-102</g:id>
+      <g:title>MONACO FRANZE 100</g:title>
+      <g:description>Künstlerführung durch Michael von Hassel &amp; Drei-Gänge-Menü</g:description>
+      <g:link>https://bergson.com/event/monaco-franze-102</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2576%2Fd03a75%2F20261108_BERGSON_MonacoFranze100_selection_v01-004.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>85.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>13.01.2027</g:custom_label_0>
+      <g:custom_label_1 />
+      <g:custom_label_2>Bergson Gallery</g:custom_label_2>
       <g:custom_label_3>19:00</g:custom_label_3>
     </item>
     <item>
@@ -1676,7 +1691,7 @@
       <g:link>https://bergson.com/event/jazzrausch-bigband-das-1000-konzert-13-maerz-2027</g:link>
       <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1863%2F344679%2FJRBB_12Jahre_SebastianReiter-197.gif&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
       <g:price>39.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Bergson</g:brand>
       <g:custom_label_0>13.03.2027</g:custom_label_0>
