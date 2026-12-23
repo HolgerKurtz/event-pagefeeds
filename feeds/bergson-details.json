@@ -575,10 +575,10 @@
  },
  "https://bergson.com/event/das-bergson-pubquiz-27-juni-2027": {
   "description": "Rätseln, Snacken, Spaß haben!",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-23",
   "price": 8.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/11864/43443/"
+  "sold_out": true,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/11864/"
  },
  "https://bergson.com/event/der-bunte-knall-11-april-2027": {
   "description": "Ein buntes Konzert für kleine Ohren und Augen! In dieser Eigenproduktion nimmt Dich unser Bergson Artist Samuel Wootton mit auf eine spannende Reise durch die Welt des Schlagwerks. Vom leisen „Kling“ bis zum großen „Wumms“ wirst Du Teil der Darbietung. Zusammen trommeln, klatschen und lachen wir – und lassen es mit einem lauten, bunten, musikalischen Knall so richtig krachen!",
@@ -1044,10 +1044,10 @@
  },
  "https://bergson.com/event/jazz-dinner-in-der-barbastelle-13-februar-2027": {
   "description": "Jazz Dinner im Bergson: Ab Oktober 2026 erwarten Dich monatlich Jazz, wechselnde Ensembles und ein exklusives Dinner in der Barbastelle.",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-23",
   "price": 89.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16846/42985/"
+  "sold_out": true,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16846/"
  },
  "https://bergson.com/event/jazz-dinner-in-der-barbastelle-15-januar-2027": {
   "description": "Jazz Dinner im Bergson: Ab Oktober 2026 erwarten Dich monatlich Jazz, wechselnde Ensembles und ein exklusives Dinner in der Barbastelle.",
