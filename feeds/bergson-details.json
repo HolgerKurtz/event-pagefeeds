@@ -50,17 +50,17 @@
  },
  "https://bergson.com/event/90er-party-24-april-2027": {
   "description": "Wie sangen die Spice Girls so treffend? „I wanna really, really, really wanna \"zig-a-zig\", ah“ — und genau das wollen wir auch! Unser DJ bringt die größten Hits der 90er zurück – von Eurodance und 90er Trash über Britpop bis zu Hip‑Hop. Freu dich auf eine ausgelassene Party in unserer Barbastelle im Untergeschoss – und lass uns tanzen!",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-24",
   "price": 15.0,
   "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16490/46058/"
+  "ticket": ""
  },
  "https://bergson.com/event/90er-party-27-februar-2027": {
   "description": "Wie sangen die Spice Girls so treffend? „I wanna really, really, really wanna \"zig-a-zig\", ah“ — und genau das wollen wir auch! Unser DJ bringt die größten Hits der 90er zurück – von Eurodance und 90er Trash über Britpop bis zu Hip‑Hop. Freu dich auf eine ausgelassene Party in unserer Barbastelle im Untergeschoss – und lass uns tanzen!",
-  "fetched": "2026-12-04",
+  "fetched": "2026-12-24",
   "price": 15.0,
-  "sold_out": true,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16490/"
+  "sold_out": false,
+  "ticket": ""
  },
  "https://bergson.com/event/aber-patriarchale-kackscheisse-darf-man-schon-sagen-oder-10-juni-2027": {
   "description": "Alexandra Zykunov liest aus ihrem SPIEGEL-Bestseller „Aber patriarchale Kackscheiße darf man schon sagen, oder?“ und spricht über feministische Erziehung, Geschlechterklischees und den Familienalltag.",
@@ -211,31 +211,17 @@
  },
  "https://bergson.com/event/bergson-gallery-02-januar-2027": {
   "description": "Entdecke bei einer Führung mit unseren Kunst-Expert:innen die aktuellen Ausstellungen im Bergson: SUPERMARK€T, MONACO FRANZE 100 und I’LL SEE IT THROUGH THE CHERRY PIE. Erfahre spannende Hintergründe zu den Kunstwerken und Künstler:innen.",
-  "fetched": "2026-11-24",
+  "fetched": "2026-12-24",
   "price": 15.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48434/"
  },
  "https://bergson.com/event/bergson-gallery-03-januar-2027": {
   "description": "Entdecke bei einer Führung mit unseren Kunst-Expert:innen die aktuellen Ausstellungen im Bergson: SUPERMARK€T, MONACO FRANZE 100 und I’LL SEE IT THROUGH THE CHERRY PIE. Erfahre spannende Hintergründe zu den Kunstwerken und Künstler:innen.",
-  "fetched": "2026-11-24",
+  "fetched": "2026-12-24",
   "price": 15.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48435/"
- },
- "https://bergson.com/event/bergson-gallery-05-dezember-2026": {
-  "description": "Entdecke bei einer Führung mit unseren Kunst-Expert:innen die aktuellen Ausstellungen im Bergson: SUPERMARK€T, MONACO FRANZE 100 und I’LL SEE IT THROUGH THE CHERRY PIE. Erfahre spannende Hintergründe zu den Kunstwerken und Künstler:innen.",
-  "fetched": "2026-11-24",
-  "price": 15.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48429/"
- },
- "https://bergson.com/event/bergson-gallery-06-dezember-2026": {
-  "description": "Entdecke bei einer Führung mit unseren Kunst-Expert:innen die aktuellen Ausstellungen im Bergson: SUPERMARK€T, MONACO FRANZE 100 und I’LL SEE IT THROUGH THE CHERRY PIE. Erfahre spannende Hintergründe zu den Kunstwerken und Künstler:innen.",
-  "fetched": "2026-11-24",
-  "price": 15.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48430/"
  },
  "https://bergson.com/event/bergson-gallery-09-januar-2027": {
   "description": "Entdecke bei einer Führung mit unseren Kunst-Expert:innen die aktuellen Ausstellungen im Bergson: SUPERMARK€T, MONACO FRANZE 100 und I’LL SEE IT THROUGH THE CHERRY PIE. Erfahre spannende Hintergründe zu den Kunstwerken und Künstler:innen.",
@@ -251,13 +237,6 @@
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48436/"
  },
- "https://bergson.com/event/bergson-gallery-12-dezember-2026": {
-  "description": "Entdecke bei einer Führung mit unseren Kunst-Expert:innen die aktuellen Ausstellungen im Bergson: SUPERMARK€T, MONACO FRANZE 100 und I’LL SEE IT THROUGH THE CHERRY PIE. Erfahre spannende Hintergründe zu den Kunstwerken und Künstler:innen.",
-  "fetched": "2026-11-24",
-  "price": 15.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48431/"
- },
  "https://bergson.com/event/bergson-gallery-16-januar-2027": {
   "description": "Entdecke bei einer Führung mit unseren Kunst-Expert:innen die aktuellen Ausstellungen im Bergson: SUPERMARK€T, MONACO FRANZE 100 und I’LL SEE IT THROUGH THE CHERRY PIE. Erfahre spannende Hintergründe zu den Kunstwerken und Künstler:innen.",
   "fetched": "2026-12-14",
@@ -272,33 +251,12 @@
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48992/"
  },
- "https://bergson.com/event/bergson-gallery-19-dezember-2026": {
-  "description": "Entdecke bei einer Führung mit unseren Kunst-Expert:innen die aktuellen Ausstellungen im Bergson: SUPERMARK€T, MONACO FRANZE 100 und I’LL SEE IT THROUGH THE CHERRY PIE. Erfahre spannende Hintergründe zu den Kunstwerken und Künstler:innen.",
-  "fetched": "2026-11-24",
-  "price": 15.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48432/"
- },
- "https://bergson.com/event/bergson-gallery-20-dezember-2026": {
-  "description": "Entdecke bei einer Führung mit unseren Kunst-Expert:innen die aktuellen Ausstellungen im Bergson: SUPERMARK€T, MONACO FRANZE 100 und I’LL SEE IT THROUGH THE CHERRY PIE. Erfahre spannende Hintergründe zu den Kunstwerken und Künstler:innen.",
-  "fetched": "2026-11-24",
-  "price": 15.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48433/"
- },
  "https://bergson.com/event/bergson-gallery-23-januar-2027": {
   "description": "Entdecke bei einer Führung mit unseren Kunst-Expert:innen die aktuellen Ausstellungen im Bergson: SUPERMARK€T, MONACO FRANZE 100 und I’LL SEE IT THROUGH THE CHERRY PIE. Erfahre spannende Hintergründe zu den Kunstwerken und Künstler:innen.",
   "fetched": "2026-12-14",
   "price": 15.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48986/"
- },
- "https://bergson.com/event/bergson-gallery-fuehrung-13-dezember-2026": {
-  "description": "Entdecke bei einer Führung mit unseren Kunst-Expert:innen die aktuellen Ausstellungen im Bergson: SUPERMARK€T, MONACO FRANZE 100 und I’LL SEE IT THROUGH THE CHERRY PIE. Erfahre spannende Hintergründe zu den Kunstwerken und Künstler:innen.",
-  "fetched": "2026-11-24",
-  "price": 15.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48219/"
  },
  "https://bergson.com/event/bergson-jazz-orchestra-the-music-of-frank-sinatra-and-count-basie-11-april-2027": {
   "description": "Die Zusammenarbeit von Frank Sinatra und Count Basie zählt zu den berühmtesten Partnerschaften der Swing- und Big-Band-Geschichte. Neben gemeinsam produzierten Studioalben standen sie auch häufig gemeinsam auf der Bühne, unter anderem im schillernden Las Vegas und auf internationalen Tourneen. Das kraftvolle, swingende Spiel des Count Basie Orchestra passte hervorragend zu Sinatras lässigem, warmen und erzählerischen Gesang. Unser großes Bergson Jazz Orchestra bringt diese Atmosphäre nun zurück und lässt für Dich die größten Klassiker in kraftvollen Arrangements neu aufleben. Elegante, romantische Balladen und temperamentvolle Swing-Hymnen erwarten Dich.",
@@ -428,14 +386,14 @@
  },
  "https://bergson.com/event/brunch-im-bergson-07-februar-2027": {
   "description": "Im Bergson Kunstkraftwerk versorgen wir Dich am gemütlichsten Tag der Woche mit unserem entspannt-köstlichen Bergson Brunch: Duftender Kaffee, frisch zubereitete Eierspeisen, ofenfrisches Brot und Gebäck, Käse-, Wurst- und Schinkenspezialitäten, bayerische Weißwürscht' und alles weitere, was Dein Brunch-Herz begehren mag, tischen wir für Dich auf. Auch an Schleckermäulchen ist in Form feiner Desserts zum Abschluss gedacht. Es ist ganz einfach: vorbeikommen, Seele baumeln und verwöhnen lassen!",
-  "fetched": "2026-11-24",
+  "fetched": "2026-12-24",
   "price": null,
   "sold_out": false,
   "ticket": ""
  },
  "https://bergson.com/event/brunch-im-bergson-07-maerz-2027": {
   "description": "Im Bergson Kunstkraftwerk versorgen wir Dich am gemütlichsten Tag der Woche mit unserem entspannt-köstlichen Bergson Brunch: Duftender Kaffee, frisch zubereitete Eierspeisen, ofenfrisches Brot und Gebäck, Käse-, Wurst- und Schinkenspezialitäten, bayerische Weißwürscht' und alles weitere, was Dein Brunch-Herz begehren mag, tischen wir für Dich auf. Auch an Schleckermäulchen ist in Form feiner Desserts zum Abschluss gedacht. Es ist ganz einfach: vorbeikommen, Seele baumeln und verwöhnen lassen!",
-  "fetched": "2026-11-24",
+  "fetched": "2026-12-24",
   "price": null,
   "sold_out": false,
   "ticket": ""
@@ -449,56 +407,56 @@
  },
  "https://bergson.com/event/brunch-im-bergson-14-februar-2027": {
   "description": "Im Bergson Kunstkraftwerk versorgen wir Dich am gemütlichsten Tag der Woche mit unserem entspannt-köstlichen Bergson Brunch: Duftender Kaffee, frisch zubereitete Eierspeisen, ofenfrisches Brot und Gebäck, Käse-, Wurst- und Schinkenspezialitäten, bayerische Weißwürscht' und alles weitere, was Dein Brunch-Herz begehren mag, tischen wir für Dich auf. Auch an Schleckermäulchen ist in Form feiner Desserts zum Abschluss gedacht. Es ist ganz einfach: vorbeikommen, Seele baumeln und verwöhnen lassen!",
-  "fetched": "2026-11-24",
+  "fetched": "2026-12-24",
   "price": null,
   "sold_out": false,
   "ticket": ""
  },
  "https://bergson.com/event/brunch-im-bergson-14-maerz-2027": {
   "description": "Im Bergson Kunstkraftwerk versorgen wir Dich am gemütlichsten Tag der Woche mit unserem entspannt-köstlichen Bergson Brunch: Duftender Kaffee, frisch zubereitete Eierspeisen, ofenfrisches Brot und Gebäck, Käse-, Wurst- und Schinkenspezialitäten, bayerische Weißwürscht' und alles weitere, was Dein Brunch-Herz begehren mag, tischen wir für Dich auf. Auch an Schleckermäulchen ist in Form feiner Desserts zum Abschluss gedacht. Es ist ganz einfach: vorbeikommen, Seele baumeln und verwöhnen lassen!",
-  "fetched": "2026-11-24",
+  "fetched": "2026-12-24",
   "price": null,
   "sold_out": false,
   "ticket": ""
  },
  "https://bergson.com/event/brunch-im-bergson-17-januar-2027": {
   "description": "Im Bergson Kunstkraftwerk versorgen wir Dich am gemütlichsten Tag der Woche mit unserem entspannt-köstlichen Bergson Brunch: Duftender Kaffee, frisch zubereitete Eierspeisen, ofenfrisches Brot und Gebäck, Käse-, Wurst- und Schinkenspezialitäten, bayerische Weißwürscht' und alles weitere, was Dein Brunch-Herz begehren mag, tischen wir für Dich auf. Auch an Schleckermäulchen ist in Form feiner Desserts zum Abschluss gedacht. Es ist ganz einfach: vorbeikommen, Seele baumeln und verwöhnen lassen!",
-  "fetched": "2026-11-24",
+  "fetched": "2026-12-24",
   "price": null,
   "sold_out": false,
   "ticket": ""
  },
  "https://bergson.com/event/brunch-im-bergson-21-februar-2027": {
   "description": "Im Bergson Kunstkraftwerk versorgen wir Dich am gemütlichsten Tag der Woche mit unserem entspannt-köstlichen Bergson Brunch: Duftender Kaffee, frisch zubereitete Eierspeisen, ofenfrisches Brot und Gebäck, Käse-, Wurst- und Schinkenspezialitäten, bayerische Weißwürscht' und alles weitere, was Dein Brunch-Herz begehren mag, tischen wir für Dich auf. Auch an Schleckermäulchen ist in Form feiner Desserts zum Abschluss gedacht. Es ist ganz einfach: vorbeikommen, Seele baumeln und verwöhnen lassen!",
-  "fetched": "2026-11-24",
+  "fetched": "2026-12-24",
   "price": null,
   "sold_out": false,
   "ticket": ""
  },
  "https://bergson.com/event/brunch-im-bergson-21-maerz-2027": {
   "description": "Im Bergson Kunstkraftwerk versorgen wir Dich am gemütlichsten Tag der Woche mit unserem entspannt-köstlichen Bergson Brunch: Duftender Kaffee, frisch zubereitete Eierspeisen, ofenfrisches Brot und Gebäck, Käse-, Wurst- und Schinkenspezialitäten, bayerische Weißwürscht' und alles weitere, was Dein Brunch-Herz begehren mag, tischen wir für Dich auf. Auch an Schleckermäulchen ist in Form feiner Desserts zum Abschluss gedacht. Es ist ganz einfach: vorbeikommen, Seele baumeln und verwöhnen lassen!",
-  "fetched": "2026-11-24",
+  "fetched": "2026-12-24",
   "price": null,
   "sold_out": false,
   "ticket": ""
  },
  "https://bergson.com/event/brunch-im-bergson-24-januar-2027": {
   "description": "Im Bergson Kunstkraftwerk versorgen wir Dich am gemütlichsten Tag der Woche mit unserem entspannt-köstlichen Bergson Brunch: Duftender Kaffee, frisch zubereitete Eierspeisen, ofenfrisches Brot und Gebäck, Käse-, Wurst- und Schinkenspezialitäten, bayerische Weißwürscht' und alles weitere, was Dein Brunch-Herz begehren mag, tischen wir für Dich auf. Auch an Schleckermäulchen ist in Form feiner Desserts zum Abschluss gedacht. Es ist ganz einfach: vorbeikommen, Seele baumeln und verwöhnen lassen!",
-  "fetched": "2026-11-24",
+  "fetched": "2026-12-24",
   "price": null,
   "sold_out": false,
   "ticket": ""
  },
  "https://bergson.com/event/brunch-im-bergson-28-februar-2027": {
   "description": "Im Bergson Kunstkraftwerk versorgen wir Dich am gemütlichsten Tag der Woche mit unserem entspannt-köstlichen Bergson Brunch: Duftender Kaffee, frisch zubereitete Eierspeisen, ofenfrisches Brot und Gebäck, Käse-, Wurst- und Schinkenspezialitäten, bayerische Weißwürscht' und alles weitere, was Dein Brunch-Herz begehren mag, tischen wir für Dich auf. Auch an Schleckermäulchen ist in Form feiner Desserts zum Abschluss gedacht. Es ist ganz einfach: vorbeikommen, Seele baumeln und verwöhnen lassen!",
-  "fetched": "2026-11-24",
+  "fetched": "2026-12-24",
   "price": null,
   "sold_out": false,
   "ticket": ""
  },
  "https://bergson.com/event/brunch-im-bergson-31-januar-2027": {
   "description": "Im Bergson Kunstkraftwerk versorgen wir Dich am gemütlichsten Tag der Woche mit unserem entspannt-köstlichen Bergson Brunch: Duftender Kaffee, frisch zubereitete Eierspeisen, ofenfrisches Brot und Gebäck, Käse-, Wurst- und Schinkenspezialitäten, bayerische Weißwürscht' und alles weitere, was Dein Brunch-Herz begehren mag, tischen wir für Dich auf. Auch an Schleckermäulchen ist in Form feiner Desserts zum Abschluss gedacht. Es ist ganz einfach: vorbeikommen, Seele baumeln und verwöhnen lassen!",
-  "fetched": "2026-11-24",
+  "fetched": "2026-12-24",
   "price": null,
   "sold_out": false,
   "ticket": ""
@@ -673,7 +631,7 @@
  },
  "https://bergson.com/event/dr-manfred-luetz-wie-du-unvermeidlich-gluecklich-wirst-05-maerz-2027": {
   "description": "Bestsellerautor und Psychiater Dr. Manfred Lütz zeigt in der Bergson Akademie mit Humor und Tiefgang, was wirklich glücklich macht und wie Du Dein eigenes Glück finden kannst.",
-  "fetched": "2026-11-24",
+  "fetched": "2026-12-24",
   "price": 24.0,
   "sold_out": false,
   "ticket": ""
@@ -1737,31 +1695,17 @@
  },
  "https://bergson.com/event/supermarket-workshop-fuer-kinder-ab-4-jahren-10-januar-2027": {
   "description": "Bei einer kindgerechten Führung durch die Ausstellung SUPERMARK€T entdecken Kinder ab 4 Jahren die Welt der Kunst und werden anschließend beim Basteln mit Bügelperlen selbst kreativ.",
-  "fetched": "2026-11-24",
+  "fetched": "2026-12-24",
   "price": 15.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17334/48378/"
  },
  "https://bergson.com/event/supermarket-workshop-fuer-kinder-ab-4-jahren-10-januar-2027-2": {
   "description": "Bei einer kindgerechten Führung durch die Ausstellung SUPERMARK€T entdecken Kinder ab 4 Jahren die Welt der Kunst und werden anschließend beim Basteln mit Bügelperlen selbst kreativ.",
-  "fetched": "2026-11-24",
+  "fetched": "2026-12-24",
   "price": 15.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17334/48379/"
- },
- "https://bergson.com/event/supermarket-workshop-fuer-kinder-ab-4-jahren-29-november-2026": {
-  "description": "Bei einer kindgerechten Führung durch die Ausstellung SUPERMARK€T entdecken Kinder ab 4 Jahren die Welt der Kunst und werden anschließend beim Basteln mit Bügelperlen selbst kreativ.",
-  "fetched": "2026-11-24",
-  "price": 15.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17334/48376/"
- },
- "https://bergson.com/event/supermarket-workshop-fuer-kinder-ab-4-jahren-29-november-2026-2": {
-  "description": "Bei einer kindgerechten Führung durch die Ausstellung SUPERMARK€T entdecken Kinder ab 4 Jahren die Welt der Kunst und werden anschließend beim Basteln mit Bügelperlen selbst kreativ.",
-  "fetched": "2026-11-24",
-  "price": 15.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17334/48377/"
  },
  "https://bergson.com/event/the-bassmonsters-30-januar-2027": {
   "description": "Vier Kontrabässe, grenzenlose Virtuosität und jede Menge Spielfreude: The Bassmonsters zeigen, wie vielseitig ihr Instrument sein kann. Mit Arrangements von Deep Purple, AC/DC, Michael Jackson oder Guns N' Roses, Filmmusik und eigens komponierten Werken verbinden sie klassische Musizierkunst mit der Energie eines Rockkonzerts. Gespielt von vier Spitzenmusikern Münchens entsteht ein ebenso überraschendes wie mitreißendes Klangerlebnis – ein Kontrabass-Quartett zum Staunen und Mitrocken.",
