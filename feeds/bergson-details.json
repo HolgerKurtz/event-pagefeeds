@@ -225,14 +225,14 @@
  },
  "https://bergson.com/event/bergson-gallery-09-januar-2027": {
   "description": "Entdecke bei einer Führung mit unseren Kunst-Expert:innen die aktuellen Ausstellungen im Bergson: SUPERMARK€T, MONACO FRANZE 100 und I’LL SEE IT THROUGH THE CHERRY PIE. Erfahre spannende Hintergründe zu den Kunstwerken und Künstler:innen.",
-  "fetched": "2026-11-25",
+  "fetched": "2026-12-25",
   "price": 15.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48437/"
  },
  "https://bergson.com/event/bergson-gallery-10-januar-2027": {
   "description": "Entdecke bei einer Führung mit unseren Kunst-Expert:innen die aktuellen Ausstellungen im Bergson: SUPERMARK€T, MONACO FRANZE 100 und I’LL SEE IT THROUGH THE CHERRY PIE. Erfahre spannende Hintergründe zu den Kunstwerken und Künstler:innen.",
-  "fetched": "2026-11-25",
+  "fetched": "2026-12-25",
   "price": 15.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48436/"
@@ -372,7 +372,7 @@
  },
  "https://bergson.com/event/br-clubkonzert-bangers-ballads-13-januar-2027": {
   "description": "Gitarrist Philipp Schiepek und Trompeter Lorenz Widauer verbinden in „Bangers & Ballads“ energiegeladenen Jazz mit poetischen Balladen, feinen Klangnuancen und melodischer Vielfalt – live im Bergson.",
-  "fetched": "2026-11-25",
+  "fetched": "2026-12-25",
   "price": 28.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10287/48277/"
