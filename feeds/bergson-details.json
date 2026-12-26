@@ -470,7 +470,7 @@
  },
  "https://bergson.com/event/champagne-and-dine-05-februar-2027": {
   "description": "Erlebe einen genussvollen Champagner-Abend im Restaurant Zeitlang mit Taittinger: Vier Champagner treffen auf ein abgestimmtes Vier-Gänge-Menü und spannende Einblicke in die Welt des traditionsreichen Champagnerhauses.",
-  "fetched": "2026-11-26",
+  "fetched": "2026-12-26",
   "price": null,
   "sold_out": false,
   "ticket": ""
@@ -1147,13 +1147,6 @@
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10139/38498/"
  },
- "https://bergson.com/event/joachim-gauck-ueber-demokratie-und-freiheit-03-dezember-2026": {
-  "description": "Gemeinsam mit Bundespräsident a.D. Joachim Gauck diskutieren wir die Herausforderungen für Demokratie und Freiheit in Europa. Ein spannender Abend über gesellschaftlichen Wandel, politische Verantwortung und die Zukunft unserer liberalen Demokratie.",
-  "fetched": "2026-11-26",
-  "price": 15.0,
-  "sold_out": false,
-  "ticket": ""
- },
  "https://bergson.com/event/joshua-milo-band-wait-what-07-mai-2027": {
   "description": "Joshua Milo präsentiert sein neues Album „WAIT WHAT“ mit 7-köpfiger Live-Band: virtuoser Jazz-Fusion, explosive Energie, überraschende Wendungen und jede Menge Spielfreude.",
   "fetched": "2026-12-12",
@@ -1681,10 +1674,10 @@
  },
  "https://bergson.com/event/simon-pierro-magie-mit-ki-27-dezember-2026-1": {
   "description": "Im Elektra Tonquartier wird’s magisch: Simon Pierro ist zu Gast und begeistert Dich mit Entertainment, das den Zeitgeist der digitalen Welt trifft. In seiner innovativen Show trifft Zauberkunst auf künstliche Intelligenz. Eine Show für die ganze Familie.",
-  "fetched": "2026-12-22",
+  "fetched": "2026-12-26",
   "price": 28.0,
   "sold_out": false,
-  "ticket": ""
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16657/41018/"
  },
  "https://bergson.com/event/star-gastspiel-curtis-stigers-7-mai-2027": {
   "description": "Der gefeierte Sänger, Songwriter und Saxofonist Curtis Stigers begeistert seit über drei Jahrzehnten mit seiner samtigen Stimme und seinem außergewöhnlichen musikalischen Talent ein internationales Publikum. Im Laufe seiner Karriere hat er damit nicht nur Millionen von Alben verkauft, sondern auch Hits hervorgebracht, die man noch heute im Ohr hat. „I Wonder Why“, „You're All that Matters to Me“ oder „This Life“ sind nur ein paar davon.",
