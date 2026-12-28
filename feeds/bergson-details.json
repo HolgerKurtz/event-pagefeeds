@@ -351,7 +351,7 @@
  },
  "https://bergson.com/event/br-clubkonzert-shannon-barnett-quartet-10-februar-2027": {
   "description": "Posaunistin Shannon Barnett und ihr Quartett präsentieren mit „Human“ energiegeladenen Jazz voller virtuoser Spielfreude, überraschender Wendungen und berührender Geschichten über Begegnungen und Menschlichkeit.",
-  "fetched": "2026-11-28",
+  "fetched": "2026-12-28",
   "price": 28.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10287/48420/"
@@ -596,7 +596,7 @@
  },
  "https://bergson.com/event/dr-gregor-gysi-wem-gehoert-die-stadt-12-juli-2027": {
   "description": "Dr. Gregor Gysi spricht in der Bergson Akademie über steigende Mieten, Wohnungspolitik und die Frage, wie sich Eigentum, Markt und Gemeinwohl miteinander vereinbaren lassen.",
-  "fetched": "2026-11-28",
+  "fetched": "2026-12-28",
   "price": 25.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/18194/48602/"
@@ -645,14 +645,14 @@
  },
  "https://bergson.com/event/faschingsball-der-bergson-phil-05-februar-2027": {
   "description": "Feiere den ersten Faschingsball im Bergson Kunstkraftwerk! Freu Dich auf Live-Musik, vielfältige Tänze, eine Einführung für Anfänger:innen und ein rauschendes Fest mit Kostüm oder Glamour-Look in einzigartiger Atmosphäre.",
-  "fetched": "2026-11-28",
+  "fetched": "2026-12-28",
   "price": 69.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/18154/48526/"
  },
  "https://bergson.com/event/faschingsball-der-bergson-phil-06-februar-2027": {
   "description": "Feiere den ersten Faschingsball im Bergson Kunstkraftwerk! Freu Dich auf Live-Musik, vielfältige Tänze, eine Einführung für Anfänger:innen und ein rauschendes Fest mit Kostüm oder Glamour-Look in einzigartiger Atmosphäre.",
-  "fetched": "2026-11-28",
+  "fetched": "2026-12-28",
   "price": 69.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/18154/48581/"
@@ -958,13 +958,6 @@
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17448/43755/"
  },
- "https://bergson.com/event/jazz-dinner-in-der-barbastelle-11-dezember-2026": {
-  "description": "Neues aus dem Bergson: Ab Oktober 2026 veranstalten wir einmal im Monat ein Jazz Dinner in unserem cozy Live Club im Untergeschoss. In der Barbastelle erwarten Dich wechselnde Jazz Ensembles und Themen. Dein Abend wird mit einem Vorspeisenbuffet, einem Hauptgang und einem Dessertbuffet begleitet.",
-  "fetched": "2026-11-28",
-  "price": 89.0,
-  "sold_out": true,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16846/"
- },
  "https://bergson.com/event/jazz-dinner-in-der-barbastelle-12-maerz-2027": {
   "description": "Jazz Dinner im Bergson: Ab Oktober 2026 erwarten Dich monatlich Jazz, wechselnde Ensembles und ein exklusives Dinner in der Barbastelle.",
   "fetched": "2026-12-21",
@@ -1037,10 +1030,10 @@
  },
  "https://bergson.com/event/jazzrausch-bigband-das-1000-konzert-13-maerz-2027": {
   "description": "Die Jazzrausch Bigband feiert ihr 1000. Konzert mit einer einmaligen Jubiläumsshow voller Energie, treibender Beats und mitreißender Bühnenpräsenz. Im Atrium verschmelzen Techno und Bigband-Sound zu einem euphorischen Ausnahmezustand – sichere Dir jetzt eines der limitierten 1.000 Tickets!",
-  "fetched": "2026-12-22",
+  "fetched": "2026-12-28",
   "price": 39.0,
-  "sold_out": false,
-  "ticket": ""
+  "sold_out": true,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16586/"
  },
  "https://bergson.com/event/jazzrausch-bigband-euphoria-08-januar-2027": {
   "description": "Die Jazzrausch Bigband stellt ihr neues Album Euphoria vor!",
@@ -1590,7 +1583,7 @@
  },
  "https://bergson.com/event/san2-his-soul-patrol-27-februar-2027": {
   "description": "Erlebe San2 & Soul Patrol live im Bergson: Mit Songs aus dem neuen Album „Stoned on Love“, internationalen Soul-Stimmen und der Bergson Artists Brass Section erwartet Dich ein energiegeladener Abend voller Soul und Blues.",
-  "fetched": "2026-11-28",
+  "fetched": "2026-12-28",
   "price": 28.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/18145/48421/"
