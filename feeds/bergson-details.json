@@ -230,6 +230,13 @@
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15260/48986/"
  },
+ "https://bergson.com/event/bergson-gallery-eroeffnung-you-cant-unsee-this-one-year-warranty": {
+  "description": "",
+  "fetched": "2026-12-29",
+  "price": 0.0,
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/18337/49153/"
+ },
  "https://bergson.com/event/bergson-jazz-orchestra-the-music-of-frank-sinatra-and-count-basie-11-april-2027": {
   "description": "Die Zusammenarbeit von Frank Sinatra und Count Basie zählt zu den berühmtesten Partnerschaften der Swing- und Big-Band-Geschichte. Neben gemeinsam produzierten Studioalben standen sie auch häufig gemeinsam auf der Bühne, unter anderem im schillernden Las Vegas und auf internationalen Tourneen. Das kraftvolle, swingende Spiel des Count Basie Orchestra passte hervorragend zu Sinatras lässigem, warmen und erzählerischen Gesang. Unser großes Bergson Jazz Orchestra bringt diese Atmosphäre nun zurück und lässt für Dich die größten Klassiker in kraftvollen Arrangements neu aufleben. Elegante, romantische Balladen und temperamentvolle Swing-Hymnen erwarten Dich.",
   "fetched": "2026-12-12",
@@ -257,13 +264,6 @@
   "price": 5.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/13414/42498/"
- },
- "https://bergson.com/event/bergson-open-stage-night-29-november-2026": {
-  "description": "Tja, das entscheidest Du selbst! Egal ob Poetry-Slam, Gesangs- oder Instrumental-Einlage, Stand-up-Comedy, Sketch, oder Triangel-Solo – bei uns zählt nicht der perfekte Auftritt, sondern Deine Leidenschaft und die Lust, Dich und Deine Fähigkeiten zu zeigen. Jedes noch so nischige Talent ist herzlich willkommen. Sei kreativ und gestalte den Abend mit – das ist Deine Chance! Ganz gleich, ob Du schon Bühnenerfahrung hast oder Dich bisher nur in Tagträumen ins Rampenlicht gewünscht hast! Belohnt werden alle Engelsstimmen, Tänzer:innen und Rockstars vom tosenden Applaus der Barbastelle Gäste. Wir organisieren Mikrofone, Gitarren, Schlagzeug oder Keyboard – nimm ansonsten gerne mit, was Du für Deine Show benötigst.",
-  "fetched": "2026-11-29",
-  "price": 5.0,
-  "sold_out": true,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/13414/"
  },
  "https://bergson.com/event/bergson-s-rise-3": {
   "description": "Bergson’s Rise – die spektakuläre Produktion der Jazzrausch Bigband, mit der die Zeit im Bergson begann, führt Dich tanzend durch die imposante ehemalige Kesselhalle. Klang aus allen Richtungen, die Musiker:innen inmitten des Publikums: Ein räumlich inszenierter Rave, ein faszinierendes Konzerterlebnis.",
@@ -593,6 +593,13 @@
   "price": 15.0,
   "sold_out": false,
   "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/18300/49004/"
+ },
+ "https://bergson.com/event/dine-groove-kitchenparty": {
+  "description": "",
+  "fetched": "2026-12-29",
+  "price": null,
+  "sold_out": false,
+  "ticket": ""
  },
  "https://bergson.com/event/dr-gregor-gysi-wem-gehoert-die-stadt-12-juli-2027": {
   "description": "Dr. Gregor Gysi spricht in der Bergson Akademie über steigende Mieten, Wohnungspolitik und die Frage, wie sich Eigentum, Markt und Gemeinwohl miteinander vereinbaren lassen.",
