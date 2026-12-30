@@ -11,7 +11,7 @@
       <g:link>https://bergson.com/event/samuel-der-bunte-knall-31-dezember-26</g:link>
       <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2141%2F25a8d8%2F_DSC2959_bySimonHaseneder-%252812%2529.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
       <g:price>28.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Bergson</g:brand>
       <g:custom_label_0>31.12.2026</g:custom_label_0>
@@ -951,7 +951,7 @@
     </item>
     <item>
       <g:id>bergson-gallery-eroeffnung-you-cant-unsee-this-one-year-warranty</g:id>
-      <g:title>BERGSON GALLERY | Eröffnung "YOU CAN'T UNSEE THIS" &amp; "ONE YEAR WARRANTY"</g:title>
+      <g:title>Bergson Gallery eröffnet YOU CAN'T UNSEE THIS &amp; ONE YEAR WARRANTY</g:title>
       <g:description>Zwei Ausstellungen. Ein Abend.</g:description>
       <g:link>https://bergson.com/event/bergson-gallery-eroeffnung-you-cant-unsee-this-one-year-warranty</g:link>
       <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2695%2Fb0d661%2FDaniel%2520Knorr_Calligraphic_Wig_Foto_Niikolay%2520Kazakov.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
@@ -1263,6 +1263,21 @@
       <g:custom_label_1>akademie</g:custom_label_1>
       <g:custom_label_2>Elektra Tonquartier</g:custom_label_2>
       <g:custom_label_3>19:00</g:custom_label_3>
+    </item>
+    <item>
+      <g:id>philipp-hochmair-schiller-remix</g:id>
+      <g:title>Zusatzshow: Philipp Hochmair – Schiller Remix</g:title>
+      <g:description>Premiere im Bergson</g:description>
+      <g:link>https://bergson.com/event/philipp-hochmair-schiller-remix</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2216%2Fe2fe22%2FAkademie_Website_Artwork_270225_PhilippHochmair_260708.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>28.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>25.02.2027</g:custom_label_0>
+      <g:custom_label_1>akademie</g:custom_label_1>
+      <g:custom_label_2>Elektra Tonquartier</g:custom_label_2>
+      <g:custom_label_3>21:00</g:custom_label_3>
     </item>
     <item>
       <g:id>richard-wagner-das-rheingold-26-februar-2026</g:id>
