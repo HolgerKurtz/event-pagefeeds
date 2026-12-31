@@ -974,10 +974,10 @@
  },
  "https://bergson.com/event/jazz-dinner-in-der-barbastelle-13-februar-2027": {
   "description": "Jazz Dinner im Bergson: Ab Oktober 2026 erwarten Dich monatlich Jazz, wechselnde Ensembles und ein exklusives Dinner in der Barbastelle.",
-  "fetched": "2026-12-23",
+  "fetched": "2026-12-31",
   "price": 89.0,
-  "sold_out": true,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16846/"
+  "sold_out": false,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16846/42985/"
  },
  "https://bergson.com/event/jazz-dinner-in-der-barbastelle-15-januar-2027": {
   "description": "Jazz Dinner im Bergson: Ab Oktober 2026 erwarten Dich monatlich Jazz, wechselnde Ensembles und ein exklusives Dinner in der Barbastelle.",
@@ -1044,10 +1044,10 @@
  },
  "https://bergson.com/event/jazzrausch-bigband-euphoria-08-januar-2027": {
   "description": "Die Jazzrausch Bigband stellt ihr neues Album Euphoria vor!",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-31",
   "price": 28.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15993/42651/"
+  "sold_out": true,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/15993/"
  },
  "https://bergson.com/event/jazzrausch-bigband-muenchner-symphoniker-18-12-26-1": {
   "description": "Nach dem grandiosen Erfolg der letzten Jahre mit restlos ausverkauften Konzerten präsentieren die Jazzrausch Bigband und die Münchner Symphoniker ihr neu zusammengestelltes Weihnachtsprogramm. Hinzugekommen sind Stücke aus dem beliebten Programm „Am Weihnachtsabend“ – Vertonungen weihnachtlicher Gedichte, die den festlichen Abend noch stimmungsvoller machen.",
@@ -1639,10 +1639,10 @@
  },
  "https://bergson.com/event/silvesterkonzert-bergson-jazz-orchestra-31-12-26": {
   "description": "„Was machen wir eigentlich tagsüber an Silvester?“ Bevor am Abend das Raclette angeschmissen wird und die Korken knallen, haben wir am Nachmittag des 31. Dezember noch ein letztes musikalisches Schmankerl für Dich vorbereitet: Unser neugegründetes Bergson Jazz Orchestra lädt Dich ins Elektra Tonquartier ein, um das Jahr mit den Klängen von Glenn Miller elegant ausklingen zu lassen. Die Musik von Glenn Miller zieht Dich mit ihrem warmen Bigband-Sound und den typischen Rhythmus der 1930er und 1940er Jahre direkt in vergangene Zeiten. Mit eingängigen Melodien und harmonischen Bläserarrangements wirkt sie sowohl beschwingt und mitreißend auch nostalgisch und sanft.",
-  "fetched": "2026-12-12",
+  "fetched": "2026-12-31",
   "price": 28.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16148/38585/"
+  "sold_out": true,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/16148/"
  },
  "https://bergson.com/event/silvesterkonzert-bergson-jazz-orchestra-31-12-26-2": {
   "description": "„Was machen wir eigentlich tagsüber an Silvester?“ Bevor am Abend das Raclette angeschmissen wird und die Korken knallen, haben wir am Nachmittag des 31. Dezember noch ein letztes musikalisches Schmankerl für Dich vorbereitet: Unser neugegründetes Bergson Jazz Orchestra lädt Dich ins Elektra Tonquartier ein, um das Jahr mit den Klängen von Glenn Miller elegant ausklingen zu lassen. Die Musik von Glenn Miller zieht Dich mit ihrem warmen Bigband-Sound und den typischen Rhythmus der 1930er und 1940er Jahre direkt in vergangene Zeiten. Mit eingängigen Melodien und harmonischen Bläserarrangements wirkt sie sowohl beschwingt und mitreißend auch nostalgisch und sanft.",
@@ -1758,7 +1758,7 @@
  },
  "https://bergson.com/event/valentinstagsdinner-im-restaurant-zeitlang-14-februar-2027": {
   "description": "Gönne dir und Deinem Lieblingsmensch unser auserlesenes Valentinstags-Menü in vier Gängen inklusive einem Glas prickelndem Crémant zur Begrüßung - für einen besonderen Abend.",
-  "fetched": "2026-12-01",
+  "fetched": "2026-12-31",
   "price": null,
   "sold_out": false,
   "ticket": ""
