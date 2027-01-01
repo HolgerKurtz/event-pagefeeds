@@ -5,51 +5,6 @@
     <link>https://bergson.com/programm</link>
     <description>Upcoming events – Bergson</description>
     <item>
-      <g:id>samuel-der-bunte-knall-31-dezember-26</g:id>
-      <g:title>Der bunte Knall</g:title>
-      <g:description>Wir verabschieden das Jahr gemeinsam – mit einem Konzert für kleine Ohren und Augen! In dieser Eigenproduktion nimmt Dich unser Bergson Artist Samuel Wootton mit auf eine spannende Reise durch die Welt des Schlagwerks. Vom leisen „Kling“ bis zum großen „Wumms“ wirst Du Teil der Darbietung. Zusammen trommeln, klatschen und lachen wir und sagen dem alten Jahr ade – mit einem lauten, bunten, musikalischen Knall!</g:description>
-      <g:link>https://bergson.com/event/samuel-der-bunte-knall-31-dezember-26</g:link>
-      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2141%2F25a8d8%2F_DSC2959_bySimonHaseneder-%252812%2529.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
-      <g:price>28.00 EUR</g:price>
-      <g:availability>out of stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Bergson</g:brand>
-      <g:custom_label_0>31.12.2026</g:custom_label_0>
-      <g:custom_label_1>kind-familie;klassik</g:custom_label_1>
-      <g:custom_label_2>Salon</g:custom_label_2>
-      <g:custom_label_3>11:00</g:custom_label_3>
-    </item>
-    <item>
-      <g:id>silvesterkonzert-bergson-jazz-orchestra-31-12-26</g:id>
-      <g:title>The Music of Glenn Miller</g:title>
-      <g:description>„Was machen wir eigentlich tagsüber an Silvester?“ Bevor am Abend das Raclette angeschmissen wird und die Korken knallen, haben wir am Nachmittag des 31. Dezember noch ein letztes musikalisches Schmankerl für Dich vorbereitet: Unser neugegründetes Bergson Jazz Orchestra lädt Dich ins Elektra Tonquartier ein, um das Jahr mit den Klängen von Glenn Miller elegant ausklingen zu lassen. Die Musik von Glenn Miller zieht Dich mit ihrem warmen Bigband-Sound und den typischen Rhythmus der 1930er und 1940er Jahre direkt in vergangene Zeiten. Mit eingängigen Melodien und harmonischen Bläserarrangements wirkt sie sowohl beschwingt und mitreißend auch nostalgisch und sanft.</g:description>
-      <g:link>https://bergson.com/event/silvesterkonzert-bergson-jazz-orchestra-31-12-26</g:link>
-      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2344%2F66c1ef%2F_DSC0534_bySimonHaseneder.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
-      <g:price>28.00 EUR</g:price>
-      <g:availability>out of stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Bergson</g:brand>
-      <g:custom_label_0>31.12.2026</g:custom_label_0>
-      <g:custom_label_1>jazz</g:custom_label_1>
-      <g:custom_label_2>Elektra Tonquartier</g:custom_label_2>
-      <g:custom_label_3>15:30</g:custom_label_3>
-    </item>
-    <item>
-      <g:id>silvesterkonzert-bergson-jazz-orchestra-31-12-26-2</g:id>
-      <g:title>The Music of Glenn Miller</g:title>
-      <g:description>„Was machen wir eigentlich tagsüber an Silvester?“ Bevor am Abend das Raclette angeschmissen wird und die Korken knallen, haben wir am Nachmittag des 31. Dezember noch ein letztes musikalisches Schmankerl für Dich vorbereitet: Unser neugegründetes Bergson Jazz Orchestra lädt Dich ins Elektra Tonquartier ein, um das Jahr mit den Klängen von Glenn Miller elegant ausklingen zu lassen. Die Musik von Glenn Miller zieht Dich mit ihrem warmen Bigband-Sound und den typischen Rhythmus der 1930er und 1940er Jahre direkt in vergangene Zeiten. Mit eingängigen Melodien und harmonischen Bläserarrangements wirkt sie sowohl beschwingt und mitreißend auch nostalgisch und sanft.</g:description>
-      <g:link>https://bergson.com/event/silvesterkonzert-bergson-jazz-orchestra-31-12-26-2</g:link>
-      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2344%2F66c1ef%2F_DSC0534_bySimonHaseneder.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
-      <g:price>28.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Bergson</g:brand>
-      <g:custom_label_0>31.12.2026</g:custom_label_0>
-      <g:custom_label_1>jazz</g:custom_label_1>
-      <g:custom_label_2>Elektra Tonquartier</g:custom_label_2>
-      <g:custom_label_3>17:30</g:custom_label_3>
-    </item>
-    <item>
       <g:id>bergson-silvesterdinner</g:id>
       <g:title>Bergson Silvesterdinner</g:title>
       <g:description>Feier Deinen Jahreswechsel stilvoll bei uns im Bergson! Mit einem erlesenen Vier-Gänge-Silvestermenü sowie einer ausgelassenen Party mit Live-Musik im Anschluss starten wir ins neue Jahr!</g:description>
@@ -1625,6 +1580,21 @@
       <g:custom_label_3>18:30</g:custom_label_3>
     </item>
     <item>
+      <g:id>chan-jo-jun-rechtsstaat-offline-12-maerz-2027</g:id>
+      <g:title>Chan-jo Jun: „Rechtsstaat: offline“</g:title>
+      <g:description>Wie gefährlich ist digitale Gewalt? Chan-jo Jun und Sonja Jun zeigen, wie Desinformation, Deepfakes und Manipulation unser Leben beeinflussen und warum digitale Plattformen stärker zur Verantwortung gezogen werden müssen.</g:description>
+      <g:link>https://bergson.com/event/chan-jo-jun-rechtsstaat-offline-12-maerz-2027</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2706%2Fb9ba83%2FAkademie_Website_Artwork_270312_Chan-jo%2520Jun-%2520%25E2%2580%259ERechtsstaat-%2520offline%25E2%2580%259C_261218.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>17.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>12.03.2027</g:custom_label_0>
+      <g:custom_label_1>akademie;wort</g:custom_label_1>
+      <g:custom_label_2>Panorama</g:custom_label_2>
+      <g:custom_label_3>19:00</g:custom_label_3>
+    </item>
+    <item>
       <g:id>hilde-timbre-12-maerz-2027</g:id>
       <g:title>hilde: „TIMBRE“</g:title>
       <g:description>„hilde“ ist zurück: Im April 2024 war das All female Quartett, das in NRW und London ansässig ist, eines der allerersten Gastspiele im Bergson. Damals präsentierten wir das Konzert von Marie Daniels (Gesang), Julia Brüssel (Geige), Emily Wittbrodt (Cello) und Maria Trautmann (Posaune) auf der Beletage und waren sofort ganz in den Bann gezogen. Dieses mal erwartet Dich hilde im Konzertsaal mit ihrem neuen Album „Timbre“ – voller zärtlicher, tief berührender Musik, die dazu einlädt, sich niederzulassen, ins Träumen zu geraten und die Welt draußen für einen Moment zu vergessen.</g:description>
@@ -1922,6 +1892,21 @@
       <g:custom_label_0>04.04.2027</g:custom_label_0>
       <g:custom_label_1>wort</g:custom_label_1>
       <g:custom_label_2>Barbastelle</g:custom_label_2>
+      <g:custom_label_3>19:00</g:custom_label_3>
+    </item>
+    <item>
+      <g:id>sophia-fritz-der-mann-das-opfer-08-april-2027</g:id>
+      <g:title>Sophia Fritz: „Der Mann, das Opfer“</g:title>
+      <g:description>Sophia Fritz erkundet in „Der Mann, das Opfer“ männliches Leid und patriarchale Männlichkeit. Eine empathische Auseinandersetzung mit gesellschaftlichen Rollenbildern und die Suche nach neuen, freieren Formen des Miteinanders.</g:description>
+      <g:link>https://bergson.com/event/sophia-fritz-der-mann-das-opfer-08-april-2027</g:link>
+      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2707%2F8db44e%2FAkademie_Website_Artwork_270408_SophiaFritz_261218.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
+      <g:price>15.00 EUR</g:price>
+      <g:availability>in stock</g:availability>
+      <g:condition>new</g:condition>
+      <g:brand>Bergson</g:brand>
+      <g:custom_label_0>08.04.2027</g:custom_label_0>
+      <g:custom_label_1>akademie;wort</g:custom_label_1>
+      <g:custom_label_2>Freiraum</g:custom_label_2>
       <g:custom_label_3>19:00</g:custom_label_3>
     </item>
     <item>
