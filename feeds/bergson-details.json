@@ -62,13 +62,6 @@
   "sold_out": false,
   "ticket": ""
  },
- "https://bergson.com/event/alessandro-capasso-03-dezember-2026": {
-  "description": "Alessandro Capasso alias „Der Münchner“ bringt seine beliebtesten Social-Media-Figuren erstmals live auf die Bühne. Freue Dich auf einen interaktiven Comedy-Abend voller bayerischem Humor, Improvisation und überraschender Gäste.",
-  "fetched": "2026-12-03",
-  "price": 15.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/17029/47799/"
- },
  "https://bergson.com/event/alina-friederichs-fett-lesetour-20-mai-2027": {
   "description": "Erlebe Alina Friederichs live mit ihrem Debütbuch „FETT“: Schonungslos ehrlich und mit viel Humor spricht sie über Körperbilder, Body Shaming, Selbstliebe und das Gefühl, immer zu viel zu sein.",
   "fetched": "2026-12-10",
@@ -757,10 +750,10 @@
  },
  "https://bergson.com/event/health-n-harmony-03-january-2027": {
   "description": "In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.",
-  "fetched": "2026-12-12",
+  "fetched": "2027-01-02",
   "price": 24.0,
-  "sold_out": false,
-  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10132/47705/"
+  "sold_out": true,
+  "ticket": "https://tickets.bergson.com/de/buyingflow/tickets/10132/"
  },
  "https://bergson.com/event/health-n-harmony-04-juli-2027": {
   "description": "In dieser besonderen Praxis verbinden sich dynamische Yoga-Asanas mit den fließenden Bewegungen des Tanzes, um Raum, Dynamik und den tiefen Ausdruck deiner Emotionen zu erkunden. In sanften Schritten werden tänzerische Yoga Flow-Sequenzen eingeübt, die sich schließlich zu einer kraftvollen Choreografie vereinen. Es geht darum, den Kopf loszulassen, dich vom Rhythmus tragen zu lassen und den Flow zu spüren.",

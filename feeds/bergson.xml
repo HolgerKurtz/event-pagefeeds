@@ -5,51 +5,6 @@
     <link>https://bergson.com/programm</link>
     <description>Upcoming events – Bergson</description>
     <item>
-      <g:id>bergson-silvesterdinner</g:id>
-      <g:title>Bergson Silvesterdinner</g:title>
-      <g:description>Feier Deinen Jahreswechsel stilvoll bei uns im Bergson! Mit einem erlesenen Vier-Gänge-Silvestermenü sowie einer ausgelassenen Party mit Live-Musik im Anschluss starten wir ins neue Jahr!</g:description>
-      <g:link>https://bergson.com/event/bergson-silvesterdinner</g:link>
-      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1767%2F91db6c%2FSimonHaseneder_DSC9808_24-12-31_.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
-      <g:price>220.00 EUR</g:price>
-      <g:availability>out of stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Bergson</g:brand>
-      <g:custom_label_0>31.12.2026</g:custom_label_0>
-      <g:custom_label_1 />
-      <g:custom_label_2>Restaurant Zeitlang</g:custom_label_2>
-      <g:custom_label_3>18:30</g:custom_label_3>
-    </item>
-    <item>
-      <g:id>bergson-silvesterparty</g:id>
-      <g:title>Bergson Silvesterparty</g:title>
-      <g:description>Auf geht’s, wir feiern gemeinsam ins neue Jahr! Unser großes Atrium und die Beletage bieten Dir und Deinen Freund:innen in der letzten Nacht des Jahres 2026 jede Menge Platz zum Tanzen und Feiern. Im denkmalgeschützten ehemaligen Heizwerk erwartet Dich ein Silvesterabend in spektakulärer Atmosphäre.</g:description>
-      <g:link>https://bergson.com/event/bergson-silvesterparty</g:link>
-      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1715%2F7b91a8%2F_DSC2544_bySimonHaseneder.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
-      <g:price>49.00 EUR</g:price>
-      <g:availability>out of stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Bergson</g:brand>
-      <g:custom_label_0>31.12.2026</g:custom_label_0>
-      <g:custom_label_1>partys-festivals</g:custom_label_1>
-      <g:custom_label_2>Atrium</g:custom_label_2>
-      <g:custom_label_3>21:00</g:custom_label_3>
-    </item>
-    <item>
-      <g:id>neujahrskonzert-der-bergson-phil-mit-neuem-programm</g:id>
-      <g:title>Neujahrskonzert der Bergson Phil’ mit neuem Programm</g:title>
-      <g:description>Nach dem großen Erfolg im letzten Jahr starten die Neujahrskonzerte der Bergson Phil’ 2027 mit einem neuen Hit-Programm ins neue Jahr: Von der Ouvertüre zu Carmen über das Intermezzo aus Cavalleria rusticana bis zum Barbier von Sevilla erwartet Sie ein Feuerwerk ikonischer Klassik. Moderiert von Maximilian Maier und gekrönt von Strauss’ „An der blauen Donau“ sowie Offenbachs mitreißendem Can-Can – schwungvoller kann ein Jahr kaum beginnen.</g:description>
-      <g:link>https://bergson.com/event/neujahrskonzert-der-bergson-phil-mit-neuem-programm</g:link>
-      <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F2024%2F10a4a1%2F_DSC9484_bySimonHaseneder.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
-      <g:price>28.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
-      <g:condition>new</g:condition>
-      <g:brand>Bergson</g:brand>
-      <g:custom_label_0>01.01.2027</g:custom_label_0>
-      <g:custom_label_1>klassik</g:custom_label_1>
-      <g:custom_label_2>Elektra Tonquartier</g:custom_label_2>
-      <g:custom_label_3>17:30</g:custom_label_3>
-    </item>
-    <item>
       <g:id>bergson-gallery-02-januar-2027</g:id>
       <g:title>BERGSON GALLERY</g:title>
       <g:description>Entdecke bei einer Führung mit unseren Kunst-Expert:innen die aktuellen Ausstellungen im Bergson: SUPERMARK€T, MONACO FRANZE 100 und I’LL SEE IT THROUGH THE CHERRY PIE. Erfahre spannende Hintergründe zu den Kunstwerken und Künstler:innen.</g:description>
@@ -101,7 +56,7 @@
       <g:link>https://bergson.com/event/health-n-harmony-03-january-2027</g:link>
       <g:image_link>https://wsrv.nl/?url=https%3A%2F%2Fbergson.com%2Ffile%2Fshow%2F1664%2F7a678a%2FYoga.jpg&amp;w=1200&amp;output=jpg&amp;q=85</g:image_link>
       <g:price>24.00 EUR</g:price>
-      <g:availability>in stock</g:availability>
+      <g:availability>out of stock</g:availability>
       <g:condition>new</g:condition>
       <g:brand>Bergson</g:brand>
       <g:custom_label_0>03.01.2027</g:custom_label_0>
